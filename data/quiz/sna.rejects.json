@@ -1,0 +1,53 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 9206,
+  "completionTokens": 7063,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 2017,
+   "theme": "food_daily",
+   "event": "An outbreak of cholera killed a significant number of people in Sanaa.",
+   "quote": "In May 2017, according to the International Committee of the Red Cross, an outbreak of cholera killed 115 people and left 8,500 ill.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2013,
+   "theme": "civic",
+   "event": "Sanaa recorded the highest traffic accident total in Yemen.",
+   "quote": "Sanaa has the most traffic accidents in Yemen, with 2,898 in 2013, more than twice as many as Taiz (which had the second-highest total).",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2019,
+   "theme": "commerce_industry",
+   "event": "Diesel and gasoline prices reached significant percentage increases from pre-war levels.",
+   "quote": "By August 2019, the price of diesel had reached 430 rials per litre, which was a 186.7% increase from the pre-war price; at the same time, the price of gasoline had risen to 365 rials per litre, which was a 143.3% increase over the same period.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2006,
+   "theme": "culture",
+   "event": "The percentage of Yemenis using the internet nationwide was recorded.",
+   "quote": "The percentage of Yemenis using the internet nationwide has increased from 1.25% in 2006 to 26.72% in 2017.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1970,
+   "theme": "food_daily",
+   "event": "Irrigated farmland expanded significantly across the country.",
+   "quote": "As much as 90% of Yemen's water use is in agriculture, with irrigated farmland increasing from 37,000 hectares in 1970 to 407,000 in 2004.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

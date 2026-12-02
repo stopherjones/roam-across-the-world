@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4845,
+  "completionTokens": 3667,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1865,
+   "theme": "civic",
+   "event": "The Golestan Palace was significantly rebuilt and expanded by Haji Ab ol Hasan Mimar Navai.",
+   "quote": "The Golestan Palace was significantly rebuilt and expanded in 1865 by Haji Ab ol Hasan Mimar Navai, including the Brilliant Hall, the Mirror Hall and the Edifice of the Sun.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

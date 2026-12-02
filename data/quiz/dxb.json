@@ -1,0 +1,130 @@
+{
+ "id": "dxb",
+ "town": "Dubai",
+ "source": "https://en.wikipedia.org/wiki/Dubai",
+ "pool": [
+  {
+   "year": 1820,
+   "text": "Dubai signed the General Maritime Treaty with the British government alongside other Trucial States.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1833,
+   "text": "Members of the Al Bu Falasah tribe left Abu Dhabi and established themselves in Dubai.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1833,
+   "text": "Dubai has been ruled by the Al Maktoum family as an absolute monarchy.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1841,
+   "text": "A smallpox outbreak in Bur Dubai forced residents to relocate east to Deira.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "environment"
+  },
+  {
+   "year": 1853,
+   "text": "The Perpetual Maritime Truce was established following earlier maritime treaties.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1892,
+   "text": "Dubai entered an exclusivity agreement giving the United Kingdom security responsibility.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1937,
+   "text": "An oil exploration contract was signed guaranteeing royalty rights and concessionary payments.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1947,
+   "text": "A border dispute between Dubai and Abu Dhabi escalated into war.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1954,
+   "text": "The Dubai Municipality was established by Rashid bin Saeed Al Maktoum.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "civic"
+  },
+  {
+   "year": 1959,
+   "text": "Dubai's first telephone company was established with mixed local and international ownership.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1961,
+   "text": "Electricity and telephone companies rolled out operational networks in the city.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "The first bridge crossing Dubai Creek was completed and paid for by a toll.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "Oil was eventually discovered in territorial waters off Dubai in smaller quantities.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1968,
+   "text": "Leaders of Abu Dhabi and Dubai agreed on the principle of union at a desert meeting.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1971,
+   "text": "Dubai joined the Act of Union to form the United Arab Emirates.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1972,
+   "text": "The port was inaugurated although its berths were put to use earlier.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1973,
+   "text": "Dubai along with other emirates adopted a uniform currency known as the UAE dirham.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The completion of the Burj Khalifa marked a major milestone for the city's skyline.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Dubai Creek was proposed as a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "environment"
+  },
+  {
+   "year": 2014,
+   "text": "The inaugural Dubai Food Festival was held between February and March.",
+   "url": "https://en.wikipedia.org/wiki/Dubai",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

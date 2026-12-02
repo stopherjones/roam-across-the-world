@@ -1,0 +1,130 @@
+{
+ "id": "ast",
+ "town": "Astana",
+ "source": "https://en.wikipedia.org/wiki/Astana",
+ "pool": [
+  {
+   "year": 1832,
+   "text": "The settlement was granted town status and renamed Akmolinsk.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1838,
+   "text": "The Akmolinsk Fortress was burned at the height of the great national liberation movement.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1863,
+   "text": "Akmolinsk was officially declared an uyezd town.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1869,
+   "text": "Akmolinsk became the center of the newly established Akmolinsk Oblast.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1893,
+   "text": "Akmolinsk was an uyezd with several residents, churches, schools, and factories.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1923,
+   "text": "The regional historical museum was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "The Supreme Soviet of the Kazakh SSR renamed Akmolinsk to Tselinograd.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "Work on the first three new high-rise housing districts began.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "environment"
+  },
+  {
+   "year": 1971,
+   "text": "Tselinniy Krai was abolished and Tselinograd became the oblast's new capital.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "Trolleybus routes were opened with a total of three routes.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "Following Kazakhstan's independence, the name was changed to Akmola.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "The city replaced Almaty as the capital of Kazakhstan.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "civic"
+  },
+  {
+   "year": 1998,
+   "text": "Astana was officially presented as the country's capital at an international ceremony.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Astana received the prestigious UNESCO City of Peace award.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "The Astana – New City special economic zone was established.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "The Palace of Peace and Reconciliation was specially constructed.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "The only trolleybus fleet was declared unprofitable due to debts and closed.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The Akimat of Astana established a company to implement the new transport system.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "The bicycle-sharing program AstanaBike has been operating in Astana since this year.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "The Astana International Financial Center opened to become a financial hub.",
+   "url": "https://en.wikipedia.org/wiki/Astana",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

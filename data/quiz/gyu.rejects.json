@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 5288,
+  "completionTokens": 2715,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1926,
+   "theme": "environment",
+   "event": "The city suffered an earthquake that destroyed many significant buildings.",
+   "quote": "The city suffered an earthquake in 1926, when many of its significant buildings were destroyed including the Greek church of Saint George.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

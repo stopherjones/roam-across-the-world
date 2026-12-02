@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 5031,
+  "completionTokens": 4559,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1710,
+   "theme": "power_conflict",
+   "event": "Antananarivo became the capital of the southern quadrant after Imerina split into four.",
+   "quote": "Antananarivo became the capital of the southern quadrant until 1794, when King Andrianampoinimerina of Ambohimanga captured the province and restored it as the capital of a united Kingdom of Imerina, also bringing neighboring ethnic groups under Merina control.",
+   "stage": "code check",
+   "why": "quoted sentence does not contain the year"
+  },
+  {
+   "year": 2007,
+   "theme": "food_daily",
+   "event": "Two-thirds of residents had electricity and running water was installed in fewer than 25 percent of homes.",
+   "quote": "In 2007, two-thirds of residents had access to electricity, while ten percent of households owned a scooter, car or another motor vehicle. Running water was installed in fewer than 25 percent of homes, small restaurants, and businesses in 2007, necessitating the collection of water from household wells or neighborhood pumps and the use of outdoor pit toilets detached from the main building.",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  }
+ ]
+}

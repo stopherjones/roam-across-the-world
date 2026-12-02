@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4442,
+  "completionTokens": 3326,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1968,
+   "theme": "power_conflict",
+   "event": "The British announced their official withdrawal from Bahrain to happen by 1971.",
+   "quote": "In 1968, the British announced their withdrawal from Bahrain by 1971.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  }
+ ]
+}

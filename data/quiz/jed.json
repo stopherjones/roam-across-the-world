@@ -1,0 +1,130 @@
+{
+ "id": "jed",
+ "town": "Jeddah",
+ "source": "https://en.wikipedia.org/wiki/Jeddah",
+ "pool": [
+  {
+   "year": 1177,
+   "text": "Jeddah joined the Ayyubid dynasty during the leadership of Sharif Ibn Abul-Hashim Al-Thalab.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1258,
+   "text": "Hejaz became a part of the Mamluk Sultanate after the fall of Baghdad.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1525,
+   "text": "The Ottomans rebuilt the weak walls of Jeddah following the defense of the city.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1802,
+   "text": "Nejdi forces conquered both Mecca and Jeddah from the Ottomans.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1813,
+   "text": "Muhammad Ali successfully regained the city in the Battle of Jeddah.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1925,
+   "text": "Jeddah came under the sway of the Al-Saud dynasty in December.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1939,
+   "text": "A military airstrip was built in Jeddah, serving as the first airport in Jeddah.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "The remaining walls and gates of the old city were demolished in Jeddah.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Jeddah Airport was officially inaugurated and opened under the patronage of His Royal Highness Prince Saud.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "The most popular local fast-food chain, Al Baik, began operating in Jeddah.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1982,
+   "text": "A fire destroyed some ancient buildings in the old town center called Al-Balad.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "The National Commercial Bank was built and believed to be the highest tower in Saudi Arabia.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1985,
+   "text": "A mix of old and new architecture was built above water as a floating mosque.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "King Saud Mosque was built by Egyptian architect Abdel Wahed El Wakil.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "A Jeddah Historical Area Preservation Department was founded.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "Sheikh Abdul Raouf Khalil founded a museum presenting Islamic and pre-Islamic history.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Heavy floods affected the city and other areas of Makkah Province on November 25.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "environment"
+  },
+  {
+   "year": 2014,
+   "text": "Several traditional buildings have been restored and made open to the public after UNESCO status.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "The second largest book fair in Saudi Arabia was first held in Jeddah.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "The Houthis launched a missile attack against an Aramco facility near the Jeddah Corniche Circuit.",
+   "url": "https://en.wikipedia.org/wiki/Jeddah",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

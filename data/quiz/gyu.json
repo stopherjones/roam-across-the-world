@@ -1,0 +1,124 @@
+{
+ "id": "gyu",
+ "town": "Gyumri",
+ "source": "https://en.wikipedia.org/wiki/Gyumri",
+ "pool": [
+  {
+   "year": 1804,
+   "text": "Russian forces controlled the Shirak region at the beginning of the war.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1813,
+   "text": "Kumayri officially became part of the Russian Empire through a treaty.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1829,
+   "text": "An influx of Armenian families migrated from Ottoman territories to settle around Gyumri.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "civic"
+  },
+  {
+   "year": 1837,
+   "text": "Tsar Nicholas I arrived in Gyumri and renamed the city after his wife.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "civic"
+  },
+  {
+   "year": 1840,
+   "text": "Alexandropol formed as a town to become the center of a new uyezd.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "civic"
+  },
+  {
+   "year": 1899,
+   "text": "The first railway link connecting Alexandropol with Tiflis was completed.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1902,
+   "text": "The first bank in the city of Alexandropol was opened.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1912,
+   "text": "Composer Armen Tigranian presented Anoush to the public in Alexandropol.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "culture"
+  },
+  {
+   "year": 1918,
+   "text": "Ottoman forces captured the city of Alexandropol during the Caucasus Campaign.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "Turkish troops attacked Alexandropol and occupied the city during an invasion.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1924,
+   "text": "The name of the city was changed to Leninakan under Soviet rule.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "The largest industrial plant in Gyumri, the Gyumri-Beer Brewery, opened.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1975,
+   "text": "The monumental statue of Mother Armenia was erected in the city.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "The Spitak earthquake devastated the city and reduced its population.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "environment"
+  },
+  {
+   "year": 1992,
+   "text": "The city was finally given the name Gyumri after brief renaming periods.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "Gyumri was celebrated as the Capital of Culture of the Commonwealth of Independent States.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Thousands of residents of Gyumri remained homeless according to some news websites.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "A Russian military base serviceman murdered seven members of a local family.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2016,
+   "text": "Pope Francis delivered a Holy Mass at Vartanants Square in Gyumri.",
+   "url": "https://en.wikipedia.org/wiki/Gyumri",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

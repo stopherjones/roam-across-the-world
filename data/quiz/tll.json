@@ -1,0 +1,130 @@
+{
+ "id": "tll",
+ "town": "Tallinn",
+ "source": "https://en.wikipedia.org/wiki/Tallinn",
+ "pool": [
+  {
+   "year": 1248,
+   "text": "Reval received Lübeck city rights from the king of Denmark.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "civic"
+  },
+  {
+   "year": 1285,
+   "text": "Reval became the northernmost member of the Hanseatic League in Northern Europe.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1530,
+   "text": "A weather vane of Old Thomas was placed on the Town Hall spire.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1561,
+   "text": "Reval became a dominion of Sweden during this year.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1695,
+   "text": "Marzipan was mentioned as a medicine in the price lists of the Town Hall Pharmacy.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1710,
+   "text": "Plague-stricken Tallinn capitulated to the Tsardom of Russia during the Great Northern War.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Business executive Sir Arvi Parbo was born and lived until two thousand and nineteen.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "Politician and president Lennart Georg Meri was born and lived until two thousand and six.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1930,
+   "text": "Composer Eino Tamberg was born and lived until two thousand and ten.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "Architect Allan Murdmaa was born and lived until two thousand and nine.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "Artist and painter Jüri Arrak was born and lived until two thousand and twenty-two.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "Conductor Neeme Järvi was born in the year nineteen thirty-seven.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Conductor Eri Klas was born and lived until two thousand and sixteen.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "Politician and former prime minister Andres Tarand was born in nineteen forty.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "A devastating Soviet bombing raid dropped incendiary bombs on the city.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Actress Mari Lill was born in the year nineteen forty-five.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1950,
+   "text": "Composer and teacher Lepo Sumera was born and lived until two thousand.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1953,
+   "text": "Conductor Tõnu Kaljuste was born in the year nineteen fifty-three.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "Pianist Kalle Randalu was born in the year nineteen fifty-six.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "Tallinn became the recipient of the European Green Capital Award.",
+   "url": "https://en.wikipedia.org/wiki/Tallinn",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

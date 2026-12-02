@@ -1,0 +1,100 @@
+{
+ "id": "ans",
+ "town": "Antsiranana",
+ "source": "https://en.wikipedia.org/wiki/Antsiranana",
+ "pool": [
+  {
+   "year": 1500,
+   "text": "Captain Diogo Dias discovered the island on August 10, naming it Saint Lawrence.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "environment"
+  },
+  {
+   "year": 1506,
+   "text": "Admiral Fernão Soares recognized the place and Antomabokala acquired its name.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1635,
+   "text": "The French pilot Berthelot mentioned the bay for the first time on a map.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1824,
+   "text": "English hydrographer Owen explored the bay in the far north of Madagascar.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "environment"
+  },
+  {
+   "year": 1885,
+   "text": "Queen Ranavalona III signed a treaty granting France a protectorate over the bay.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1887,
+   "text": "A civil governor named Froger officially replaced Caillet in the territory.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1888,
+   "text": "Nossi-Bé and Sainte Marie de Madagascar were attached to the colony.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "civic"
+  },
+  {
+   "year": 1900,
+   "text": "The Decauville railway at Diégo Suarez was successfully built.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1905,
+   "text": "The Second Pacific Squadron of Imperial Russia anchored and resupplied at Diego-Suarez.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1909,
+   "text": "The first bricks of the cathedral were laid down on 21 March.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "culture"
+  },
+  {
+   "year": 1919,
+   "text": "An epidemic of the Spanish flu occurred in the region.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1920,
+   "text": "An outbreak of the plague struck the city following previous illnesses.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1925,
+   "text": "The Province de Diego-Suarez had 13695 habitants residing within it.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "Diego-Suarez was the primary objective of Operation Ironclad during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "France continued to operate a military base following Malagasy independence.",
+   "url": "https://en.wikipedia.org/wiki/Antsiranana",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

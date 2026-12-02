@@ -1,0 +1,130 @@
+{
+ "id": "ods",
+ "town": "Odesa",
+ "source": "https://en.wikipedia.org/wiki/Odesa",
+ "pool": [
+  {
+   "year": 1794,
+   "text": "Empress Catherine issued a decree to establish a navy harbor and trading place in Khadjibey.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1806,
+   "text": "Felix presented the garden to the people of Odesa due to financial upkeep issues.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  },
+  {
+   "year": 1819,
+   "text": "Odesa officially became a designated free port, maintaining this specific status for decades.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1828,
+   "text": "A bronze statue commemorating the Duc de Richelieu was unveiled to a design by Ivan Martos.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "culture"
+  },
+  {
+   "year": 1866,
+   "text": "The city was linked by rail with Kyiv and Kharkiv as well as Iaşi.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  },
+  {
+   "year": 1875,
+   "text": "Alexander Park, now Shevchenko Park, was founded during Emperor Alexander II city visit.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "Around one thousand Polish people were executed during the Polish Operation of the NKVD.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "Odesa fell to Axis forces after a military siege by Romanian and German troops.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "The settlement was named as one of the first four Soviet Hero Cities.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "The station was rebuilt to the designs created by architect A Chuprina.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "The Quarantine Pier at Odesa Commercial Sea Port was declared a free economic zone.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "Daily sales in the area were believed to reach as high as twenty million dollars.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "The funicular railway replacement project was finally completed after being delayed.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "The current station was renovated by the state railway operator Ukrainian Railways.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "The Port of Odesa handled over thirty-one million tonnes of cargo.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The Odesa International Film Festival is held annually in this city.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Clashes between pro-Ukrainian and pro-Russian protestors resulted in forty-two deaths.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2014,
+   "text": "The Port of Odesa became a provisional headquarters for the Ukrainian Navy.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "The Deposit Guarantee Fund of Ukraine made a decision to liquidate Imexbank.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2020,
+   "text": "The city of Odesa was merged into a newly established Odesa Raion during reform.",
+   "url": "https://en.wikipedia.org/wiki/Odesa",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

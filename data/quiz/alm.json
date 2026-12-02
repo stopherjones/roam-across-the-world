@@ -1,0 +1,130 @@
+{
+ "id": "alm",
+ "town": "Almaty",
+ "source": "https://en.wikipedia.org/wiki/Almaty",
+ "pool": [
+  {
+   "year": 1730,
+   "text": "Kazakhs defeated the Dzungars in the Anyrakay mountains north-west of Almaty.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1854,
+   "text": "Construction of a military fortification began on the left bank of the Almaty River.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1867,
+   "text": "The settlement around the fort was reorganised as the town of Almatinsk.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 1887,
+   "text": "An earthquake nearly destroyed Verny in a matter of minutes.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "environment"
+  },
+  {
+   "year": 1911,
+   "text": "The city was almost completely destroyed as a result of the Kebin earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "environment"
+  },
+  {
+   "year": 1921,
+   "text": "Verny was renamed Alma-Ata following a joint consultation involving regional government representatives.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 1926,
+   "text": "The Council of Labour and Defence approved the construction of the Turkestan–Siberia Railway.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1927,
+   "text": "The government decided to transfer the capital of the Kazakh ASSR to Alma-Ata.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 1928,
+   "text": "Leon Trotsky was exiled to Alma-Ata by Joseph Stalin in Moscow.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1930,
+   "text": "Alma-Ata Airport opened, establishing an air link to the seat of the Soviet government.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1934,
+   "text": "The Abai Kazakh State Opera and Ballet Theatre placed the city's theater scene.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "culture"
+  },
+  {
+   "year": 1935,
+   "text": "The Kasteyev State Museum of Arts was founded as the largest museum.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "The supersonic transport Tupolev Tu-144 went into service carrying mail and freight.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1978,
+   "text": "Alma-Ata hosted the international conference on Primary Health Care.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "The Jeltoqsan riot took place in the Brezhnev Square in response to dismissals.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "Kazakhstan declared its independence from the Soviet Union on Independence Day.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "The government renamed the city from the Russian Alma-Ata to the Kazakh name Almaty.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "The President approved the decree to transfer the capital from Almaty to Astana.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The Almaty Metro opened after twenty-three years of construction work.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The first Ritz-Carlton Hotel in Kazakhstan opened in Esentai Tower.",
+   "url": "https://en.wikipedia.org/wiki/Almaty",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

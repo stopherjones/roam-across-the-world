@@ -1,0 +1,112 @@
+{
+ "id": "bnd",
+ "town": "Bandar Abbas",
+ "source": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+ "pool": [
+  {
+   "year": 1514,
+   "text": "Bandar Abbas was conquered by the Portuguese to protect commerce in the region.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1565,
+   "text": "A European navigator called Bandar Abbas Bamdel Gombruc citing Persian and Turkish names.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1614,
+   "text": "Shah Abbas the Great took Comorão from the Portuguese forces.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1622,
+   "text": "Shah Abbas defeated Portuguese troops and renamed the city Bandar-e Abbas.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1823,
+   "text": "Persians attempted to oust Omanis but the sultan maintained control through bribery.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1854,
+   "text": "The Persians recovered the city of Bandar Abbas while the sultan was in Zanzibar.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1868,
+   "text": "The lease agreement with Oman was renewed at a higher rate of rent.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1902,
+   "text": "An earthquake damaged parts of the city including the governor's house.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "environment"
+  },
+  {
+   "year": 1955,
+   "text": "Bandar Abbas was a small fishing port with approximately 17,000 residents.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1977,
+   "text": "The Iranian Navy shifted the bulk of its fleet to a new headquarters.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "Bandar Abbas became the southern terminus of the main North-South corridor.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "Bandar Abbas had grown into a major city according to population records.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Bandar Abbas had a total population of 450,000 estimated residents.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "A powerful explosion occurred at Iran's biggest port of Bandar Abbas.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2025,
+   "text": "A nationwide strike by truck drivers began in Bandar Abbas.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "The Israeli air force conducted airstrikes on the port during the war.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2026,
+   "text": "A strong explosion hit a building in Bandar Abbas, causing major damage.",
+   "url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

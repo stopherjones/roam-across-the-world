@@ -1,0 +1,118 @@
+{
+ "id": "auh",
+ "town": "Abu Dhabi",
+ "source": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+ "pool": [
+  {
+   "year": 1761,
+   "text": "A hunting party led by Sheikh Dhiyab discovered fresh water, establishing a settlement.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "Petroleum Development Trucial Coast Ltd entered into a concession agreement to explore for oil.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1958,
+   "text": "Oil was discovered in the Umm Shaif field using a marine drilling platform.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1968,
+   "text": "Al Maqta Bridge was built as the first connection to the island.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "civic"
+  },
+  {
+   "year": 1971,
+   "text": "Abu Dhabi and five other emirates formed the United Arab Emirates.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1995,
+   "text": "The Internet was introduced into Abu Dhabi.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "The per capita income grew by 9 percent, providing a high GDP per capita.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "The Abu Dhabi Jiujitsu Schools Program began under the patronage of Mohammed bin Zayed Al Nahyan.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "The government diversified its economic plans.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The GDP per capita reached forty-nine thousand six hundred dollars.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "Khalifa Port opened alongside Musaffah Port.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Abu Dhabi launched Ghadan 21, a string of initiatives to diversify the economy.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "Abu Dhabi hosted the first Special Olympics World Games in the Middle East.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "culture"
+  },
+  {
+   "year": 2021,
+   "text": "The number of passengers who used public ferries reached one hundred fourteen thousand.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "environment"
+  },
+  {
+   "year": 2022,
+   "text": "Abu Dhabi launched autonomous self-driving public transport options in Yas Island.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Abu Dhabi's urban area had an estimated population of two point five million.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "The Madison Square Garden Company confirmed that a second Sphere venue would be built.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "WeRide and Uber announced the launch of Level four fully driverless Robotaxi commercial operations.",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

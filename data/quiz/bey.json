@@ -1,0 +1,130 @@
+{
+ "id": "bey",
+ "town": "Beirut",
+ "source": "https://en.wikipedia.org/wiki/Beirut",
+ "pool": [
+  {
+   "year": 1838,
+   "text": "William Henry Bartlett painted a view of the city with Mount Lebanon in the background.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 1888,
+   "text": "Beirut was made capital of a vilayet in Syria including several surrounding regions.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "Lebanon achieved independence and Beirut became the capital city.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1954,
+   "text": "Beirut International Airport was opened on 23 April.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1956,
+   "text": "The banking secrecy law subjected all Lebanese and foreign banks to professional secrecy.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1970,
+   "text": "The French and English publication L'Orient Le Jour began publishing newspapers in Beirut.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "Tawfiq Yusuf Awwad published his novel Death In Beirut taking place in the late 1960s.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "The Lebanese Civil War broke out throughout the country ending a relative era of prosperity.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1977,
+   "text": "Ghada al-Samman published Beirut Nightmares describing the city during the civil war.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "French and US barracks were bombed killing hundreds of servicemen and civilians.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2000,
+   "text": "The Saint Joseph University opened the first prehistory museum in the Arabic Middle East.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Beirut hosted the Francophonie and Arab League summits.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Rafic Hariri was assassinated near the Saint George Hotel.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "Israeli bombardment caused damage during the Lebanon War especially in the southern suburbs.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "Nadine Labaki directed the film Caramel telling the story of five women in a beauty salon.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Violent clashes broke out briefly between government allies and opposition forces before army handover.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2009,
+   "text": "Beirut hosted the Jeux de la Francophonie.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "A car bomb killed eight people in the Achrafiyeh neighbourhood including Brigadier General Wissam al-Hassan.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2013,
+   "text": "The Mim Museum opened to the public as a private mineral museum.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Beirut was selected to be among the New 7 Wonders of Cities.",
+   "url": "https://en.wikipedia.org/wiki/Beirut",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "promptTokens": 1927,
+  "completionTokens": 2009,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1938,
+   "theme": "commerce_industry",
+   "event": "Well No. 7 started significant production by March.",
+   "quote": "However, by 4 March 1938, Well No.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

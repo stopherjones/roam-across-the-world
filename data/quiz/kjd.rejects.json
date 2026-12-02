@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2440,
+  "completionTokens": 2411,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 999,
+   "theme": "power_conflict",
+   "event": "The city of Khujand came under the rule of the Kara-Khanid Khanate.",
+   "quote": "It came under the rule of the Kara-Khanid Khanate in 999 and after the division of Kara Khanids in 1042, it was initially part of Eastern Kara Khanids, and then later passed to the western one.",
+   "stage": "code check",
+   "why": "year out of range"
+  },
+  {
+   "year": 1802,
+   "theme": "power_conflict",
+   "event": "The Kokand Khanate took over Khujand after the Shaybanid dynasty of Bukhara.",
+   "quote": "The Shaybanid dynasty of Bukhara next annexed Khujand, until it was taken over by the Kokand Khanate in 1802, however, Bukhara regained it in 1842 until it was lost a few decades later to Russia.",
+   "stage": "verification",
+   "why": "The source quote states that the Kokand Khanate took over Khujand in 1802, but Bukhara annexed it previously. The claim incorrectly frames the Kokand Khanate taking over *after* the Shaybanid dynasty with respect to the 1802 timeline."
+  }
+ ]
+}

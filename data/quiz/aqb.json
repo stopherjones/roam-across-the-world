@@ -1,0 +1,130 @@
+{
+ "id": "aqb",
+ "town": "Aqaba",
+ "source": "https://en.wikipedia.org/wiki/Aqaba",
+ "pool": [
+  {
+   "year": 1068,
+   "text": "The city of Aqaba was completely destroyed by the Near East earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "environment"
+  },
+  {
+   "year": 1115,
+   "text": "Baldwin I of Jerusalem took over Aqaba without encountering much resistance.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1142,
+   "text": "The garrison of Elyn was further strengthened by Pagan the Butler.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1170,
+   "text": "Saladin sent a squadron to capture Aqaba during his siege of Gaza.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1917,
+   "text": "Ottoman forces withdrew from Aqaba following the Battle of Aqaba.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1918,
+   "text": "Aqaba and Ma'an were officially incorporated into the Kingdom of the Hejaz.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "civic"
+  },
+  {
+   "year": 1965,
+   "text": "King Hussein exchanged desert land for prime coastline south of Aqaba.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "A team from the University of Chicago excavated the Early Muslim city.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The Aqaba Marine Reserve was established inside the southern Gulf of Aqaba.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "environment"
+  },
+  {
+   "year": 2000,
+   "text": "The Aqaba Special Economic Zone Authority was established with administrative responsibilities.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "The Jordanian government allocated a massive site in Aqaba for investment purposes.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "Sabih Al-Masri established AODC through his Astra group to develop the project.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Lloyd's List ranked the Aqaba port as the best container terminal.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Tourism in the Aqaba Zone rose to about 432,000 visitors.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "The Aqaba Container Terminal handled a record number of TEU units.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Construction began on the major investment project under Sahl Dudin.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "Deals worth a massive amount of money were inked in Aqaba.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Aqaba was officially chosen as the Arab Tourism City.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "The city of Aqaba reached a population of nearly 150,000 people.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "The Star Trek themed park project in Aqaba was officially cancelled.",
+   "url": "https://en.wikipedia.org/wiki/Aqaba",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

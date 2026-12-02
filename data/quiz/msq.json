@@ -1,0 +1,118 @@
+{
+ "id": "msq",
+ "town": "Muscat",
+ "source": "https://en.wikipedia.org/wiki/Muscat",
+ "pool": [
+  {
+   "year": 1507,
+   "text": "The Portuguese admiral sailed to Muscat to establish trade relations.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1546,
+   "text": "The Ottoman Turks launched a heavy military bombardment of the town.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1624,
+   "text": "The election of a new Imam changed the regional balance of power.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1648,
+   "text": "An Omani army captured and demolished the high towers of the Portuguese.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1650,
+   "text": "Omani troops attacked the port at night and forced a surrender.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1793,
+   "text": "The capital of the country was officially transferred from Rustaq to Muscat.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "civic"
+  },
+  {
+   "year": 1840,
+   "text": "Ruler Said moved his primary capital to Stone Town in Zanzibar.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1895,
+   "text": "Tribes from the interior attacked Muscat and Muttrah.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1962,
+   "text": "Tribal conflicts in the interior escalated into the Dhofar Rebellion.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1966,
+   "text": "A failed assassination attempt targeted Sultan Said bin Taimur.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1970,
+   "text": "Qaboos bin Said staged a bloodless palace coup in Salalah.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "The first five-year development plan emphasised infrastructural development of Muscat.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "civic"
+  },
+  {
+   "year": 1988,
+   "text": "The prominent financial institution was established in the Central Business District.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Cyclone Gonu struck Muscat causing extensive damage to property and infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "environment"
+  },
+  {
+   "year": 2011,
+   "text": "A magnificent new opera house opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Archaeologists identified an important historical shipwreck off Al-Hallaniyah Island.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "The official population of the Muscat Governorate reached 1.72 million.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "The Al Khuwair Square Flagpole was inaugurated as a massive structure.",
+   "url": "https://en.wikipedia.org/wiki/Muscat",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

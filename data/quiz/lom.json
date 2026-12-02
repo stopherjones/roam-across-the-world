@@ -1,0 +1,130 @@
+{
+ "id": "lom",
+ "town": "Lome",
+ "source": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+ "pool": [
+  {
+   "year": 1880,
+   "text": "Commercial expansion in Lome started around this time driven by customs circumvention and tax evasion.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1884,
+   "text": "Togoland was created as an entity of international law within the German colonial empire.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1890,
+   "text": "A post office was established in Lome as part of infrastructure set up by Germans.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1892,
+   "text": "The construction of the first real road in the country, Lomé-Kpalimé, was undertaken.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1894,
+   "text": "Telephone infrastructure was introduced in Lome by the Germans.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1897,
+   "text": "Lome became the capital of Togoland after expanding through traders.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1904,
+   "text": "A cathedral was built in Lome as part of German infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "culture"
+  },
+  {
+   "year": 1904,
+   "text": "Lome benefited from a port making it the only maritime contact point.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "Electrification was added to Lome by the authorities.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1930,
+   "text": "Lome reached a population total of 15,000 inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1933,
+   "text": "A sharp tax increase plan provoked riots in Lome during January.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1934,
+   "text": "Investments stopped permanently on the Northern Railway in Blitta.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1940,
+   "text": "A drinking water supply was added to the city of Lome.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1950,
+   "text": "The population of Lome stood at only 30,000 residents.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1960,
+   "text": "Togo became independent and the population of Lome increased to 80,000.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1966,
+   "text": "Taipei in Taiwan established a twin city relationship with Lome.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "A free zone opened in the important port of Lome.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1970,
+   "text": "The population of Lome stood at 200,000 people.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "An agreement was first signed in Lome on February 28.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1997,
+   "text": "Shenzhen in China became twinned with the city of Lome.",
+   "url": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

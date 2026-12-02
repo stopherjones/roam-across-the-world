@@ -1,0 +1,76 @@
+{
+ "id": "bbd",
+ "town": "Bobo-Dioulasso",
+ "source": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+ "pool": [
+  {
+   "year": 1710,
+   "text": "Seku Watara established the Kong Empire following the growing influence of Kong region.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1880,
+   "text": "The Grand Mosque of Bobo-Dioulasso was built according to some sources as a political agreement.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "culture"
+  },
+  {
+   "year": 1893,
+   "text": "The Grand Mosque of Bobo-Dioulasso was built according to other sources as a political agreement.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "culture"
+  },
+  {
+   "year": 1896,
+   "text": "The Bobo-Dioula allied with Samory Toure to capture the nearby stronghold of Noumoudara.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1897,
+   "text": "The French briefly occupied Sia after a brief but bloody confrontation on September twenty fifth.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1927,
+   "text": "The French razed the old village of Tunuma and relocated the population to other settlements.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "civic"
+  },
+  {
+   "year": 1932,
+   "text": "A large road artery was built through it and successive urban renewal projects widened streets.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "The Abidjan Railway reached Bobo-Dioulasso, increasing its access to markets, transportation, and communications.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1947,
+   "text": "Reorganization of the colony of Upper Volta attracted business to Bobo-Dioulasso despite Ouagadougou being capital.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "Following national independence, the city became known as the economic capital of the country.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2000,
+   "text": "The city of Bobo-Dioulasso has enjoyed a new growth spurt, gaining in population and vitality.",
+   "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

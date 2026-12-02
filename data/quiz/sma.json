@@ -1,0 +1,130 @@
+{
+ "id": "sma",
+ "town": "San Marino",
+ "source": "https://en.wikipedia.org/wiki/San_Marino",
+ "pool": [
+  {
+   "year": 1243,
+   "text": "The first two captains regent were nominated by the council in San Marino.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1295,
+   "text": "The Crossbow Corps has provided demonstrations of crossbow shooting at festivals in San Marino.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "culture"
+  },
+  {
+   "year": 1463,
+   "text": "San Marino was enlarged by the inclusion of four specific communities.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "civic"
+  },
+  {
+   "year": 1842,
+   "text": "The Gendarmerie of San Marino was established as a militarised law enforcement agency.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1865,
+   "text": "San Marino abolished the death penalty as the first currently existing state.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "civic"
+  },
+  {
+   "year": 1877,
+   "text": "A postal agreement allowed San Marino to issue the first stamps representing sovereignty.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1944,
+   "text": "The bombing of San Marino happened during the military conflict.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1959,
+   "text": "A new infrastructure project in San Marino was inaugurated on August first.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1977,
+   "text": "The border between Montefeltro and Rimini was readjusted to fall within the diocese.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "The personal income tax was introduced in San Marino to enhance fiscal revenue.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1988,
+   "text": "San Marino became a member of the Council of Europe.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "San Marino became a member of the United Nations.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "The airport was officially named Rimini-San Marino Airport after a stake acquisition.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Mirko Tomassoni was elected as captain regent, the first person with disability.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "San Marino: Historic Centre and Mount Titano became part of the UNESCO World Heritage List.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "A new election law raised the threshold for small parties entering Parliament.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2012,
+   "text": "An 800-metre section was reopened as a heritage railway in the City of San Marino.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "The sculpture Dialogue by Michele Chiaruzzi was inaugurated at Saint Anne Chapel.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "Paolo Rondelli was elected as one of the two captains regent in San Marino.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Eight bus routes operate entirely within San Marino as of December.",
+   "url": "https://en.wikipedia.org/wiki/San_Marino",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

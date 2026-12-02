@@ -1,0 +1,130 @@
+{
+ "id": "khk",
+ "town": "Kharkiv",
+ "source": "https://en.wikipedia.org/wiki/Kharkiv",
+ "pool": [
+  {
+   "year": 1654,
+   "text": "Cossacks founded Kharkiv as a fortified settlement.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1805,
+   "text": "Kharkiv University was established in the Palace of Governorate-General.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1841,
+   "text": "The Kharkiv Ukrainian Drama Theatre was built.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1870,
+   "text": "A system of running water was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "environment"
+  },
+  {
+   "year": 1888,
+   "text": "Annunciation Orthodox Cathedral was completed in Kharkiv.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1896,
+   "text": "The oldest zoo in Ukraine was established in Kharkiv.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "environment"
+  },
+  {
+   "year": 1929,
+   "text": "The Kharkiv Academic Theatre of Musical Comedy was founded.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "The Roentgen Institute opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "Grain seizures and forced collectivization created famine conditions known as the Holodomor.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1934,
+   "text": "Stalin had the capital of the Ukrainian SSR moved to Kyiv.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "Nazi Germany captured the city of Kharkiv.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "A final liberation of the city took place.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1952,
+   "text": "The Kharkiv railway station was rebuilt in socialist-realist style.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1970,
+   "text": "Kharkiv was awarded the Order of Lenin by the Soviet decree.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1972,
+   "text": "Karazin Kharkiv National University History Museum was established.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "The Rieger–Kloss organ was installed in the Organ Music Hall.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "The confiscated Kharkiv Choral Synagogue reopened as a synagogue.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "The Kharkiv Oblast approved separate Ukrainian statehood in a referendum.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "The Kharkiv Aviation Institute Museum was founded.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Stables and horse riding facilities at Feldman Ecopark were destroyed.",
+   "url": "https://en.wikipedia.org/wiki/Kharkiv",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

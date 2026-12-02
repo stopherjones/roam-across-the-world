@@ -1,0 +1,130 @@
+{
+ "id": "djb",
+ "town": "Djibouti City",
+ "source": "https://en.wikipedia.org/wiki/Djibouti_City",
+ "pool": [
+  {
+   "year": 1888,
+   "text": "The settlement was founded by the French on land leased from sultans.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1896,
+   "text": "The settlement was made the capital of French Somaliland.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1896,
+   "text": "Léonce Lagarde became the first governor of the French Somali Coast.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "The Fontainebleau steamer carrying cotton caught fire while approaching Djibouti.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1933,
+   "text": "Djibouti was the first town to be wired to electricity in French Somaliland.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "An oil terminal was built in Djibouti.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1940,
+   "text": "Djibouti was hit by Italian airstrikes that killed many people.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1942,
+   "text": "Colonel Raynal's troops crossed back into French Somaliland completing its liberation.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "Djibouti received the status of overseas territory.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1948,
+   "text": "A new currency called the Côte Française des Somalis was created.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1948,
+   "text": "The airport was opened approximately 6 kilometres from the city centre.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1953,
+   "text": "A military tribunal acquitted the returning official sparking outrage in Djibouti.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1965,
+   "text": "The Théâtre des Salines opened as an important cultural landmark.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1966,
+   "text": "French President General Charles de Gaulle visited and faced demonstrations and rioting.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1967,
+   "text": "A second plebiscite was held to determine the fate of the territory.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1977,
+   "text": "Djibouti declared Independence and served as the administrative and commercial capital.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "The Djiboutian government started construction on the Doraleh Container Terminal.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The Regional Somali Language Academy was established with headquarters in the city.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Governments launched the Regional Somali Language Academy at a ceremony in Djibouti City.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "The 100 km section of Djibouti side was inaugurated in a new station ceremony.",
+   "url": "https://en.wikipedia.org/wiki/Djibouti_City",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

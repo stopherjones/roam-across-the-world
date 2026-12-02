@@ -1,0 +1,70 @@
+{
+ "id": "cky",
+ "town": "Conakry",
+ "source": "https://en.wikipedia.org/wiki/Conakry",
+ "pool": [
+  {
+   "year": 1885,
+   "text": "Two island villages comprising the city had fewer than five hundred inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  },
+  {
+   "year": 1887,
+   "text": "Britain ceded the island to France, and the city was essentially founded.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  },
+  {
+   "year": 1904,
+   "text": "The city became the capital of French Guinea and prospered as an export port.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "Guinea gained independence, and the population of the city began to boom.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  },
+  {
+   "year": 1970,
+   "text": "Portuguese forces and Guinean loyalists landed near the capital to attack the city.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1980,
+   "text": "The population of the city reached six hundred thousand inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "The local government of the city was decentralized between five municipal communes.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Much of the city had no traffic lighting in the overnight hours.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "One hundred fifty-seven people died during protests when the military junta opened fire.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2025,
+   "text": "The population reached over three million four hundred thousand residents.",
+   "url": "https://en.wikipedia.org/wiki/Conakry",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

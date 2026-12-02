@@ -1,0 +1,130 @@
+{
+ "id": "tku",
+ "town": "Turku",
+ "source": "https://en.wikipedia.org/wiki/Turku",
+ "pool": [
+  {
+   "year": 1150,
+   "text": "English bishop Henry baptised the first Finns into Christianity according to legend.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 1154,
+   "text": "Early literary sources such as a world map mention Turku.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 1229,
+   "text": "Pope Gregory IX first mentioned the town of Aboa in his Bulla.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 1300,
+   "text": "Turku Cathedral was consecrated in the presence of religious figures.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 1640,
+   "text": "The first university in Finland was founded in Turku by order.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 1676,
+   "text": "Turku was the meeting place for the States of Finland.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 1771,
+   "text": "The first Finnish newspaper was begun in Turku in Swedish.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 1790,
+   "text": "The oldest musical ensemble in Finland traced its origins to establishment.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 1809,
+   "text": "Finland became an autonomous grand duchy of the Russian Empire after war.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1812,
+   "text": "Emperor Alexander I of Russia decided to move the capital from Turku.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 1957,
+   "text": "Turkuseura-Åbosamfundet ry was established as a bilingual historical society.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 1959,
+   "text": "Hotel Phoenix was torn down for an apartment building.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "The city of Turku was declared the Christmas City.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "Students from Tampere began annually visiting Turku for custom leaping.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Turku was named European Capital of Culture alongside Tallinn.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Turku-TV stopped operating as a regional television station.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Minna Arve assumed office as the mayor of Turku.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Turku suspended the agreement with Saint Petersburg due to conflict.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2022,
+   "text": "Aura Fest debuted as a new city-based festival.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  },
+  {
+   "year": 2026,
+   "text": "The orchestra relocated from Turku Concert Hall to the new hall.",
+   "url": "https://en.wikipedia.org/wiki/Turku",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

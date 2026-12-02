@@ -1,0 +1,130 @@
+{
+ "id": "clj",
+ "town": "Cluj-Napoca",
+ "source": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+ "pool": [
+  {
+   "year": 1213,
+   "text": "The first written mention of the city's current name occurred under the Medieval Latin name Castrum Clus.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "civic"
+  },
+  {
+   "year": 1316,
+   "text": "Cluj was granted the status of a city as a reward for the Saxons.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "civic"
+  },
+  {
+   "year": 1530,
+   "text": "The Renaissance workshop was formed and supported by the Transylvanian princes.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1699,
+   "text": "The city became part of the Habsburg monarchy under a specific treaty.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1801,
+   "text": "The new college building of the Neo-classical Calvinist church was established.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1872,
+   "text": "A modern university was founded to promote the integration of Transylvania into Hungary.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "An open-air park, the oldest of its kind in Romania, dates back to this year.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "The completion of the monumental Orthodox cathedral took place across from the theatre.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1955,
+   "text": "The Transylvania Philharmonic was founded to give classical music concerts.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "The Hungarian Theatre building underwent an avant-garde renovation acquiring a modernist style.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "The castle was used as a set for Liviu Ciulei's film Forest of the Hanged.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1965,
+   "text": "Toamna Muzicală Clujeană has taken place annually since this year.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1974,
+   "text": "The Communist government changed the name of the city by adding Napoca to it.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "civic"
+  },
+  {
+   "year": 1976,
+   "text": "A person was institutionalised in the Ștei psychiatric facility following an investigation.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "The city was the production site of the Romanian drama Undeva în Est.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "A Mozart Festival has taken place annually starting from this year.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "The Opera Ball was established at the Romanian National Opera.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The Hungarian-language film A Részleg was produced in the city.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The museum was nominated to be European Museum of the Year.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Twelve storeys were completed after four years of work to house offices for the bank.",
+   "url": "https://en.wikipedia.org/wiki/Cluj-Napoca",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

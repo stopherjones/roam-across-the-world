@@ -1,0 +1,130 @@
+{
+ "id": "ljb",
+ "town": "Ljubljana",
+ "source": "https://en.wikipedia.org/wiki/Ljubljana",
+ "pool": [
+  {
+   "year": 1291,
+   "text": "Trade-oriented private schools started operating within the city of Ljubljana.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1563,
+   "text": "The Carniolan Estates' School was established in the period of Slovene Reformation.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1569,
+   "text": "The first public library was established as the Carniolan Estates' Library.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1597,
+   "text": "Jesuits established the Jesuit College intended to transmit general education locally.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1688,
+   "text": "The Dismas Fraternity society was formed by leading scientists and public workers.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1693,
+   "text": "The Academia Operosorum Labacensium was founded and lasted until the eighteenth century.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "Ljubljana became the capital of the Drava Banovina, a Yugoslav province.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1929,
+   "text": "The first ice hockey club in Slovenia was established as SK Ilirija.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1938,
+   "text": "The Slovenian Academy of Sciences and Arts was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 1941,
+   "text": "Fascist Italy occupied the city during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1959,
+   "text": "The tram system was abolished in favor of automobiles across streets.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1986,
+   "text": "Ljubljana became part of the WHO European Healthy Cities Network.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "environment"
+  },
+  {
+   "year": 1991,
+   "text": "Slovenia became independent and Ljubljana became the capital of the newly formed state.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "Buildings and space were turned into art galleries, artist studios, and seven nightclubs.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Danica Simšič served as the mayor of the municipality during this decade.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "Independent Slovenia joined the European Union.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "A funicular linked the city centre to the castle.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Zoran Janković became the mayor of Ljubljana after winning popular vote.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "The Ljubljana Stock Exchange was purchased by the Vienna Stock Exchange.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "The Municipal City Library of Ljubljana was established as the central library.",
+   "url": "https://en.wikipedia.org/wiki/Ljubljana",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "cst",
+ "town": "Constanta",
+ "source": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+ "pool": [
+  {
+   "year": 1186,
+   "text": "Tomis was seized by the Second Bulgarian Empire during the Uprising of Asen and Peter.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1860,
+   "text": "A railroad was laid linking Constanța to Cernavodă.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1869,
+   "text": "The Hünkar Mosque was completed.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "culture"
+  },
+  {
+   "year": 1878,
+   "text": "Constanța and Northern Dobruja were ceded by the Ottoman Empire to Romania after the war.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1880,
+   "text": "The cornerstone of the Constanța Casino was laid on the shore of the Black Sea.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "culture"
+  },
+  {
+   "year": 1887,
+   "text": "The sculptor Ettore Ferrari designed a statue of Ovid which gave its name to the square.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "culture"
+  },
+  {
+   "year": 1910,
+   "text": "King Carol I built the Grand Mosque of Constanța, originally called the Carol I Mosque.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "culture"
+  },
+  {
+   "year": 1916,
+   "text": "Central Powers occupied Constanța during World War I.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1918,
+   "text": "Allied troops liberated Constanța after the Bulgarian capitulation.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "Some 3,144 new companies were established in Constanța and its neighbouring localities.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Vergil Chițac has been mayor since being elected and was later re-elected.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "Renovation of the Constanța Casino building finally began.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "culture"
+  },
+  {
+   "year": 2026,
+   "text": "A stray Ukrainian naval drone exploded in the port, prompting the evacuation of people.",
+   "url": "https://en.wikipedia.org/wiki/Constan%C8%9Ba",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

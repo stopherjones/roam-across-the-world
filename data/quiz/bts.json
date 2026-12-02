@@ -1,0 +1,130 @@
+{
+ "id": "bts",
+ "town": "Bratislava",
+ "source": "https://en.wikipedia.org/wiki/Bratislava",
+ "pool": [
+  {
+   "year": 1002,
+   "text": "The name Pozsony was first mentioned in Establishing charter of the abbey.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 1291,
+   "text": "The city received its first known town privileges from the Hungarian King.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 1405,
+   "text": "King Sigismund made a confirmation and expansion of privileges for the city.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 1436,
+   "text": "King Sigismund authorised the town to use its own coat of arms.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 1465,
+   "text": "King Matthias Corvinus founded Universitas Istropolitana as the first university.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "culture"
+  },
+  {
+   "year": 1536,
+   "text": "The city was designated the new capital of Hungary after Ottoman advances.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1762,
+   "text": "Wolfgang Amadeus Mozart gave a concert in the Pálffy Palace.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Bratislava was declared the capital of the first independent Slovak Republic.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "American bombers carried out major air raids including the bombing of the refinery Apollo.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Bratislava was liberated by the Soviet Red Army 2nd Ukrainian Front.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "The Slavín military cemetery was unveiled in honour of Soviet Army soldiers.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "culture"
+  },
+  {
+   "year": 1962,
+   "text": "The first agreement was signed with the city of Perugia in Italy.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "The city was occupied by Warsaw Pact troops after an unsuccessful liberalization attempt.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "Dissidents anticipated the fall of Communism with the Bratislava candle demonstration.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "The Bratislava Stock Exchange was founded as organiser of the public securities market.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "Bratislava once again became the capital of the newly formed independent Slovak Republic.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The city was featured as a setting in the comedy film Eurotrip.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "culture"
+  },
+  {
+   "year": 2021,
+   "text": "A new bus station attached to a shopping mall and Nivy Tower was opened.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2022,
+   "text": "Matúš Vallo won the election as an independent candidate for mayor.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Tourism in Bratislava rebounded to approximately 1.2 million annual visitors.",
+   "url": "https://en.wikipedia.org/wiki/Bratislava",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

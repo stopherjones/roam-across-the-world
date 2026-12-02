@@ -1,0 +1,130 @@
+{
+ "id": "spb",
+ "town": "St Petersburg",
+ "source": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+ "pool": [
+  {
+   "year": 1703,
+   "text": "Peter the Great founded the city on the site of a captured Swedish fortress.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1703,
+   "text": "A wooden house was built for Peter I on the shore of the Neva.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1712,
+   "text": "Peter moved the capital from Moscow to Saint Petersburg.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1714,
+   "text": "Peter the Great established the collection of the Kunstkamera to collect curiosities.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1724,
+   "text": "The Saint Petersburg Mint was founded as one of the largest mints worldwide.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1725,
+   "text": "Peter died at age fifty-two in Saint Petersburg.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1927,
+   "text": "Leopold Teplitsky founded the First Concert Jazz Band among early Soviet jazz groups.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "Pulkovo airport was opened to passengers as a small aerodrome.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1934,
+   "text": "Sergei Kirov was assassinated under suspicious circumstances, becoming the Great Purge pretext.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "German forces besieged Leningrad following the Axis invasion of the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1955,
+   "text": "The Leningrad Metro underground rapid transit system opened with its first stations.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "The Saint Petersburg Metro was opened, eventually featuring 6 lines and 75 stations.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Aleksandr Bronevitsky and Edita Piekha founded the popular ensemble Druzhba.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "The first jazz appreciation society in the Soviet Union was founded as J58.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1962,
+   "text": "The Saint Petersburg TV Tower was constructed at 310 metres tall.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1965,
+   "text": "A law acknowledging the honorary title of Hero City passed during the Brezhnev era.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "Boris Grebenshchikov founded the band Aquarium which grew to huge popularity.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "Joseph Brodsky received the Nobel Prize in Literature as a notable writer.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "The Message to Man International Documentary Film Festival was inaugurated during the White Nights.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Voters supported restoring the city's original name during a referendum.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

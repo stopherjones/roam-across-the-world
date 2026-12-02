@@ -1,0 +1,130 @@
+{
+ "id": "chs",
+ "town": "Chisinau",
+ "source": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+ "pool": [
+  {
+   "year": 1436,
+   "text": "The monastery village was founded, later becoming the capital city.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "civic"
+  },
+  {
+   "year": 1812,
+   "text": "The eastern half of Moldavia was ceded by the Ottomans to the Russian Empire.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1836,
+   "text": "The construction of the Kishinev Cathedral and its belfry was finished.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 1840,
+   "text": "The building of the Triumphal Arch was successfully completed by architects.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "civic"
+  },
+  {
+   "year": 1871,
+   "text": "The city was linked by rail with Tiraspol for transportation development.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1903,
+   "text": "A large anti-Semitic riot was organized in the town during April.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1927,
+   "text": "The Stephen the Great Monument was erected by a notable sculptor.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "The first higher education institution in Bessarabia was established.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The first radio station in Chișinău was launched by the broadcaster.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "Bessarabia was annexed by the Soviet Union from Romania.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1940,
+   "text": "A devastating earthquake occurred measuring high on the Richter scale.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "environment"
+  },
+  {
+   "year": 1944,
+   "text": "The city was captured by the Red Army during a military offensive.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "The first TV station in the city was launched under new leadership.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 1977,
+   "text": "The city was again jolted by a devastating natural earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "environment"
+  },
+  {
+   "year": 1978,
+   "text": "The Intourist Hotel was completed as a flagship property.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1982,
+   "text": "The city was officially twinned with Kingston Upon Hull in England.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "The city inaugurated a public monument centred on a bronze statue.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The cathedral belfry was rebuilt following demolition in Soviet times.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "The country's first Christian university opened its doors to students.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "The court ruled that the international airport will return to ownership.",
+   "url": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

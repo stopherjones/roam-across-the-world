@@ -1,0 +1,130 @@
+{
+ "id": "rig",
+ "town": "Riga",
+ "source": "https://en.wikipedia.org/wiki/Riga",
+ "pool": [
+  {
+   "year": 1158,
+   "text": "German traders established a nearby outpost in Riga during this time period.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1201,
+   "text": "Bishop Albert transferred the seat of the Livonian bishopric to Riga.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1282,
+   "text": "The city of Riga became a member of the Hanseatic League.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1522,
+   "text": "Riga officially accepted the Reformation, ending the power of archbishops.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 1621,
+   "text": "King Gustavus Adolphus took control of Riga during the Polish-Swedish War.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1710,
+   "text": "Tsar Peter the Great besieged and captured Riga during a plague outbreak.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1940,
+   "text": "Soviet forces invaded Latvia and occupied critical infrastructure offices in Riga.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "The Nazis relocated all Jewish residents from Riga into a newly created ghetto.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "The Soviet Red Army successfully reconquered the city of Riga.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1995,
+   "text": "Twenty Latvian banks helped organise the first local stock exchange in Riga.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2000,
+   "text": "Skonto Stadium was built as a football stadium in the city",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Riga proudly hosted the Eurovision Song Contest.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Low-cost airlines arrived, resulting in cheaper flights and a substantial increase in tourists.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Xiaomi Arena was built as the main venue for ice hockey",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "FS Metta-LU was founded as an organization",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Dinamo Riga was established as a professional ice hockey club",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "JDFS Alberts was founded as a football school in the city",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "A tragic supermarket roof collapse occurred in the Zolitūde neighbourhood.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "Riga served as the European Capital of Culture alongside Umeå in Sweden.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "The city was officially named as the European Region of Gastronomy.",
+   "url": "https://en.wikipedia.org/wiki/Riga",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "tkb",
+ "town": "Turkmenbashi",
+ "source": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+ "pool": [
+  {
+   "year": 1940,
+   "text": "Saparmurat Atayevich Niyazov was born in Gypjak, in the outskirts of Ashgabat.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "civic"
+  },
+  {
+   "year": 1948,
+   "text": "His mother and two brothers were killed in the devastating Ashgabat earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "environment"
+  },
+  {
+   "year": 1959,
+   "text": "After finishing school Niyazov worked as an instructor in the Turkmen trade-union exploratory committee.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "civic"
+  },
+  {
+   "year": 1962,
+   "text": "Niyazov started his political career, becoming a member of the Communist Party.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1967,
+   "text": "He received a diploma as an electrical engineer from the Leningrad Polytechnic Institute.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "Niyazov rose to become First Secretary of the Communist Party of the Turkmen SSR.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "Soviet Turkmenistan proclaimed Turkmen the state language as a part of perestroika reforms.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "The Turkmen Supreme Soviet declared Turkmenistan independent and appointed Niyazov as president.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1992,
+   "text": "The Turkmenistani presidential election featured Niyazov as the sole candidate.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1994,
+   "text": "Niyazov's father was awarded the honorary title of Hero of Turkmenistan.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1995,
+   "text": "The full independence of Turkmenistan was recognised by a UN General Assembly resolution.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "Niyazov met with Sayid Abdulloh Nuri in Tehran to inform him about CIS peacekeepers.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1998,
+   "text": "Niyazov closed the Academy of Sciences of Turkmenistan.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Parliament declared Niyazov President for life after hand-picking all candidates.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2000,
+   "text": "Niyazov inaugurated the Walk of Health to improve the health of his population.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "He finished writing his book Ruhnama in honour of whom September was renamed.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Niyazov's motorcade was fired upon at about 7 a.m. in the morning.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "He decreed that men should no longer wear long hair or beards.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Niyazov ordered the closure of all hospitals outside Ashgabat.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Turkmenistan set free 10,056 prisoners, including foreign nationals from 11 countries.",
+   "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

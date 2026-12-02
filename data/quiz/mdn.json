@@ -1,0 +1,130 @@
+{
+ "id": "mdn",
+ "town": "Medina",
+ "source": "https://en.wikipedia.org/wiki/Medina",
+ "pool": [
+  {
+   "year": 1162,
+   "text": "Nuruddin Zengi ordered the construction of a new wall to encompass new urban areas.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1258,
+   "text": "Medina was threatened by lava from the Harrat Rahat volcanic region but was saved.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "environment"
+  },
+  {
+   "year": 1297,
+   "text": "The iconic Green Dome found its beginnings as a cupola built under Mamluk Sultan.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "culture"
+  },
+  {
+   "year": 1517,
+   "text": "The first Ottoman period began with Selim I conquest of Mamluk Egypt.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1532,
+   "text": "Suleiman the Magnificent built a secure fortress and a strong castle to protect the city.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "A large number of date varieties along with other vegetables were grown in the area.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1961,
+   "text": "The Islamic University of Madinah was established as the oldest higher education institution.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "The world largest Quran publisher was established in the city to employ local people.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "The larger industrial area was established and managed by the Saudi Authority for Industrial Cities.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The Knowledge Economic City was founded as a Saudi Arabian joint stock company in the city.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The Dar Al Madinah Museum opened to uncover the architectural and urban heritage history.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "The university expanded its academic programs by establishing the College of Science.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "The bus transport system in Medina was established by the MMDA and operated by SAPTCO.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "The airport project was announced as the world best by an annual global best projects competition.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "The MMDA announced Darb as Sunnah Project to develop Quba a Road into a pedestrian avenue.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "The MMDA launched the Madinah Sightseeing Bus service for visitors in the city.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "The Madinah Arts Center was founded to focus on modern and contemporary arts in Medina.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "The MMDA launched the Madinah Forum of Arabic Calligraphy as an annual celebration event.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "The Haramain High Speed Railway came into operation linking Medina and Mecca.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "The calligraphy center was renamed and upgraded into an international hub for Arabic Calligraphers.",
+   "url": "https://en.wikipedia.org/wiki/Medina",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

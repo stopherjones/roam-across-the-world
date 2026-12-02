@@ -1,0 +1,106 @@
+{
+ "id": "jub",
+ "town": "Juba",
+ "source": "https://en.wikipedia.org/wiki/Juba",
+ "pool": [
+  {
+   "year": 1920,
+   "text": "Juba was established in a small Bari village by the Church Missionary Society.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 1927,
+   "text": "Major construction of the new city of Juba was underway by this time.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "Traders from Rejaf relocated to the new city of Juba.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1930,
+   "text": "The Governor's office of Mongalla was moved to the city.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "The British administration began implementing a policy of uniting the north and south.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "A mutiny of southern soldiers in Torit sparked the First Sudanese Civil War.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "Juba became the capital of the Autonomous Government of Southern Sudan.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Several regional and international businesses established a presence in Juba.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Juba became the national capital of South Sudan after its independence.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The city council was formed to lead the city of Juba.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The government announced the capital would move from Juba to Ramciel.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "Clashes between political forces spread mass violence in the city suburbs.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "Nearly two hundred people were killed in a tanker explosion in Juba.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "environment"
+  },
+  {
+   "year": 2016,
+   "text": "Clashes began again when leaders agreed to share power in the city.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2023,
+   "text": "Adil Anthony removed Allah-Jabu from his position in the administration.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Refugees arrived in the city following the beginning of the Sudan Conflict.",
+   "url": "https://en.wikipedia.org/wiki/Juba",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

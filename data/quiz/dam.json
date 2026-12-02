@@ -1,0 +1,130 @@
+{
+ "id": "dam",
+ "town": "Damascus",
+ "source": "https://en.wikipedia.org/wiki/Damascus",
+ "pool": [
+  {
+   "year": 1837,
+   "text": "Letitia Elizabeth Landon published poetical illustration Cafes in Damascus in Fisher's Drawing Room Scrap Book.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "culture"
+  },
+  {
+   "year": 1908,
+   "text": "The Committee of Union and Progress government was established in Istanbul.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1918,
+   "text": "Residents fired on the retreating Turkish troops as allied forces approached.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1919,
+   "text": "The Arab Academy of Science was established to position the city globally.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "culture"
+  },
+  {
+   "year": 1920,
+   "text": "A French army commanded by General Mariano Goybet entered Damascus after a battle.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "French forces suppressed the Great Syrian Revolt by bombing and shelling the city.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1928,
+   "text": "The Arab Academy of Science grew to include 109 members.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "culture"
+  },
+  {
+   "year": 1941,
+   "text": "Damascus was captured from Vichy French forces by a mixed allied force.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The French agreed to withdraw following British intervention during the Levant Crisis.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1954,
+   "text": "An annual international trade exposition began holding events every fall in Damascus.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1963,
+   "text": "Ba'athist rule started while Damascus remained the capital of the country.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "The fifth Pan Arab Games were successfully held in the city of Damascus.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "civic"
+  },
+  {
+   "year": 1979,
+   "text": "The Old City of Damascus was listed as a World Heritage Site by UNESCO.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "The seventh Pan Arab Games were hosted within the city of Damascus.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Beit al-Mamlouka began serving as a luxury boutique hotel within the old city.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Souq al-Atiq, a protected buffer zone, was destroyed entirely in three days.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "The local government announced the demolition of Old City buildings along rampart walls.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "The World Monument Fund recognized the Old City and Bab Tuma district as endangered.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The World Monuments Fund placed the Old City on its endangered sites Watch List.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "environment"
+  },
+  {
+   "year": 2008,
+   "text": "Damascus was chosen to serve as the Arab Capital of Culture.",
+   "url": "https://en.wikipedia.org/wiki/Damascus",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

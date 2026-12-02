@@ -1,0 +1,130 @@
+{
+ "id": "mnc",
+ "town": "Monaco",
+ "source": "https://en.wikipedia.org/wiki/Monaco",
+ "pool": [
+  {
+   "year": 1191,
+   "text": "The Holy Roman Empire granted Monaco to the Genoese people.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1215,
+   "text": "Monaco was refounded as a colonial territory of Genoa.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "civic"
+  },
+  {
+   "year": 1297,
+   "text": "The House of Grimaldi captured and ruled Monaco since this year.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1419,
+   "text": "The Grimaldi family purchased Monaco to become official rulers.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1612,
+   "text": "Honoré II began styling himself as Prince of Monaco.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1793,
+   "text": "Revolutionary forces captured Monaco and occupied the territory.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "The Italian Army invaded and occupied Monaco.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "German forces executed Resistance leaders in the territory.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "The Association Culturelle Israélite de Monaco was founded in Monte Carlo.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "culture"
+  },
+  {
+   "year": 1949,
+   "text": "Rainier III succeeded to the throne after his grandfather died.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1956,
+   "text": "Prince Rainier married American actress Grace Kelly.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "Charles de Gaulle blockaded Monaco over tax haven status.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1971,
+   "text": "Monaco achieved a winning result in the Eurovision Song Contest.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "The local diocese was raised to a non-metropolitan archbishopric as the Archdiocese of Monaco.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "Monaco became a full member of the United Nations.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The International School of Monaco was founded as an international school option.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The Audiovisual Institute of Monaco was founded.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "The minting of the new euro coins started early in preparation for circulation.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "A new treaty between France and Monaco specified succession terms.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "Monaco was granted the right to use its own designs on euro coins.",
+   "url": "https://en.wikipedia.org/wiki/Monaco",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

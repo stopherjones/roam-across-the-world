@@ -1,0 +1,130 @@
+{
+ "id": "jrs",
+ "town": "Jerusalem",
+ "source": "https://en.wikipedia.org/wiki/Jerusalem",
+ "pool": [
+  {
+   "year": 1300,
+   "text": "The Birds Head Haggadah was published around this time for Passover",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 1538,
+   "text": "The city walls were rebuilt for a last time around Jerusalem.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1912,
+   "text": "An ophthalmologist opened Jerusalem's first eye clinic in the Ticho House building.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "civic"
+  },
+  {
+   "year": 1923,
+   "text": "The Islamic Museum on the Temple Mount was established.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 1947,
+   "text": "Jerusalem was to be established as a corpus separatum under United Nations administration.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "Armistice agreements resulted in the division of Jerusalem into two parts.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1961,
+   "text": "The Israel Festival has been held annually since this year.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 1967,
+   "text": "Israel occupied East Jerusalem from Jordan following the Six-Day War.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "The Jerusalem Cinematheque was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "Israel passed the Jerusalem Law referring to the city as undivided.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1981,
+   "text": "The Old City became a World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Palestinians in East Jerusalem have received only thirty percent of building permits",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "Orient House reopened as a Palestinian guesthouse.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "The municipal complex opened in a new location.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "The United States Congress passed the Jerusalem Embassy Act.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2000,
+   "text": "The Statistical Yearbook listed thousands of synagogues, churches, and mosques",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Uri Lupolianski was elected as the mayor of Jerusalem.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "Al-Hoash was established as a gallery for Palestinian art.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "High tech companies provided 12,000 jobs in the city.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2024,
+   "text": "Jerusalem had a total population of over one million residents.",
+   "url": "https://en.wikipedia.org/wiki/Jerusalem",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

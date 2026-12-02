@@ -1,0 +1,130 @@
+{
+ "id": "eil",
+ "town": "Eilat",
+ "source": "https://en.wikipedia.org/wiki/Eilat",
+ "pool": [
+  {
+   "year": 1861,
+   "text": "Exploration of ancient sites in the area began.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "culture"
+  },
+  {
+   "year": 1949,
+   "text": "The abandoned police post was taken without a fight during Operation Uvda.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "The name Eilat was given to the abandoned frontier post of Umm al-Rashrāsh.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  },
+  {
+   "year": 1949,
+   "text": "Eilat Airport was built in the region.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1955,
+   "text": "The town's development accelerated when the population reached about 500 people.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Egypt closed the Straits of Tiran to Israeli shipping, blockading the port.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1961,
+   "text": "The population of the town grew to reach a total of 5,300.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "Yoseftal Medical Center and the Eilat-Ashkelon pipeline were completed.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "A reservist special forces unit of the IDF was formed for counter-terrorism.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "Peace treaties were signed with Egypt allowing borders to be opened.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1985,
+   "text": "The city of Eilat officially became a free trade zone.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1989,
+   "text": "Remains of the biblical location were found and excavated.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "A peace treaty was signed with Jordan, opening borders.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "The Eilat bakery bombing took place, killing three civilian bakers.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2011,
+   "text": "Terrorists infiltrated across the Sinai border to execute multiple attacks on Highway 12.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2012,
+   "text": "Israel signed an agreement with China to build a high-speed railway.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The border security fence was completed in January.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "The former Eilat Airport was closed following the opening of Ramon Airport.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "Ramon International Airport began handling commercial domestic and international flights.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2022,
+   "text": "Voters in Eilat cast their ballots in the national election.",
+   "url": "https://en.wikipedia.org/wiki/Eilat",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "osh",
+ "town": "Osh",
+ "source": "https://en.wikipedia.org/wiki/Osh",
+ "pool": [
+  {
+   "year": 1876,
+   "text": "The Russian Empire occupied and annexed the city of Osh.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1939,
+   "text": "Osh began serving as the administrative center of Osh Region.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "The first Western-style supermarket, Narodnyj, opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "President Kurmanbek Bakiyev took refuge in Osh to hide from protesters.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2010,
+   "text": "Bakiyev supporters took over government buildings and seized the airport in Osh.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2010,
+   "text": "Riots erupted in Osh, killing at least 81 and injuring hundreds.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2012,
+   "text": "The second-largest mosque in the country was built in Osh.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "culture"
+  },
+  {
+   "year": 2021,
+   "text": "The city reached an ethnically mixed population of 322,164 people.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "The historic outdoor activity bazaar along the Ak-Buura River was demolished.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2025,
+   "text": "A tall Lenin statue at the main square was taken down.",
+   "url": "https://en.wikipedia.org/wiki/Osh",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

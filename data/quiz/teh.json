@@ -1,0 +1,130 @@
+{
+ "id": "teh",
+ "town": "Tehran",
+ "source": "https://en.wikipedia.org/wiki/Tehran",
+ "pool": [
+  {
+   "year": 1035,
+   "text": "The Oghuz Turks invaded Rhages in this year.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1404,
+   "text": "Castilian ambassador Ruy González de Clavijo visited Tehran on a journey.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1618,
+   "text": "Italian traveler Pietro della Valle passed through Tehran overnight.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1627,
+   "text": "English traveler Thomas Herbert entered Tehran and mentioned it.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1786,
+   "text": "Agha Mohammad Khan chose Tehran as the capital of Iran.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1904,
+   "text": "The first movie theater in Tehran was established by Mirza Ebrahim Khan.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "Changes to the urban fabric began with the street-widening act.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "The old citadel and city walls were demolished to create transportation networks.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "civic"
+  },
+  {
+   "year": 1943,
+   "text": "Tehran was the site of the Tehran Conference attended by U.S.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "The planning organization of Iran was established resulting in socioeconomic development plans.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "The Parks and Green Spaces Organization of Tehran was established for urban nature protection.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "environment"
+  },
+  {
+   "year": 1967,
+   "text": "The Vahdat Hall was inaugurated and named after prominent Persian poet Rudaki.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1971,
+   "text": "The Azadi Tower was built by the order of the Shah.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "The City Theater of Tehran containing several performance halls was opened.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "The trolleybus system was opened using a fleet of Škoda trolleybuses.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "Heavy snow covered all parts of Tehran in February.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "The 435-meter-high Milad Tower was completed.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Tehran's bus rapid transit was officially inaugurated.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "The Ab-o-Atash Park was founded.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "environment"
+  },
+  {
+   "year": 2012,
+   "text": "The local gurdwara was visited by Indian Prime Minister Manmohan Singh.",
+   "url": "https://en.wikipedia.org/wiki/Tehran",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

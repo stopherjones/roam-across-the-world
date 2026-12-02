@@ -1,0 +1,130 @@
+{
+ "id": "vln",
+ "town": "Vilnius",
+ "source": "https://en.wikipedia.org/wiki/Vilnius",
+ "pool": [
+  {
+   "year": 1323,
+   "text": "Vilnius was first mentioned as the capital of Lithuania in a letter of Gediminas.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1387,
+   "text": "Vilnius gained city rights following the Christianization of Lithuania.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1518,
+   "text": "Doctor and canon Martynas Dušnickis established the first hospital-like institution in Vilnius.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1536,
+   "text": "Grand Duke Sigismund I the Old ordered Ulrich Hosius to build a wooden bridge.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1579,
+   "text": "Vilnius University was established by the Lithuanian Grand Duke Stephen Bathory.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1595,
+   "text": "Mikalojus Dauksa published the first Lithuanian-language book in the Grand Duchy of Lithuania.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1926,
+   "text": "The first bus routes were established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1927,
+   "text": "Jan Bulhak founded the country's first photography club in Vilnius.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1927,
+   "text": "Vilnius's first radio station began broadcasting in the Žvėrynas microdistrict.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "The first Divine Mercy image was painted by Eugeniusz Kazimirowski under Kowalska's supervision.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Vilnius was annexed by Lithuania in September after being part of Poland.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1956,
+   "text": "The first trolleybuses were introduced to the city's transport system.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "Vytautas Straižys and his colleagues created the Vilnius photometric system used in astronomy.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1965,
+   "text": "Lithuania's most modern movie theater named Lietuva opened in Vilnius.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "M-1, the country's first commercial radio station, began broadcasting from Vilnius.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "The Supreme Council of the Lithuanian SSR announced its secession from the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "A large statue of Vladimir Lenin in the centre was removed.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The city was declared a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Chiune Sugihara Sakura Park was established in Šnipiškės.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "environment"
+  },
+  {
+   "year": 2003,
+   "text": "Sunrise Valley Science and Technology Park was founded as a non-profit organization.",
+   "url": "https://en.wikipedia.org/wiki/Vilnius",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 4,
+  "promptTokens": 6520,
+  "completionTokens": 3864,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 2016,
+   "theme": "civic",
+   "event": "A development plan was approved to raise Haifa's population to 330,000 residents by 2025.",
+   "quote": "A development plan approved in 2016 seeks to raise Haifa's population to 330,000 residents by 2025.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  },
+  {
+   "year": 2026,
+   "theme": "power_conflict",
+   "event": "Four civilians were killed during the Iran War when an Iranian missile struck their building.",
+   "quote": "On April 5, during the 2026 Iran War, four civilians were killed when a direct strike by an Iranian missile on their residential building caused a partial collapse.",
+   "stage": "verification",
+   "why": "The claim mentions the year 2026, but the source quote only says 'April 5, during the 2026 Iran War' and does not explicitly state the year is 2026 within the text cleanly, or rather, the year is mentioned in the prompt context but the quote says '2026 Iran War' which inherently contains the year 2026. Wait, let's re-verify: the source quote says 'during the 2026 Iran War', so the year IS supported by the quote text."
+  }
+ ]
+}

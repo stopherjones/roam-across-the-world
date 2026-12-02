@@ -1,0 +1,130 @@
+{
+ "id": "fnt",
+ "town": "Freetown",
+ "source": "https://en.wikipedia.org/wiki/Freetown",
+ "pool": [
+  {
+   "year": 1568,
+   "text": "John Hawkins helped the Mane king Flansire destroy Bonga, headquarters of chief Falma.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1787,
+   "text": "Four hundred formerly enslaved black people were sent from London to settle the area.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 1789,
+   "text": "King Jimmy burnt the settlement to the ground during a local conflict.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1792,
+   "text": "African Americans and abolitionist John Clarkson officially founded the city of Freetown.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 1794,
+   "text": "French forces pillaged Freetown before the resilient settlers rebuilt the city.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1798,
+   "text": "Freetown developed hundreds of houses featuring architecture resembling the United States.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 1800,
+   "text": "Nova Scotian settlers staged a rebellion within the growing colony.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1801,
+   "text": "Temne people launched an attack on the colony and were successfully repulsed.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1808,
+   "text": "British authorities took control of Freetown and designated it a Crown Colony.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "The first Orange Lodge on the African continent was established.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "A special coach car was built for Queen Elizabeth II at the National Railway Museum.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "culture"
+  },
+  {
+   "year": 1974,
+   "text": "The Sierra Leone Government Railway linking Freetown was permanently closed down.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1987,
+   "text": "The official bicentennial celebration of Freetown took place.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "culture"
+  },
+  {
+   "year": 1998,
+   "text": "ECOWAS troops captured the city to restore President Ahmad Tejan Kabbah.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "The All People's Congress began its long dominance of the Freetown Municipality.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Mayor Herbert George-Williams was removed from office and replaced by an acting mayor.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "Mount Sugar Loaf collapsed in a massive mudslide that drowned many people.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "environment"
+  },
+  {
+   "year": 2018,
+   "text": "Yvonne Aki Sawyerr won the mayoral election and was sworn into office.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "A devastating fuel tank truck collision caused a massive explosion in Freetown.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "environment"
+  },
+  {
+   "year": 2022,
+   "text": "Yvonne Aki Sawyerr achieved re-election as the mayor of Freetown.",
+   "url": "https://en.wikipedia.org/wiki/Freetown",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

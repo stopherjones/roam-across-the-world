@@ -1,0 +1,130 @@
+{
+ "id": "mhd",
+ "town": "Mashhad",
+ "source": "https://en.wikipedia.org/wiki/Mashhad",
+ "pool": [
+  {
+   "year": 1161,
+   "text": "The Seljuks seized the city, but they spared the sacred area their pillaging.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1220,
+   "text": "Mongol raids caused destruction in Khurasan but left Mashhad relatively intact.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1333,
+   "text": "The Arab traveller Ibn Battuta visited the town and reported abundant fruit trees.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1418,
+   "text": "Goharshad funded the construction of an outstanding mosque beside the shrine.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  },
+  {
+   "year": 1569,
+   "text": "'Imad al-Din Mas'ud Shirazi wrote the earliest Islamic treatise on syphilis.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  },
+  {
+   "year": 1598,
+   "text": "Shah Abbas I finally retook Mashhad from the Özbegs after earlier conflicts.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1928,
+   "text": "Persian poet Mehdi Akhavan-Sales lived from this year until nineteen ninety.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "Yocheved Kashi was born in Mashhad in this year.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1930,
+   "text": "Mahmoud Khayami was born in Mashhad as an industrialist and philanthropist.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1930,
+   "text": "Ali al-Sistani was born approximately on August fourth of this year.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1934,
+   "text": "Shah Reza Hospital was founded as a medical facility.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "A backlash against modernizing anti-religious policies erupted in the shrine.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "Abbas Vaez-Tabasi lived from this year until two thousand sixteen.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1936,
+   "text": "The city's first power station was installed.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "Iran Darroudi was born on September second in Mashhad.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "Noureddin Zarrinkelk was born in Mashhad as an animator and artist.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The first urban transport service began operating with two buses.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "civic"
+  },
+  {
+   "year": 1939,
+   "text": "Seyyed Ali Khamenei lived from this year until two thousand twenty-six.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1940,
+   "text": "Mohammad-Reza Shajarian was born on September twenty-third in Mashhad.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  },
+  {
+   "year": 1942,
+   "text": "Polish refugee children were admitted into Mashhad during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Mashhad",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

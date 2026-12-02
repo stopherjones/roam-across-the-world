@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2630,
+  "completionTokens": 2616,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1937,
+   "theme": "civic",
+   "event": "The population of the city was recorded as 9,976 inhabitants.",
+   "quote": "The city had only 9,976 inhabitants in 1937, but a decade later, in 1947, the population had almost doubled to 18,435.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

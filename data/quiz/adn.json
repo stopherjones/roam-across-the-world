@@ -1,0 +1,130 @@
+{
+ "id": "adn",
+ "town": "Aden",
+ "source": "https://en.wikipedia.org/wiki/Aden",
+ "pool": [
+  {
+   "year": 1839,
+   "text": "British East India Company landed Royal Marines at Aden to definitively conquer the territory.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1902,
+   "text": "The Adeni Tennis Club was established as the first beginning of Adenian sports.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1905,
+   "text": "The Al-Ittihad Al-Muhammadi Club was founded as the first private sports club in Aden.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1920,
+   "text": "Adeni music began when the army of the Aden Protectorate was formed.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1924,
+   "text": "The Al-Husseini Sports Club was founded in the city of Crater.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "Several sports clubs including Nujoom Al-Layl Club appeared in Crater and Tawahi.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "The occupation authority announced the establishment of the Adeniya Sports Association.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "Aden became a colony with sets of postage stamps containing printed pictures.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1939,
+   "text": "A new postage set was issued containing a picture of King George VI.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1954,
+   "text": "The oil refinery in Aden began operating after establishment in the region.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1954,
+   "text": "Radio Aden was established under the name Aden Radio Station in the colony.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1957,
+   "text": "The weekly Al-Amal newspaper was founded in Aden during this year.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "civic"
+  },
+  {
+   "year": 1958,
+   "text": "Al-Ayyam independent daily newspaper was established in Aden during the British occupation.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "civic"
+  },
+  {
+   "year": 1964,
+   "text": "The British occupation opened the Aden Channel following the revolution.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1966,
+   "text": "The National Museum was founded in the former Palace of the Sultanate of Lahej.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1967,
+   "text": "British troops were evacuated, leaving Aden and the rest of the FSA under NLF control.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1968,
+   "text": "The Football Federation was established on the ruins of the Adeniya Sports Association.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "Al-Ittihad Al-Muhammadi Club and Al-Tadamon Club united in Crater.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 1973,
+   "text": "Clubs were merged and reduced to seven during the First General Sports Conference.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "A historical British church was restored after decades of neglect following the British withdrawal.",
+   "url": "https://en.wikipedia.org/wiki/Aden",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

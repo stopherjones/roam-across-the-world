@@ -1,0 +1,130 @@
+{
+ "id": "mgd",
+ "town": "Mogadishu",
+ "source": "https://en.wikipedia.org/wiki/Mogadishu",
+ "pool": [
+  {
+   "year": 1870,
+   "text": "The Fort of Garessa was eventually constructed in Mogadishu.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1894,
+   "text": "The Somali chief signed a peace treaty in Mogadishu.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1905,
+   "text": "Italy made Mogadishu the capital of Italian Somaliland.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Italian forces built the 114 km railway between Mogadishu and Jowhar.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1928,
+   "text": "The Mogadishu Cathedral was built in a Norman Gothic style.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "The National Museum of Somalia was originally established.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1941,
+   "text": "British forces captured Mogadishu during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1951,
+   "text": "A broadcasting station was established in Italian Somaliland to air news items.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1960,
+   "text": "Two territories united to form the Somali Republic in Mogadishu.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1967,
+   "text": "The National Theatre of Somalia opened as a cultural landmark.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "Somalias President Abdirashid Ali Shermarke was assassinated.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1969,
+   "text": "The airport's many landing grounds could host small jets and DC 6B-type aircraft.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1972,
+   "text": "Bakaara Market was created in Mogadishu by the administration.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1975,
+   "text": "The National Library of Somalia was established in the capital.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "The Somali Film Agency, the nation's film regulatory body, was established.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "The Mosque of Islamic Solidarity was constructed in Mogadishu.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "Mogadishu saw its first major outbreak of violence during riots.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "The Battle of Mogadishu involved a US apprehension of lieutenants.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1995,
+   "text": "UN soldiers withdrew altogether from the country from Mogadishu.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2012,
+   "text": "The municipal authority began a project to install solar-powered street lights.",
+   "url": "https://en.wikipedia.org/wiki/Mogadishu",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

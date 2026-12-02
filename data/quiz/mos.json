@@ -1,0 +1,130 @@
+{
+ "id": "mos",
+ "town": "Mosul",
+ "source": "https://en.wikipedia.org/wiki/Mosul",
+ "pool": [
+  {
+   "year": 1127,
+   "text": "Mosul became the centre of power of the Zengid dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1172,
+   "text": "Great Mosque of al-Nuri was originally built by Nur al-Din Zengi.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "culture"
+  },
+  {
+   "year": 1202,
+   "text": "A pair of engraved brass flabella found in Egypt and possibly made in Mosul.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "culture"
+  },
+  {
+   "year": 1232,
+   "text": "The Blacas ewer was made by Shuja' ibn Man'a in Mosul.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1262,
+   "text": "Hulagu besieged the city of Mosul for nine months and destroyed it.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1508,
+   "text": "Mosul was conquered by the Safavid dynasty of Iran.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1538,
+   "text": "Ottoman Sultan Suleiman the Magnificent added Mosul to his empire.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Iraq's possession of Mosul was confirmed by a League of Nations agreement.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1932,
+   "text": "70% of the Christians lived in and around Mosul.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "environment"
+  },
+  {
+   "year": 1967,
+   "text": "The opening of the University of Mosul enabled the education of many.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "The Ba'athist government nationalized oil and used revenues for infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "Mosul fell during the invasion of Iraq when the Iraqi Army abandoned it.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "A coordinated series of car bombs killed 62 people in Mosul.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "Mosul International Airport was reopened.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "An explosion in an apartment building killed 36 people.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2014,
+   "text": "The Islamic State captured Mosul during the Northern Iraq offensive.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "IS militants destroyed the museum's ancient Assyrian artifacts.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Elijah's Monastery was destroyed by IS.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Iraqi forces regained full control of Mosul after the battle in the Old City.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2025,
+   "text": "The Great Mosque of al-Nuri has since been reconstructed and reopened.",
+   "url": "https://en.wikipedia.org/wiki/Mosul",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

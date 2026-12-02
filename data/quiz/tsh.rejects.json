@@ -1,0 +1,37 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4852,
+  "completionTokens": 3866,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1177,
+   "theme": "power_conflict",
+   "event": "A separate khanate was formed in the Tashkent oasis.",
+   "quote": "In 1177/78, a separate khanate was formed in the Tashkent oasis.",
+   "stage": "verification",
+   "why": "The source quote gives a range of years (1177/78), not solely 1177."
+  },
+  {
+   "year": 1195,
+   "theme": "commerce_industry",
+   "event": "Dirhams of Mu'izz ad-dunya wa-d-din Qilich-khan were minted in Banakat.",
+   "quote": "Its center was Banakat, where dirhams of Mu'izz ad-dunya wa-d-din Qilich-khan were minted, in 1195–1197; and of Jalal ad-dunya wa-d-din Tafgach-khakan, in 1197–1206.",
+   "stage": "verification",
+   "why": "The source quote states the coins were minted from 1195 to 1197, not solely in 1195."
+  },
+  {
+   "year": 1598,
+   "theme": "power_conflict",
+   "event": "The city of Tashkent was ruled by the Shaybanid Keldi Muhammad.",
+   "quote": "From 1598 to 1604 Tashkent was ruled by the Shaybanid Keldi Muhammad, who issued silver and copper coins on his behalf.",
+   "stage": "verification",
+   "why": "The source quote states the rule lasted from 1598 to 1604, not solely 1598."
+  }
+ ]
+}

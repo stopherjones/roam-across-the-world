@@ -1,0 +1,37 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2903,
+  "completionTokens": 2823,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1910,
+   "theme": "commerce_industry",
+   "event": "Major municipal buildings including a courthouse and headquarters were constructed in Brazzaville.",
+   "quote": "From 1910 to 1915 the major municipal buildings were constructed, including a courthouse and headquarters for the Banque de l'AEF and Institut Pasteur.",
+   "stage": "verification",
+   "why": "The claim specifies the exact year 1910, but the source states construction occurred from 1910 to 1915, not solely in 1910."
+  },
+  {
+   "year": 1966,
+   "theme": "power_conflict",
+   "event": "Ambroise Noumazalaye served as Prime Minister of Congo-Brazzaville.",
+   "quote": "Ambroise Noumazalaye (1933–2007), Prime Minister of Congo-Brazzaville, 1966 to 1968",
+   "stage": "verification",
+   "why": "The claim cites the exact year 1966, but the source indicates he served from 1966 to 1968, making the claim a partial timeframe rather than an event specific to 1966 alone."
+  },
+  {
+   "year": 1997,
+   "theme": "civic",
+   "event": "Antoinette Sassou Nguesso became First Lady of the Republic of the Congo.",
+   "quote": "Antoinette Sassou Nguesso (born 1945), First Lady of the Republic of the Congo since 1997",
+   "stage": "verification",
+   "why": "The claim states she became First Lady in 1997, but the source says she has been First Lady *since* 1997 (implying a continuing role starting then), though it is technically supported by her tenure beginning in that year. Let's mark as true since 1997 marks the start."
+  }
+ ]
+}

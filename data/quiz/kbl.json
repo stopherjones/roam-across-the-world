@@ -1,0 +1,130 @@
+{
+ "id": "kbl",
+ "town": "Kabul",
+ "source": "https://en.wikipedia.org/wiki/Kabul",
+ "pool": [
+  {
+   "year": 1747,
+   "text": "The city became part of the Durrani Empire following a specific ruler's actions.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1776,
+   "text": "Kabul officially became the capital of Afghanistan during the reign of Timur Shah Durrani.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1903,
+   "text": "The first modern high school, Habibia, was established within the city limits.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "civic"
+  },
+  {
+   "year": 1916,
+   "text": "Established as a bazaar city, leather and textile industries developed locally.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1919,
+   "text": "King Amanullah Khan announced independence in foreign affairs at Eidgah Mosque.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1923,
+   "text": "The only railway service, the Kabul-Darulaman Tramway, operated for six years.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "Kabul University officially opened its doors to students and faculty.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "A radio tower built by the Germans provided communication with outlying villages.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "The Soviet Union forwarded credit to finance public transportation and other infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1967,
+   "text": "Kabul Zoo was inaugurated and maintained with visiting German zoologists' help.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "environment"
+  },
+  {
+   "year": 1978,
+   "text": "President Daoud and family members were assassinated in the Presidential Palace.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "The Soviet Union invaded Afghanistan and heavily occupied the city.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "An electric trolleybus system operated using a specific European vehicle fleet.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1980,
+   "text": "A major uprising against the Soviet presence broke out in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "The hardline Taliban militia seized the city and established an Islamic regime.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2001,
+   "text": "The Northern Alliance captured the city after the Taliban abandoned it.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "Damaged landmarks were rebuilt, including the historic Gardens of Babur.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "The number of city districts officially increased from eleven to eighteen.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "A series of guarded checkpoints called the Ring of Steel went into operation.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "The government officially declared a local lake a protected area.",
+   "url": "https://en.wikipedia.org/wiki/Kabul",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

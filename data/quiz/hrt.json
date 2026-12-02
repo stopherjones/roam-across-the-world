@@ -1,0 +1,130 @@
+{
+ "id": "hrt",
+ "town": "Herat",
+ "source": "https://en.wikipedia.org/wiki/Herat",
+ "pool": [
+  {
+   "year": 1040,
+   "text": "The Seljuk Empire captured the city of Herat in this historical year.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1201,
+   "text": "Ghiyasuddin Ghori constructed the famous great mosque located in the historic city.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "culture"
+  },
+  {
+   "year": 1222,
+   "text": "Victorious Mongols ended a seven-month rebellion in Herat with massive casualties.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1380,
+   "text": "Timur took control of Herat and eventually brought the local Kartid dynasty to an end.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1510,
+   "text": "Shah Isma'il took the city of Herat after the Uzbek occupation ended.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1716,
+   "text": "Abdali Afghans revolted inside the city and successfully established their own sultanate.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1747,
+   "text": "Ahmad Shah Durrani captured Herat and incorporated it into the Durrani Empire.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1793,
+   "text": "Herat gained independence for several years amid a civil war in Afghanistan.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1837,
+   "text": "Iranian forces besieged Herat until British assistance helped the locals repel them.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1857,
+   "text": "Persian troops withdrew from Herat following the signing of the Treaty of Paris.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1931,
+   "text": "Forces loyal to Mohammad Nadir Shah retook Herat, ending Saqqawist resistance.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "The Afghan Army under commander Ismail Khan mutinied inside the city of Herat.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1983,
+   "text": "Soviet bombings damaged half of the city and caused heavy civilian casualties in Herat.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "Two days of anti-Taliban protests occurred in Herat before being violently dispersed with a curfew.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "Forces loyal to the Northern Alliance captured Herat from the Taliban.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "Funding for a rail connection between Herat and Iran was announced by officials.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "Mirwais Sadiq, Aviation Minister and son of Ismail Khan, was killed in Herat.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "NATO's International Security Assistance Force began establishing military bases around the city.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2011,
+   "text": "Afghan security forces assumed full security responsibility from NATO in Herat.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2021,
+   "text": "The city of Herat fell to the Taliban during a major regional offensive.",
+   "url": "https://en.wikipedia.org/wiki/Herat",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

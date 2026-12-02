@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "promptTokens": 1737,
+  "completionTokens": 1719,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1998,
+   "theme": "commerce_industry",
+   "event": "Political unrest disrupted the growth and caused significant economic damage.",
+   "quote": "The growth was disrupted by political unrest in 1998, which caused significant economic damage.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

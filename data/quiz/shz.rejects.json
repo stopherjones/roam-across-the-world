@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "promptTokens": 3286,
+  "completionTokens": 2033,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2016,
+   "theme": "civic",
+   "event": "The population of the city was recorded as 1,565,572 people.",
+   "quote": "As of the 2016 national census, the population of the city was 1,565,572 people, and its built-up area with Sadra was home to almost 1,800,000 inhabitants.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

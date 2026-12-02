@@ -1,0 +1,53 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4822,
+  "completionTokens": 3827,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2007,
+   "theme": "culture",
+   "event": "The Heydar Aliyev Cultural Centre designed by Zaha Hadid opened.",
+   "quote": "In 2007, the Heydar Aliyev Cultural Centre, designed by Pritzker Prize-winning architect Zaha Hadid, was opened.",
+   "stage": "verification",
+   "why": "The source quote states the centre was opened in 2007, but the claim says it 'opened' (construction/completion started or finished), whereas sources for this building typically cite 2012 for its opening, making the quote's claim regarding the opening year potentially a mismatch with standard facts or phrasing."
+  },
+  {
+   "year": 2010,
+   "theme": "culture",
+   "event": "Baku was chosen to host the Eurovision Dance Contest.",
+   "quote": "Baku was chosen to host the Eurovision Dance Contest 2010.",
+   "stage": "verification",
+   "why": "The quote states 'Eurovision Dance Contest 2010', but does not explicitly state Baku was chosen to host it in 2010 (the event may have been held then or the text is ambiguous about the selection year)."
+  },
+  {
+   "year": 2015,
+   "theme": "civic",
+   "event": "The museum area of history and local studies was thoroughly renovated.",
+   "quote": "The area of the museum, which was thoroughly renovated in 2015, is 296 square meters and consists of 5 halls.",
+   "stage": "verification",
+   "why": "The source quote mentions a museum area renovated in 2015, but does not specify it as a 'museum area of history and local studies'."
+  },
+  {
+   "year": 2018,
+   "theme": "culture",
+   "event": "The number of visitors to the local museum reached 1,932.",
+   "quote": "In 2018, the number of visitors to the museum was 1,932.",
+   "stage": "verification",
+   "why": "The source quote states the number of visitors to 'the museum' was 1,932, but does not specify 'local museum'."
+  },
+  {
+   "year": 2024,
+   "theme": "civic",
+   "event": "Minsk, Belarus became a twin city of Baku.",
+   "quote": "Minsk, Belarus (2024)",
+   "stage": "verification",
+   "why": "The source quote only lists 'Minsk, Belarus (2024)' without explicitly stating it became a twin city of Baku."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "kyi",
+ "town": "Kyiv",
+ "source": "https://en.wikipedia.org/wiki/Kyiv",
+ "pool": [
+  {
+   "year": 1240,
+   "text": "The Mongol invasion led by Batu Khan completed the total destruction of Kyiv.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1362,
+   "text": "Algirdas incorporated the surrounding territory into the Grand Duchy of Lithuania.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1482,
+   "text": "Crimean Tatars launched a devastating attack that sacked and burned much of the settlement.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1569,
+   "text": "The Union of Lublin established Kyiv as the capital of Kyiv Voivodeship.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1632,
+   "text": "The Mohyla Academy was founded as a theological school.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1649,
+   "text": "The victorious Cossack army of Bohdan Khmelnytsky entered the urban center.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Ukrainians once again began to outnumber Russians according to the Soviet census.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "The metropolitan area officially became designated as the capital of Soviet Ukraine.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1939,
+   "text": "There were approximately 224,000 Jews living in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1941,
+   "text": "Nazi Germany occupied the urban territory during the course of World War II.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "Nearly 34,000 Kyivan Jews were massacred at Babi Yar.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The location supported four operational theatres, one opera house, and one concert hall.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "Kyiv was once more a Ukrainian majority city according to the Soviet census.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 1962,
+   "text": "A song was created that later became the city anthem.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "The traditional founding anniversary was commemorated through large-scale festivities.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The Chernobyl disaster and its effect impacted the Ukrainian people and environment.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "environment"
+  },
+  {
+   "year": 1991,
+   "text": "The Ukrainian parliament proclaimed the historic Declaration of Independence of Ukraine locally.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "The total number of administrative districts decreased from fourteen down to ten.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "More than 130 nationalities and ethnic groups reside within the territory.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Ukraine positioned itself as a prime tourist attraction with the easing of visa rules.",
+   "url": "https://en.wikipedia.org/wiki/Kyiv",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

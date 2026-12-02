@@ -1,0 +1,112 @@
+{
+ "id": "bzv",
+ "town": "Brazzaville",
+ "source": "https://en.wikipedia.org/wiki/Brazzaville",
+ "pool": [
+  {
+   "year": 1874,
+   "text": "Pierre Savorgnan de Brazza was granted French citizenship in this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 1880,
+   "text": "Pierre Savorgnan de Brazza officially founded the settlement that commemorates his name.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 1880,
+   "text": "Troops led by Malamine Camara occupied the site to prevent Belgian control.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1884,
+   "text": "The Berlin Conference placed French control over this area on an official footing.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1887,
+   "text": "Prosper Philippe Augouard settled Brazzaville as a French Catholic priest and missionary.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 1904,
+   "text": "The city became the capital of the French Congo during this year.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 1910,
+   "text": "French Equatorial Africa was founded as a federation of French colonial states.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 1928,
+   "text": "The local people revolted against the French following railway construction deaths.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1934,
+   "text": "The Congo–Ocean Railway opened, linking Brazzaville with the Atlantic port.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1940,
+   "text": "Brazzaville served as the de facto capital of Free France.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "Brazzaville hosted a meeting of French resistance forces and African colony representatives.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "The settlement became a commune separated from the surrounding Pool Department.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "Charles Richard Mondjo served as Chief of Staff of the Congo Armed Forces.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2011,
+   "text": "The department of Brazzaville included the new district of Ile Mbamou.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "Brazzaville was designated a City of Music by UNESCO.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Fighting occurred between police and local militia units with fatalities.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2024,
+   "text": "The department absorbed the commune of Kintélé previously part of Pool.",
+   "url": "https://en.wikipedia.org/wiki/Brazzaville",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

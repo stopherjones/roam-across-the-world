@@ -1,0 +1,130 @@
+{
+ "id": "bak",
+ "town": "Baku",
+ "source": "https://en.wikipedia.org/wiki/Baku",
+ "pool": [
+  {
+   "year": 1170,
+   "text": "Akhsitan I built a navy in Baku and successfully repelled an assault.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1191,
+   "text": "Shirvanshah court moved to Baku after a devastating earthquake struck Shamakhi.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1501,
+   "text": "Ismail I laid siege to Baku and captured it while allowing Shirvanshahs power.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1604,
+   "text": "Shah Abbas I destroyed the Baku fortress during his ruling period.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1806,
+   "text": "Most of the walls and towers were strengthened after the Russian conquest.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1812,
+   "text": "A city court was established where local customs and Russian law applied.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "civic"
+  },
+  {
+   "year": 1813,
+   "text": "Qajar Iran signed the Treaty of Gulistan ceding Baku to Russia.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1837,
+   "text": "The Russians built the first oil-distilling factory in Balaxani.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1846,
+   "text": "The first oil well was drilled in the Bibi-Heybat suburb.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1872,
+   "text": "Large-scale oil exploration started when Russian authorities auctioned parcels of land.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1983,
+   "text": "The Absheron Museum of History and Local Studies was opened.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "Mainz, Germany became a twin city of Baku.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "The Old City was designated as a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "UNESCO placed the Inner City on the List of World Heritage in Danger.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "Cultural sites were celebrated when Baku was designated an Islamic Culture Capital.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "It hosted the 57th Eurovision Song Contest.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "The European Grand Prix took place in the city.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "The 4th Islamic Solidarity Games were held in Baku.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "Baku joined UNESCO's Network of Creative Cities as a Design City.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Baku joined the UNESCO Global Network of Learning Cities.",
+   "url": "https://en.wikipedia.org/wiki/Baku",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "nco",
+ "town": "Nicosia",
+ "source": "https://en.wikipedia.org/wiki/Nicosia",
+ "pool": [
+  {
+   "year": 1567,
+   "text": "The Venetians constructed new fortifications around Nicosia, demolishing the old Frankish walls.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1570,
+   "text": "The cathedral provided refuge for numerous people during the Ottoman siege of Nicosia.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1571,
+   "text": "Turks prayed at the Ömeriye Mosque following the island conquest according to folklore.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "culture"
+  },
+  {
+   "year": 1878,
+   "text": "Nicosia came under British rule following the Cyprus Convention.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1882,
+   "text": "A municipal council was established in Nicosia to oversee general administration.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "civic"
+  },
+  {
+   "year": 1904,
+   "text": "The old Ottoman administrative headquarters was replaced by a new building housing offices.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "Nicosia International Airport was opened, serving as the city air station.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1951,
+   "text": "The Cyprus Government Railway finally ceased its long operation across the island.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1958,
+   "text": "Article 173 provided for separate Greek and Turkish municipalities in Nicosia.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "civic"
+  },
+  {
+   "year": 1960,
+   "text": "Nicosia became the capital of the Republic of Cyprus.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "Intercommunal violence broke out between Greek and Turkish Cypriots following a crisis.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1964,
+   "text": "Greek and Turkish Cypriot communities segregated into the south and north.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "Turkey invaded Cyprus just days after a Greek junta-backed coup.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "Nicosia International Airport ceased all commercial operations following the Turkish invasion.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "North Nicosia established a formal twinning agreement with Schwerin in Germany.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "Turkish Cypriots proclaimed their independence as the Turkish Republic of Northern Cyprus.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1986,
+   "text": "Six suburban municipalities in the Nicosia area were established under the Municipalities Law.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Nicosia hosted the Miss Universe pageant.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Nicosia launched a failed campaign to become the European Capital of Culture.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2023,
+   "text": "A report ranked Nicosia as having the lowest proportion of green spaces.",
+   "url": "https://en.wikipedia.org/wiki/Nicosia",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

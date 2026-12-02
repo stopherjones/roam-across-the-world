@@ -1,0 +1,130 @@
+{
+ "id": "mkv",
+ "town": "Moscow",
+ "source": "https://en.wikipedia.org/wiki/Moscow",
+ "pool": [
+  {
+   "year": 1147,
+   "text": "Moscow was first documented in the chronicles as part of the principality of Rostov-Suzdal.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1547,
+   "text": "Ivan the Terrible was crowned in Moscow as the first tsar of all Russia.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1712,
+   "text": "Peter the Great moved the Russian capital to the newly founded city of Saint Petersburg.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1827,
+   "text": "A triumphal arch was erected as part of the historical memorial.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "culture"
+  },
+  {
+   "year": 1872,
+   "text": "The Polytechnical Museum was founded as the largest technical museum in Russia.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "culture"
+  },
+  {
+   "year": 1899,
+   "text": "An extensive tram system opened to serve the local transportation needs.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "civic"
+  },
+  {
+   "year": 1928,
+   "text": "Gorky Park, officially named the Central Park of Culture and Rest, was founded.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "environment"
+  },
+  {
+   "year": 1931,
+   "text": "Izmaylovsky Park was created as one of the world's largest urban parks.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "environment"
+  },
+  {
+   "year": 1933,
+   "text": "Engineers were given a show trial and deported ending foreign business.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1933,
+   "text": "Moscow's trolleybus system opened and became the world's sixth-oldest.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "The North River Terminal was built as a main hub for river routes.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "civic"
+  },
+  {
+   "year": 1945,
+   "text": "The Tsitsin Main Botanical Garden of Academy of Sciences was founded.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "environment"
+  },
+  {
+   "year": 1958,
+   "text": "Lilac Park was founded containing a permanent sculpture display and a large rosarium.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "environment"
+  },
+  {
+   "year": 1960,
+   "text": "The Moscow Ring Road has served as the city's boundary.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "civic"
+  },
+  {
+   "year": 1961,
+   "text": "The Moscow Ring Road, known as MKAD, was officially opened to traffic.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1967,
+   "text": "A transmission tower was completed, serving as the highest freestanding land structure worldwide.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "Moscow hosted the Summer Olympic Games despite a boycott by Western countries.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Moscow became the scene of a coup attempt by conservative communists against Mikhail Gorbachev.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1992,
+   "text": "The Moscow government began planning a new area in central Moscow.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "Bulvar Dmitriya Donskogo opened as the first Moscow Metro station outside the MKAD.",
+   "url": "https://en.wikipedia.org/wiki/Moscow",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

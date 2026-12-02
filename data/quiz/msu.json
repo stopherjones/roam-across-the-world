@@ -1,0 +1,88 @@
+{
+ "id": "msu",
+ "town": "Maseru",
+ "source": "https://en.wikipedia.org/wiki/Maseru",
+ "pool": [
+  {
+   "year": 1869,
+   "text": "Maseru was established as a police camp and assigned as the capital.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1869,
+   "text": "Maseru was founded by the British as a small police camp.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "civic"
+  },
+  {
+   "year": 1869,
+   "text": "Maseru initially functioned as the state administrative capital.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "civic"
+  },
+  {
+   "year": 1881,
+   "text": "The Gun War led to the burning of many buildings in Maseru.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1884,
+   "text": "Basutoland was restored to a Crown colony and Maseru was made capital.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "Maseru retained its status as capital when the country achieved independence.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "Maseru remained the country capital when Basutoland gained its independence.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "civic"
+  },
+  {
+   "year": 1998,
+   "text": "Parliamentary elections led to suspicions of vote fraud and a military intervention.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "Maseru had a growing textile industry supported by Chinese manufacturing concerns.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "The new building of the Ministry of Health was completed.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Pioneer Mall opened, providing Maseru with a South African style shopping mall.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Maseru had a population of three hundred thirty thousand seven hundred sixty.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "Tariffs further upended the textile industry.",
+   "url": "https://en.wikipedia.org/wiki/Maseru",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

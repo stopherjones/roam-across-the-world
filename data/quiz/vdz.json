@@ -1,0 +1,106 @@
+{
+ "id": "vdz",
+ "town": "Vaduz",
+ "source": "https://en.wikipedia.org/wiki/Vaduz",
+ "pool": [
+  {
+   "year": 1499,
+   "text": "The castle was sacked by the Swiss during the Swabian War.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1699,
+   "text": "The family arranged the purchase of the Herrschaft of Schellenberg from the Hohenems.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1712,
+   "text": "The family arranged the purchase of the countship of Vaduz from the Hohenems.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1719,
+   "text": "Charles VI decreed Vaduz and Schellenberg were united and raised to a principality.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1864,
+   "text": "Vaduz has been locally administered by a mayor and municipal council since municipal law.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  },
+  {
+   "year": 1872,
+   "text": "It was opened by agreement with Austria-Hungary and Switzerland.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  },
+  {
+   "year": 1941,
+   "text": "Until this year, the municipal administration consisted of the mayor, treasurer, and seven councillors.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "Franz Biedermann, a Liechtenstein decathlete, competed in the Summer Olympics.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "culture"
+  },
+  {
+   "year": 1974,
+   "text": "The municipal law was revised to extend terms and increase council seats.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "The Werdenberger-Binnenkanal bridge for motor vehicles was opened to connect Vaduz to Switzerland.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "environment"
+  },
+  {
+   "year": 1976,
+   "text": "Vaduz replaced universal male suffrage with universal suffrage.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "Universal suffrage was introduced to Liechtenstein on a national level.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "It was completed and forms a black box of tinted concrete and black basalt stone.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "environment"
+  },
+  {
+   "year": 2002,
+   "text": "Markus Ganahl, a retired alpine skier, competed in the Winter Olympics.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Marina Nigg, an alpine skier, competed at the Winter Olympics.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "Florian Meier was elected in the Vaduz mayoral by-election as the incumbent mayor.",
+   "url": "https://en.wikipedia.org/wiki/Vaduz",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

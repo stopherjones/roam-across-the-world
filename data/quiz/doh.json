@@ -1,0 +1,130 @@
+{
+ "id": "doh",
+ "town": "Doha",
+ "source": "https://en.wikipedia.org/wiki/Doha",
+ "pool": [
+  {
+   "year": 1681,
+   "text": "The earliest documented mention of Al Bidda was made by the Carmelite Convent.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "civic"
+  },
+  {
+   "year": 1765,
+   "text": "Carsten Niebuhr created one of the first maps to depict the settlement.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "civic"
+  },
+  {
+   "year": 1801,
+   "text": "David Seaton wrote the first English record of Al Bidda.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "civic"
+  },
+  {
+   "year": 1821,
+   "text": "An East India Company vessel bombarded the town as punishment for alleged piracy.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1823,
+   "text": "British political resident John MacLeod visited Al Bidda to meet Buhur bin Jubrun.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1843,
+   "text": "Isa bin Tarif moved to Doha in May.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1952,
+   "text": "The first formal boys' school was established in Doha.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1971,
+   "text": "Qatar gained independence from being a British protectorate and became capital.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1972,
+   "text": "The first official theatre troupe in the country was created in Doha as the Qatari Theatrical Troupe.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1973,
+   "text": "The University of Qatar was opened by emiri decree.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The first company was founded in Doha with the intent of aiding troupes and actors.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "The Qatar Open became the first major sports event hosted.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "Four theatrical troupes in Doha were amalgamated into two named troupes.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The Al Jazeera Arabic news channel began broadcasting from Doha.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The institution was founded in Doha by the then Emir of Qatar Sheikh Hamad bin Khalifa Al Thani.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "Aspire Academy was launched in Doha with the aim of creating world-class athletes.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The Foreign Ownership of Real Estate Law was passed permitting non-Qatari citizens.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Doha was selected to host the Asian Games leading to Aspire Zone.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Aspire Academy hosted some sporting events during the Asian Games in Doha.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "A Numbeo study named Doha as the 10th most expensive city.",
+   "url": "https://en.wikipedia.org/wiki/Doha",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

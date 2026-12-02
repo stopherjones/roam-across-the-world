@@ -1,0 +1,70 @@
+{
+ "id": "kkn",
+ "town": "Kankan",
+ "source": "https://en.wikipedia.org/wiki/Kankan",
+ "pool": [
+  {
+   "year": 1690,
+   "text": "According to oral histories, Daouda Kaba founded the city of Kankan.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "civic"
+  },
+  {
+   "year": 1763,
+   "text": "Warlord Bourama Diakite drove the Bate region inhabitants into Fouta Jalon.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1770,
+   "text": "Upon their return, the inhabitants rebuilt and fortified Kankan town.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "civic"
+  },
+  {
+   "year": 1827,
+   "text": "French explorer René Caillié spent a month in Kankan during his journey.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "culture"
+  },
+  {
+   "year": 1879,
+   "text": "Samori sent troops to besiege the town within three months.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1891,
+   "text": "French colonial forces captured Kankan, at which point the dynasty was restored.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1904,
+   "text": "The city was chosen as the final destination for the railroad.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1914,
+   "text": "The railroad originating in Conakry was eventually completed, enhancing Kankan position.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1922,
+   "text": "Kankan was widely seen as the second city of Guinea.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "The population of Kankan reached 410,542 people as at the census.",
+   "url": "https://en.wikipedia.org/wiki/Kankan",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

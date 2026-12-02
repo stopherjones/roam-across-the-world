@@ -1,0 +1,12 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 7553,
+  "completionTokens": 5186,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": []
+}

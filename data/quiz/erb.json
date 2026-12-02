@@ -1,0 +1,130 @@
+{
+ "id": "erb",
+ "town": "Erbil",
+ "source": "https://en.wikipedia.org/wiki/Erbil",
+ "pool": [
+  {
+   "year": 1237,
+   "text": "Mongols attacked Arbil for the first time after they invaded the Near East.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1258,
+   "text": "The Mongols captured the citadel of Erbil after a six month siege.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1295,
+   "text": "Sustained persecutions of religious minorities began in Erbil under the rule of Nauruz.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1297,
+   "text": "Ghazan put a stop to the religious persecutions after overcoming Nauruz's influence.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1310,
+   "text": "The citadel was taken by Ilkhanate troops and Kurdish tribesmen and defenders were massacred.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1805,
+   "text": "Mawlana Khalid al-Naqshbandi founded a historic mosque and Sufi lodge in Erbil.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "culture"
+  },
+  {
+   "year": 1970,
+   "text": "The parliament of the Iraqi Kurdistan was established in Erbil after government negotiations.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "Iraq's first two Turkmen schools were opened in Erbil and Kifri.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "The Kurdistan Democratic Party captured Erbil with assistance from the Iraqi government.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1997,
+   "text": "The Kurdish Parliament in Erbil reconvened after Kurdish parties signed a peace agreement.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "A United States special forces task force headquartered just outside Erbil.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "Erbil was the scene of celebrations after the fall of the Ba'ath regime.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "Parallel bomb attacks against Eid celebrations killed 117 people in Erbil.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "The Erbil International Airport officially opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "A suicide bombing killed sixty civilians and injured one hundred fifty more outside a recruiting centre.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "The Erbil citadel was emptied and Turkmen residents were relocated to other neighbourhoods.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "The High Commission for Erbil Citadel Revitalization was established to oversee restoration.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "A quintuple car bombing resulted in the deaths of six people in Erbil.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2014,
+   "text": "The Citadel of Erbil was officially inscribed as a World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "The Erbil Green Belt Project was launched to encircle the city with vegetation.",
+   "url": "https://en.wikipedia.org/wiki/Erbil",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "aky",
+ "town": "Akureyri",
+ "source": "https://en.wikipedia.org/wiki/Akureyri",
+ "pool": [
+  {
+   "year": 1562,
+   "text": "A woman was sentenced there for adultery in court records.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1778,
+   "text": "Permanent settlement started in the area of Akureyri.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "civic"
+  },
+  {
+   "year": 1786,
+   "text": "The town was granted its municipal charter by the king.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "civic"
+  },
+  {
+   "year": 1836,
+   "text": "The town lost its municipal status.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "civic"
+  },
+  {
+   "year": 1862,
+   "text": "The town regained its municipal status.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "civic"
+  },
+  {
+   "year": 1928,
+   "text": "There were attempts to develop geothermal energy beginning in this year.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "environment"
+  },
+  {
+   "year": 1941,
+   "text": "The squadron was formed, with 'B' flight based at Akureyri.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "Flight continued to fly Northrop N-3PBs from Akureyri.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1957,
+   "text": "The Nature Museum was opened in the botanical garden grounds.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "A commercially viable geothermal source was discovered.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "environment"
+  },
+  {
+   "year": 1976,
+   "text": "Construction of a geothermal distribution system was begun after discovery.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "environment"
+  },
+  {
+   "year": 1979,
+   "text": "Geothermal distribution was widespread across the area.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "environment"
+  },
+  {
+   "year": 1980,
+   "text": "Additional fields were developed at Botn to obtain sufficient water flow.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "environment"
+  },
+  {
+   "year": 1987,
+   "text": "The University of Akureyri was founded and grows rapidly.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The former municipality of Hrisey became part of Akureyri.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "A friendship and fisheries agreement was signed with Grimsby.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "The cessation of fares resulted in increased passenger numbers.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "A local channel began to broadcast nationwide.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "A local government deficit prompted salary cuts and tax increases.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Parking in the city centre is subject to fees, split into zones.",
+   "url": "https://en.wikipedia.org/wiki/Akureyri",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 9278,
+  "completionTokens": 4754,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1952,
+   "theme": "culture",
+   "event": "The Olympic Games were held in the city using newly built venues",
+   "quote": "A landmark event was the 1952 Olympic Games, which were held in Helsinki.",
+   "stage": "verification",
+   "why": "The source confirms the 1952 Olympic Games in Helsinki, but does not mention that they were held using newly built venues."
+  }
+ ]
+}

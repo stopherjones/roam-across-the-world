@@ -1,0 +1,100 @@
+{
+ "id": "dmm",
+ "town": "Dammam",
+ "source": "https://en.wikipedia.org/wiki/Dammam",
+ "pool": [
+  {
+   "year": 1866,
+   "text": "The United Kingdom of Great Britain and Ireland launched an attack on the fort.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1923,
+   "text": "The area that eventually became Dammam was settled by the Dawasir tribe.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "civic"
+  },
+  {
+   "year": 1933,
+   "text": "An oil concession agreement was signed in Jeddah by the government and company representatives.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1934,
+   "text": "They finalized their plans for the wells in the beginning of June.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1935,
+   "text": "The work on the cellar for the first drilling rig started approximately.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1935,
+   "text": "The work began on drilling the first oil well in Dammam.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1936,
+   "text": "The work on it stopped after failing to produce promising results.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1936,
+   "text": "The production of all of these drills were monitored closely during summer.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1936,
+   "text": "The work started on Dammam No. 7 in the late year.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1961,
+   "text": "Dhahran International Airport was established to enhance regional connection.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "civic"
+  },
+  {
+   "year": 1981,
+   "text": "The passenger terminal in Dammam was the first built in Saudi Arabia.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "civic"
+  },
+  {
+   "year": 1999,
+   "text": "All commercial air transport facilities were transferred to King Fahd International Airport.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "An integrated public transport system was approved by the Council of Ministers.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "The center attracted one million visitors after being listed in Time magazine.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "The bus rapid transit system was launched in the city.",
+   "url": "https://en.wikipedia.org/wiki/Dammam",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

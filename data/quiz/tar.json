@@ -1,0 +1,118 @@
+{
+ "id": "tar",
+ "town": "Tartu",
+ "source": "https://en.wikipedia.org/wiki/Tartu",
+ "pool": [
+  {
+   "year": 1632,
+   "text": "King Gustavus Adolphus founded the University of Tartu in the city.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  },
+  {
+   "year": 1775,
+   "text": "The Great Fire of Tartu removed most buildings in the centre.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "civic"
+  },
+  {
+   "year": 1869,
+   "text": "The city hosted Estonia's very first song festival this year.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  },
+  {
+   "year": 1870,
+   "text": "Vanemuine, the first national theatre, was established in Tartu.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  },
+  {
+   "year": 1872,
+   "text": "Tartu was the setting for the foundation of a society.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "civic"
+  },
+  {
+   "year": 1876,
+   "text": "Tartu railway station was opened when a route was built.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1877,
+   "text": "The station building was opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1891,
+   "text": "The Veterinary College produced seminal research using the Tuberculin test.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  },
+  {
+   "year": 1893,
+   "text": "The city was officially retitled to the ancient Russian name.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "A peace treaty between Bolshevik Russia and Estonia was signed.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1940,
+   "text": "The Stalinist Soviet Union invaded and occupied Estonia and Tartu.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "Tartu Airport was opened in the south of the city.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "The Supreme Court of Estonia was re-established in Tartu.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "The privately owned Estonian Aviation Museum was opened to the public.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "The highest residential building and local landmark Tigutorn was opened.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The AHHAA science centre relocated to a new building.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "The Estonian National Museum's new main building opened.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "Tartu was designated as the European Capital of Culture.",
+   "url": "https://en.wikipedia.org/wiki/Tartu",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

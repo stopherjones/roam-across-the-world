@@ -1,0 +1,55 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 9116,
+  "completionTokens": 5972,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 2011,
+   "theme": "commerce_industry",
+   "event": "Tourism experienced significant growth following the slowdown of the global economic recessions.",
+   "quote": "Tourism is also a large industry in Riga and after a slowdown during the global economic recessions of the late 2000s, grew 22% in 2011 alone.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2025,
+   "theme": "environment",
+   "event": "Biķernieki Complex Sports Base recorded participants from many countries around the world",
+   "quote": "In 2025 it recorded 40,122 participants from 109 countries around the world.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1946,
+   "theme": "culture",
+   "event": "Dinamo Riga was founded as a hockey team before later ceasing to exist",
+   "quote": "Dinamo was established as a successor to the former hockey team with the same name, which was founded in 1946 but ceased to exist in 1995.",
+   "stage": "verification",
+   "why": "The quote mentions 1946 as the founding year of the former hockey team, but the claim states Dinamo Riga was founded in 1946 as a hockey team (without mentioning its successor status or cessation in 1995 as the primary event context, though the year 1946 aligns, the framing is imprecise)."
+  },
+  {
+   "year": 2020,
+   "theme": "culture",
+   "event": "Riga Football Club won another championship title",
+   "quote": "After winnthing the top-division Virslīga for the first time in 2018, they also won championships in 2019 and 2020.",
+   "source": "https://en.wikipedia.org/wiki/Riga",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  },
+  {
+   "year": 2024,
+   "theme": "culture",
+   "event": "Riga Football Club qualified for the UEFA Europa League league phase",
+   "quote": "After debuting in Virslīga in 2016, they have won 3 Latvian championships and also qualified for UEFA Conference League group stage in 2022 and UEFA Europa League league phase in 2024.",
+   "source": "https://en.wikipedia.org/wiki/Riga",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  }
+ ]
+}

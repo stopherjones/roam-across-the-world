@@ -1,0 +1,76 @@
+{
+ "id": "bsr",
+ "town": "Basra",
+ "source": "https://en.wikipedia.org/wiki/Basra",
+ "pool": [
+  {
+   "year": 1914,
+   "text": "British forces captured Basra during World War I in the city.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1964,
+   "text": "The University of Basrah was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "A statue of Sayab was unveiled on al-Basrah Corniche.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Basra was the site of two uprisings against Saddam Hussein.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "The city was occupied by the United Kingdom and United States coalition.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "Shia factions such as the Mahdi Army were removed from Basra.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2011,
+   "text": "Basra was targeted by bombings in the city.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "The Iraqi Parliament recognized Basra as Iraq's economic capital.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "The Muhhmad Baquir Al-Sadr Bridge was completed in Basra.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Demonstrators protested against the lack of clean drinking water in Basra.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "The city hosted the long scheduled 25th Arabian Gulf Cup.",
+   "url": "https://en.wikipedia.org/wiki/Basra",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

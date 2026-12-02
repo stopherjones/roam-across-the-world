@@ -1,0 +1,130 @@
+{
+ "id": "mlb",
+ "town": "Malabo",
+ "source": "https://en.wikipedia.org/wiki/Malabo",
+ "pool": [
+  {
+   "year": 1472,
+   "text": "Portuguese navigator Fernao do Po encountered the island of Bioko.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "environment"
+  },
+  {
+   "year": 1507,
+   "text": "The Portuguese Ramos de Esquivel made a first attempt at colonisation on Fernando Po.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1778,
+   "text": "Spain gained islands including Fernando Po through the Treaty of El Pardo.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1821,
+   "text": "The vessel Nelly approached the island of Fernando Po.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1827,
+   "text": "Spain authorised the British to use the island for suppressing the slave trade.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1827,
+   "text": "Port Clarence was founded on the ruins of a previous Portuguese settlement.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "civic"
+  },
+  {
+   "year": 1844,
+   "text": "Spain expressed a desire to regain control of the colony and island.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1968,
+   "text": "A sculpture was created by the Spanish sculptor Modesto Gene Roig.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "culture"
+  },
+  {
+   "year": 1973,
+   "text": "The town received its present name honouring the last Bubi king.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "The Technical Cooperation Office in Malabo was created to carry out actions.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "The Cultural Center of Spain in Malabo was founded.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Mercenaries were jailed at Black Beach for a coup d'etat attempt.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "The country's production reached 360,000 barrels per day.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The luxury resort of Sipopo was first built for a summit.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "The Hispano-Guinean Cultural Center began as a headquarters.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Malabo Mosque was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Governance institutions began locating to Ciudad de la Paz.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "The city had a population of approximately 297,000 inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "An electrical failure caused a fire and calcination of a structure.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "environment"
+  },
+  {
+   "year": 2026,
+   "text": "Ciudad de la Paz became the new capital of Equatorial Guinea.",
+   "url": "https://en.wikipedia.org/wiki/Malabo",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

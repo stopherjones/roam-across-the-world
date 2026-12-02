@@ -1,0 +1,130 @@
+{
+ "id": "tbz",
+ "town": "Tabriz",
+ "source": "https://en.wikipedia.org/wiki/Tabriz",
+ "pool": [
+  {
+   "year": 1265,
+   "text": "Tabriz served as the capital of the Ilkhanate Mongol dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1295,
+   "text": "Ghazan Khan made Tabriz the chief administrative centre of his vast empire.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1375,
+   "text": "Tabriz became the capital of the Qara Qoyunlu state.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1392,
+   "text": "Timur sacked the city and invested his son Miranshah as governor.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1501,
+   "text": "Ismail I entered Tabriz and proclaimed it the capital of the Safavid state.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1514,
+   "text": "Selim I sacked Tabriz after the Battle of Chaldiran.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1641,
+   "text": "A strong earthquake completely devastated the city of Tabriz.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "environment"
+  },
+  {
+   "year": 1945,
+   "text": "Mansur High School was established as one of the highest-ranking schools.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 1946,
+   "text": "A new Soviet-backed local government ran Tabriz for one year.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "Bagh Shomal Stadium hosted part of the final tournament of AFC Asian Cup games.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "Azerbaijan Cycling Tour began holding events on a yearly based calendar.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "Shahid Madani and Farzanegan high schools were established in Tabriz.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "An exhibition center was established that usually holds exhibitions around August.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1999,
+   "text": "An academic program on Azerbaijani opened at the University of Tabriz.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "An ancient graveyard was revealed during a construction project at the Blue Mosque.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "A museum of excavations including the Blue Mosque opened to the public.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Nasir Atapur from Tabriz became the laureate of Mugam contest.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Mes Sungun futsal club was founded and plays at Shahid Poursharifi Arena.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "The World Crafts Council named the city World Carpet Weaving City.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "Mes Sungun won the AFC Futsal Championship.",
+   "url": "https://en.wikipedia.org/wiki/Tabriz",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "bkg",
+ "town": "Bangkok",
+ "source": "https://en.wikipedia.org/wiki/Bangkok",
+ "pool": [
+  {
+   "year": 1688,
+   "text": "Bangkok was the site of a siege where the French were expelled from Siam.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1767,
+   "text": "King Taksin established his capital at the town after the fall of Ayutthaya.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1782,
+   "text": "The City Pillar was erected, marking the foundation of Bangkok as capital.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 1932,
+   "text": "Absolute monarchy was abolished as the country saw power struggles in the capital.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1933,
+   "text": "The Gurdwara Siri Guru Singh Sabha was founded in the Indian community.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "culture"
+  },
+  {
+   "year": 1947,
+   "text": "Bangkok Port opened as Thailand's main international port until supersession",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1972,
+   "text": "The city in its current form was created with the formation of the BMA.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 1981,
+   "text": "The first expressway in Bangkok, Chaloem Maha Nakhon Expressway, opened.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 1989,
+   "text": "Thai rock band Asanee-Wasan released their song named after the full city title.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Bangkok Port was superseded as the main international port by Laem Chabang Port",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1999,
+   "text": "The BTS finally began operation after long-awaited proposals for rapid transit.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 1999,
+   "text": "The first Thai International Gay Pride Festival took place on October 31.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Suvarnabhumi replaced Don Mueang as Bangkok's main airport after its opening.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Don Mueang reopened for domestic flights and resumed services.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The Bangkok Art and Culture Centre opened following a fifteen-year campaign.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Long-tail boats and passenger ferries served many daily passengers on the river",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "environment"
+  },
+  {
+   "year": 2010,
+   "text": "Tourism generated 427.5 billion baht in revenue for the city economy.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The SRT Airport Rail Link Line opened and connected the centre to the airport.",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Bangkok Port handled millions of tonnes of cargo in the fiscal year",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Medical tourists visited Thailand making Bangkok a popular global destination",
+   "url": "https://en.wikipedia.org/wiki/Bangkok",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

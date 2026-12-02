@@ -1,0 +1,130 @@
+{
+ "id": "ram",
+ "town": "Ramallah",
+ "source": "https://en.wikipedia.org/wiki/Ramallah",
+ "pool": [
+  {
+   "year": 1186,
+   "text": "Ramallah was mentioned as collateral of an agreement between Guy of Lusignan.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1198,
+   "text": "Ramallah was identified as a farming settlement in a Crusader-period manuscript.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1330,
+   "text": "Ramallah was referenced as the eastern boundary of Ein Qiniya in a waqf.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "environment"
+  },
+  {
+   "year": 1516,
+   "text": "The area of Ramallah was incorporated into the Ottoman Empire with Palestine.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1525,
+   "text": "An Ottoman tax register confirmed Ramallah revenues as an uninhabited farm.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1562,
+   "text": "Ottoman registers showed an increase in tax revenue and households in Ramallah.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "civic"
+  },
+  {
+   "year": 1596,
+   "text": "Ramallah was listed as a village in the nahiya of Quds.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "civic"
+  },
+  {
+   "year": 1700,
+   "text": "Yacoub Elias became the first Ramallah native ordained by the Greek Orthodox Church.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The Jerusalem Electric Company introduced electricity to Ramallah.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "civic"
+  },
+  {
+   "year": 1944,
+   "text": "The Ramallah Hospital Foundation was established and registered in New York.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "A hospital was opened in Ramallah.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Israel captured Ramallah from Jordan in the Six-Day War.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1987,
+   "text": "The First Intifada erupted protesting against the continued Israeli occupation.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1995,
+   "text": "The Israeli army abandoned the Mukataa and withdrew to the city outskirts.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2000,
+   "text": "Two Israeli army reservists were lynched in Ramallah.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "The Israeli army imposed curfews, electricity cuts, and school closures.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "The Ramallah Cultural Palace opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Local elections were held in Ramallah for a municipal council.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Ramallah became the leading center of economic and political activity.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "King Abdullah II of Jordan visited Ramallah for the first time.",
+   "url": "https://en.wikipedia.org/wiki/Ramallah",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

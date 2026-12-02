@@ -1,0 +1,130 @@
+{
+ "id": "smk",
+ "town": "Samarkand",
+ "source": "https://en.wikipedia.org/wiki/Samarkand",
+ "pool": [
+  {
+   "year": 1170,
+   "text": "Benjamin of Tudela reported that Samarkand had 50,000 Jews in this year.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "civic"
+  },
+  {
+   "year": 1220,
+   "text": "The city of Samarkand was conquered by the Mongol Empire under Genghis Khan.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1333,
+   "text": "Ibn Battuta visited Samarkand and called it one of the greatest cities.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "culture"
+  },
+  {
+   "year": 1365,
+   "text": "A revolt against Chagatai Mongol control occurred in Samarkand.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1370,
+   "text": "The conqueror Timur made Samarkand his capital as the founder of the empire.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1428,
+   "text": "Ulugh Beg constructed an observatory because his main interest was astronomy.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "culture"
+  },
+  {
+   "year": 1500,
+   "text": "Nomadic Uzbek warriors took control of Samarkand.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1501,
+   "text": "Samarkand was finally taken by Muhammad Shaybani of the Uzbek dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1612,
+   "text": "Governor Yalangtush Bahadur built a cathedral mosque and two madrasas.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "civic"
+  },
+  {
+   "year": 1740,
+   "text": "The Afsharid ruler Nader Shah invaded the region of Samarkand.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1897,
+   "text": "An earthquake destroyed the columns which were not entirely restored.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "environment"
+  },
+  {
+   "year": 1970,
+   "text": "The 2500th anniversary of Samarkand was widely celebrated with support.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "Amin Maalouf published the historical fiction novel Samarcande.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "UNESCO added Samarkand to its World Heritage List as a cultural crossroads.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "Wole Soyinka titled his poetry collection after Samarkand and other markets.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Jonathan Stroud published his book named The Amulet of Samarkand.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Several Samarkandian tram lines mainly using Czech trams have operated.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "The city of Samarkand hosted its very first half marathon.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Silk Road Samarkand opened as a modern multiplex in the eastern part.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2026,
+   "text": "The city of Samarkand hosted the Chess Olympiad in September.",
+   "url": "https://en.wikipedia.org/wiki/Samarkand",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

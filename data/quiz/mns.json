@@ -1,0 +1,130 @@
+{
+ "id": "mns",
+ "town": "Minsk",
+ "source": "https://en.wikipedia.org/wiki/Minsk",
+ "pool": [
+  {
+   "year": 1067,
+   "text": "First mentioned in the Primary Chronicle in association with the Battle on the River Nemiga.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1242,
+   "text": "Minsk became a part of the expanding Grand Duchy of Lithuania.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1499,
+   "text": "Minsk received town privileges under Magdeburg law during the reign of Alexander Jagiellon.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "civic"
+  },
+  {
+   "year": 1569,
+   "text": "Minsk became the capital of Minsk Voivodeship, an administrative division of the Polish–Lithuanian Commonwealth.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "civic"
+  },
+  {
+   "year": 1793,
+   "text": "Minsk was annexed by the Russian Empire as a consequence of the Second Partition of Poland.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1836,
+   "text": "A first public library was opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "The medicine department became separate as Belarusian Medical Institute.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "Forestry Institute was founded in Homel before later relocation.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "Belarusian State Economic University was founded as Belarusian Institute for National Economy.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "Minsk was recaptured by Soviet troops in the Minsk offensive as part of Operation Bagration.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The institute relocated to Minsk as Belarusian Institute of Technology.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1948,
+   "text": "Minsk State Linguistic University was founded as Minsk Institute for Foreign Languages.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1964,
+   "text": "Belarusian State University of Informatics and Radioelectronics was established as Minsk Institute.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1965,
+   "text": "Źmicier Sidarovič, known as a musician, was born.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1965,
+   "text": "Lavon Volski, known as a musician, was born.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1970,
+   "text": "Angelica Agurbash, a Belarusian singer and Eurovision participant, was born.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1974,
+   "text": "Minsk was awarded the title Hero City for its role in the Soviet partisan resistance movement.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "The station opened before the current railway station opened later.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1984,
+   "text": "The metro system was opened to the public, becoming the ninth in the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "International Sakharov Environmental Institute was established with United Nations support.",
+   "url": "https://en.wikipedia.org/wiki/Minsk",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

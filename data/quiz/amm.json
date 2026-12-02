@@ -1,0 +1,130 @@
+{
+ "id": "amm",
+ "town": "Amman",
+ "source": "https://en.wikipedia.org/wiki/Amman",
+ "pool": [
+  {
+   "year": 1878,
+   "text": "Circassians resettled the area of Amman during the late Ottoman period.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 1921,
+   "text": "Amman witnessed rapid growth after its designation as Transjordan's capital.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "Palestinian refugees arrived in Amman during wartime events in nearby countries.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "A second wave of Palestinian refugees arrived after the Six-Day War.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 1970,
+   "text": "Amman was a battlefield during the conflict involving the Palestine Liberation Organization.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "Construction workers discovering the archaeological site while working on a road.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 1982,
+   "text": "Excavations started at the historical site containing ancient remains and artifacts.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "Local archeologists stumbled upon the edge of a large pit containing small human statues.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "The first wave of Iraqi refugees settled in the city after the conflict.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Amman Net became the first de facto private radio station established.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Al-Qaeda under Abu Musab al-Zarqawi launched coordinated explosions in hotel lobbies.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2009,
+   "text": "There were 222 registered liquor stores located across the city.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Construction work on the BRT system started before being halted amid feasibility concerns.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Roughly 1.8 million tourists visited Amman and spent over $1.3 billion.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Amman joined the UNESCO Global Network of Learning Cities.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Approximately one million visitors arrived, making it a prominent global tourist destination.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2021,
+   "text": "The first route of the Bus Rapid Transit system was inaugurated.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "The second route of the Bus Rapid Transit system opened for operation.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Businesses operating in 27 sectors provided a total of 15,000 job opportunities.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2024,
+   "text": "A second phase was announced covering an area of 1.2 million square meters.",
+   "url": "https://en.wikipedia.org/wiki/Amman",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

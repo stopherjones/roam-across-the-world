@@ -1,0 +1,130 @@
+{
+ "id": "ryd",
+ "town": "Riyadh",
+ "source": "https://en.wikipedia.org/wiki/Riyadh",
+ "pool": [
+  {
+   "year": 1590,
+   "text": "An Arab chronicler made the first mention of the city by the name Riyadh.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "culture"
+  },
+  {
+   "year": 1737,
+   "text": "A refugee from neighboring Manfuhah named Dahham ibn Dawwas took control of Riyadh.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1744,
+   "text": "Muhammad ibn Abd al-Wahhab formed an alliance with the Emir of Diriyah, Muhammad bin Saud.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1745,
+   "text": "Dahham ibn Dawwas seized control of the town after previously coming from Manfuhah.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1774,
+   "text": "Riyadh capitulated to the Saudis, ending long wars and leading to the First Saudi state.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1818,
+   "text": "Ottoman forces razed the Saudi capital Diriyah, coinciding with the collapse of the First Saudi state.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Ibn Saud consolidated his rule with the final Saudi conquest of Hejaz.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1932,
+   "text": "Ibn Saud named his kingdom Saudi Arabia with Riyadh serving as the capital.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1938,
+   "text": "Ibn Saud moved to the Murabba Palace after the town served as the administrative center.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "King Saud began developing Annasriyyah as the royal residential district to modernize Riyadh.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "civic"
+  },
+  {
+   "year": 1953,
+   "text": "The grid pattern in the city was officially introduced by authorities.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "civic"
+  },
+  {
+   "year": 1964,
+   "text": "King Saud was succeeded by his brother King Faisal, breaking the established line of succession.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1966,
+   "text": "A meteorite fragment known as the Camel's Hump was recovered from the Wabar site.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "culture"
+  },
+  {
+   "year": 1968,
+   "text": "Doxiadis Associates was selected to prepare a masterplan for Riyadh by municipal affairs.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "King Faisal was succeeded by his brother King Khalid.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "King Fahd took the reins of power from his brother.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1983,
+   "text": "The TV tower group made a movie named 1,000 Nights and Night.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "A new central museum was built at the eastern side of the King Abdulaziz Historical Center.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "The Kingdom Centre won the Emporis Skyscraper Award for design and functionality.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "MEDSTAR won second place in the international award for liveable communities.",
+   "url": "https://en.wikipedia.org/wiki/Riyadh",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

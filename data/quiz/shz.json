@@ -1,0 +1,100 @@
+{
+ "id": "shz",
+ "town": "Shiraz",
+ "source": "https://en.wikipedia.org/wiki/Shiraz",
+ "pool": [
+  {
+   "year": 1170,
+   "text": "Benjamin of Tudela reported that Shiraz had 10,000 Jews.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1382,
+   "text": "Shiraz was spared by Tamerlane when Shah Shoja agreed to submit.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1504,
+   "text": "Shiraz was captured by the forces of Ismail I, founder of the Safavid Dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1627,
+   "text": "The tile-covered buildings of the Madrasa-e-Khan date from this year.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "culture"
+  },
+  {
+   "year": 1762,
+   "text": "Karim Khan Zand made Shiraz his capital, and the city returned to prosperity.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1844,
+   "text": "The Báb first declared his mission as the bearer of a new divine revelation.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "culture"
+  },
+  {
+   "year": 1869,
+   "text": "The opening of the Suez Canal allowed extensive import of European factory-made goods.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1910,
+   "text": "A pogrom in the Jewish quarter started after false rumours involving a Muslim girl.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The Shiraz University of Medical Sciences was founded as the first university.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "The Shiraz and suburbs bus organization was established.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "civic"
+  },
+  {
+   "year": 1979,
+   "text": "The house of the Báb was destroyed in Shiraz, then paved over.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "The Shiraz Special Economic Electronic Zone was established to boost manufacturing.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "Construction of a metro system was started by the Shiraz Urban Railway Organization.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "The first metro line started between Shahid Dastgheib and Ehsan stations.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "A census showed an increase in the city's population to 1,995,500 people.",
+   "url": "https://en.wikipedia.org/wiki/Shiraz",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

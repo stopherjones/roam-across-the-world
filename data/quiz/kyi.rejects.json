@@ -1,0 +1,53 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 10259,
+  "completionTokens": 7037,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1000,
+   "theme": "civic",
+   "event": "The growing urban settlement reached a recorded total population of 45,000 residents.",
+   "quote": "By 1000 CE the city had a population of 45,000.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1900,
+   "theme": "commerce_industry",
+   "event": "The urban area transformed into a significant industrial centre holding 250,000 residents.",
+   "quote": "By 1900, the city had also become a significant industrial centre, with a population of 250,000.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1912,
+   "theme": "culture",
+   "event": "Their Collection of Jewish Musical Folklore spanned the years until 1947.",
+   "quote": "Their Collection of Jewish Musical Folklore (1912–1947) was inscribed on UNESCO's Memory of the World Register in 2005.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  },
+  {
+   "year": 1945,
+   "theme": "power_conflict",
+   "event": "Jews began returning and experienced another pogrom in September.",
+   "quote": "Jews began returning to Kyiv at the end of the war, but experienced another pogrom in September 1945.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1969,
+   "theme": "culture",
+   "event": "The city song was heavily present on the coat of arms used until 1995.",
+   "quote": "It was heavily present on the city's coat of arms used from 1969 to 1995.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  }
+ ]
+}

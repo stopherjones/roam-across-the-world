@@ -1,0 +1,130 @@
+{
+ "id": "mal",
+ "town": "Malmo",
+ "source": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+ "pool": [
+  {
+   "year": 1353,
+   "text": "Malmo received its municipal city privileges in the fourteenth century.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "civic"
+  },
+  {
+   "year": 1434,
+   "text": "A new citadel was constructed at the beach south of the town.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1437,
+   "text": "King Erik of Pomerania granted the city arms featuring a red griffin.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "civic"
+  },
+  {
+   "year": 1658,
+   "text": "Malmo and Skaland came under Swedish control following the Treaty of Roskilde.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1840,
+   "text": "Frans Henrik Kockum founded the workshop that developed into the Kockums shipyard.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1870,
+   "text": "The Church of Our Saviour was founded in Malmo.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "Malmo Stadsteater was established with a varied repertoire of performing arts.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1954,
+   "text": "Rugby union team Malmo RC was founded and won national championships.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "Malmo Stadion was inaugurated for the opening match of the World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1974,
+   "text": "The Kockums Crane became a landmark and symbol of the manufacturing industry.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "environment"
+  },
+  {
+   "year": 1975,
+   "text": "Malmo Konsthall opened as one of Europe's largest contemporary art exhibition halls.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "The football club advanced to the European Cup final after defeating several teams.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "Malmo Mosque was opened and managed by the Islamic Center.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The closure of Kockums shipyard further deepened the ongoing municipal economic crisis.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1988,
+   "text": "The Rooseum Centre for Contemporary Art was founded in a former power station.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "Malmo hosted the Eurovision Song Contest for the first time.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "The Öresund Bridge was completed as Sweden's only fixed direct continental link.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "environment"
+  },
+  {
+   "year": 2002,
+   "text": "The iconic Kockums Crane was disassembled and moved to South Korea.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "environment"
+  },
+  {
+   "year": 2005,
+   "text": "Turning Torso opened as the tallest skyscraper in Scandinavia, providing a new landmark.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "environment"
+  },
+  {
+   "year": 2024,
+   "text": "Almost half of the municipal population had a foreign background with diverse origins.",
+   "url": "https://en.wikipedia.org/wiki/Malm%C3%B6",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

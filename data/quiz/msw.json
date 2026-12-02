@@ -1,0 +1,118 @@
+{
+ "id": "msw",
+ "town": "Massawa",
+ "source": "https://en.wikipedia.org/wiki/Massawa",
+ "pool": [
+  {
+   "year": 1464,
+   "text": "Massawa and Dahlak were pillaged by the Abyssinians during the attack.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1513,
+   "text": "Diogo Lopes de Albergaria established a Portuguese foothold in Massawa and Arkiko.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1541,
+   "text": "Adalites ambushed the Portuguese forces during the battle in Massawa.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1557,
+   "text": "The Ottoman Empire captured Massawa, causing the city to rise to prominence.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1809,
+   "text": "A Turkish governor was appointed in Massawa to revive Ottoman interest.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1865,
+   "text": "Massawa came under the rule of the Khedive of Egypt.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1872,
+   "text": "The Egyptians constructed a new government building and customs house in Massawa.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "civic"
+  },
+  {
+   "year": 1885,
+   "text": "The Italians seized Massawa with the concurrence of the British authorities.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1897,
+   "text": "Massawa served as the capital before Governor Ferdinando Martini moved the administration.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "civic"
+  },
+  {
+   "year": 1921,
+   "text": "An earthquake completely destroyed most of the city structures in Massawa.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "environment"
+  },
+  {
+   "year": 1928,
+   "text": "Massawa had 15,000 inhabitants and received a commercial architectural plan.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "culture"
+  },
+  {
+   "year": 1932,
+   "text": "Emilio De Bono inspected the harbor and reported that the port needed reconditioning.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1958,
+   "text": "Massive popular strikes and protests occurred in Massawa against Ethiopian policies.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "civic"
+  },
+  {
+   "year": 1977,
+   "text": "Massawa was under siege by the Eritrean Liberation Front during the attacks.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "Massawa was captured by the Eritrean People's Liberation Front during Operation Fenkil.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "Donatella Lorch described the ruined state of Massawa in The New York Times.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "A large grain vessel donated by the United States docked at the port.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Massawa remained nearly deserted with sanctions and isolationist policies causing trade to shrink.",
+   "url": "https://en.wikipedia.org/wiki/Massawa",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2308,
+  "completionTokens": 2600,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1920,
+   "theme": "civic",
+   "event": "The old city hall building was constructed within the colonial city center landmarks.",
+   "quote": "Landmarks in the colonial city center include Albuquerque Square (named after the colonial governor of the mid 19th century, Caetano Alexandre de Almeida e Albuquerque), the old city hall built in the 1920s, the Presidential Palace, which was constructed in the end of the 19th century to house the Portuguese governor and the Monumento de Diogo Gomes, named after the Portuguese navigator who discovered the island of Santiago in 1460.",
+   "stage": "verification",
+   "why": "The source states the old city hall was built in 'the 1920s', which is a decade rather than the exact year 1920."
+  }
+ ]
+}

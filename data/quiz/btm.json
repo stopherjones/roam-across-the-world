@@ -1,0 +1,130 @@
+{
+ "id": "btm",
+ "town": "Batumi",
+ "source": "https://en.wikipedia.org/wiki/Batumi",
+ "pool": [
+  {
+   "year": 1010,
+   "text": "Batumi was governed by the viceroy of the king of Georgia starting then.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1444,
+   "text": "A Burgundian flotilla engaged in piracy along the eastern coastline near Batumi.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1546,
+   "text": "Batumi was recaptured by prince Rostom Gurieli of the Georgians.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1609,
+   "text": "Mamia II Gurieli successfully recaptured the city of Batumi again.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1703,
+   "text": "Batumi became a part of the Ottoman Empire once again.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1878,
+   "text": "The Russian Empire annexed Batumi according to the Treaty of San Stefano.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1883,
+   "text": "The Batumi-Tiflis-Baku Transcaucasus Railway was completed, aiding the expansion of Batumi.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1903,
+   "text": "The Batum Okrug was established as the Batum Oblast with the Artvin Okrug.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1907,
+   "text": "The Baku-Batumi pipeline officially opened to facilitate regional economic expansion.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1918,
+   "text": "The Treaty of Brest-Litovsk gave Batumi back to the Ottoman Empire.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "Georgia regained independence from the Soviet Union and Aslan Abashidze was appointed.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2001,
+   "text": "The freight conversion of the port reached approximately 8 million tons.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "Aslan Abashidze fled to Russia after mass protests concluding the Adjara crisis.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "The seat of the Constitutional Court of Georgia moved from Tbilisi to Batumi.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Batumi's skyline began transforming with contemporary architecture buildings and monuments.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "The Russians completed the transfer of the Batumi military base to Georgia.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2010,
+   "text": "The Sheraton hotel opened as one of the new hotels in Batumi.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Modern high-rise buildings and classical 19th-century edifices transformed Batumi.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "The Radisson Blu hotel opened following the opening of the Sheraton.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "Batumi joined the UNESCO Global Network of Learning Cities.",
+   "url": "https://en.wikipedia.org/wiki/Batumi",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

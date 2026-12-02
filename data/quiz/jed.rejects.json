@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4712,
+  "completionTokens": 3571,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2004,
+   "theme": "power_conflict",
+   "event": "Militants launched an attack on the U.S. Consulate in Jeddah.",
+   "quote": "At midday on 6 December 2004, militants loyal to the regional affiliate of the terrorist group Al-Qaeda launched an attack on the U.S. Consulate attack, stating: \"Know that the Mujahideen are determined to continue on their path, and they will not be weakened by what has happened to them.\"",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  },
+  {
+   "year": 2011,
+   "theme": "environment",
+   "event": "Heavy floods affected the city and other areas of Makkah Province on January 26.",
+   "quote": "On 26 January 2011, again, heavy floods affected the city and other areas of Makkah Province.",
+   "source": "https://en.wikipedia.org/wiki/Jeddah",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  }
+ ]
+}

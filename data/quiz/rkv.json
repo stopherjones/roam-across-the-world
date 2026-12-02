@@ -1,0 +1,130 @@
+{
+ "id": "rkv",
+ "town": "Reykjavik",
+ "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+ "pool": [
+  {
+   "year": 1752,
+   "text": "King Frederik V of Denmark donated the estate of Reykjavík to the Innréttingar corporation.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1786,
+   "text": "The Danish Crown abolished monopoly trading and granted six communities an exclusive trading charter.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1845,
+   "text": "The Alþingi general assembly was re-established in Reykjavík after being suspended for decades.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1855,
+   "text": "Trade restrictions were lifted entirely when Iceland was opened to trade outside Denmark.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1874,
+   "text": "Iceland received a constitution which gave the Alþingi limited legislative powers.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1904,
+   "text": "Home rule was granted to Iceland when the office of Minister for Iceland was established.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1934,
+   "text": "The Reykjavík Golf Club was established during this year.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "civic"
+  },
+  {
+   "year": 1940,
+   "text": "Four British warships approached Reykjavík and anchored in the harbour following the occupation.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "The Republic of Iceland was founded and a president replaced the king.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1955,
+   "text": "Halldór Laxness was awarded the Nobel Prize for Literature.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "The Grafarholt golf course opened and became the oldest 18-hole golf course.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "Reykjavík hosted the famous World Chess Championship between Bobby Fischer and Boris Spassky.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The Reykjavík Summit between Ronald Reagan and Mikhail Gorbachev underlined the city status.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "Beer was unbanned in Iceland and quickly became a popular alcoholic drink.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1994,
+   "text": "The municipal election was won by the R-list alliance of Icelandic socialist parties.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1997,
+   "text": "The Korpa golf course officially opened for play.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Safnahúsið was re-modeled to promote the Icelandic national heritage.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Many urban development projects were halted during the global financial crisis.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "The Arnamagnæan Manuscript Collection was added to the UNESCO Memory of the World Register.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Reykjavík city was designated as a UNESCO City of Literature.",
+   "url": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

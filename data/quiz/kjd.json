@@ -1,0 +1,100 @@
+{
+ "id": "kjd",
+ "town": "Khujand",
+ "source": "https://en.wikipedia.org/wiki/Khujand",
+ "pool": [
+  {
+   "year": 1137,
+   "text": "Karakhitans conquered the city of Khujand before it passed to others.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1211,
+   "text": "Khujand passed to the control of the Khwarazmshahs after earlier conquests.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1220,
+   "text": "Khujand strongly resisted the Mongol hordes and was consequently laid to waste.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1842,
+   "text": "Bukhara regained control of Khujand before it was eventually lost to Russia.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1866,
+   "text": "The city of Khujand became part of the General Governorate of Turkestan.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1916,
+   "text": "Threat of forced conscription led to violent protests against Russian soldiers in Khujand.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 1918,
+   "text": "Khujand became part of the newly created Turkestan ASSR during Soviet power.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 1924,
+   "text": "Khujand became part of the Uzbek Soviet Socialist Republic after national delimitation.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 1929,
+   "text": "Soviets transferred Khujand and the surrounding area from the Uzbek SSR to the Tajik SSR.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "The city of Khujand was renamed Leninabad in honour of Vladimir Lenin.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "Leninabad reverted to its original name after the breakup of the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "Citizens called for the President to step down during the Ashurov protests in Khujand.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "Swiss and European organizations joined to provide water meters and improve water access in Khujand.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "A suicide attack was committed by a militant group resulting in four deaths in Khujand.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "Pastor Bakhrom Kholmatov was detained after a raid on a Protestant Church in Khujand.",
+   "url": "https://en.wikipedia.org/wiki/Khujand",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

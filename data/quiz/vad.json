@@ -1,0 +1,130 @@
+{
+ "id": "vad",
+ "town": "Vatican City",
+ "source": "https://en.wikipedia.org/wiki/Vatican_City",
+ "pool": [
+  {
+   "year": 1279,
+   "text": "Pope Nicholas III moved his residence back to the Vatican from the Lateran Palace.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1309,
+   "text": "Popes lived in Avignon in France during this historical time period.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1377,
+   "text": "The pope returned to Rome at the conclusion of the Avignon Papacy.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1506,
+   "text": "The Pontifical Swiss Guard was founded as the personal bodyguard of the pope.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1586,
+   "text": "The obelisk was moved to its current position by Pope Sixtus V.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1587,
+   "text": "The Vatican Printing Press was founded as an institutional printing facility.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "The Vatican Publishing House was founded to manage publishing operations.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "The Lateran Treaty established the modern sovereign state and city-state of Vatican City.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "Pope Pius XI founded the Pontifical Academy of Sciences following earlier foundations.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The ancient necropolis was systematically excavated on the order of Pope Pius XII.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1941,
+   "text": "The Corps was established in its present form building upon early nineteenth century origins.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "Pius XII created 32 new cardinals after announcing his intention in December.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "Pope Paul VI abolished honorary positions such as Quartermaster general with a motu proprio.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1970,
+   "text": "Paul VI disbanded the Pontifical Military Corps excluding the Swiss Guard.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "The Bunker was inaugurated to store historical documents of the Vatican Apostolic Archive.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "A new concordat modified provisions of the earlier treaty between the Holy See and Italy.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "Construction of Domus Sanctae Marthae guest house faced criticism from Italian environmental groups.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "environment"
+  },
+  {
+   "year": 1999,
+   "text": "The state has used the Euro as its currency owing to a European Union agreement.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "Euro coins and notes were introduced while Vatican City does not issue banknotes.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "The Pontifical Swiss Guard maintained a total of 134 active members.",
+   "url": "https://en.wikipedia.org/wiki/Vatican_City",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

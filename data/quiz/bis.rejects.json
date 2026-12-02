@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2162,
+  "completionTokens": 2410,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2015,
+   "theme": "civic",
+   "event": "The population of the city reached a recorded total of inhabitants.",
+   "quote": "As of 2015, it had a population of 492,004.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1999,
+   "theme": "power_conflict",
+   "event": "Intense fighting occurred during the end of the Guinea-Bissau Civil War.",
+   "quote": "Bissau was the scene of intense fighting during the beginning and end of the Guinea-Bissau Civil War in 1998 and 1999.",
+   "source": "https://en.wikipedia.org/wiki/Bissau",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  }
+ ]
+}

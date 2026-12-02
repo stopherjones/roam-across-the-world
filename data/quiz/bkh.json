@@ -1,0 +1,112 @@
+{
+ "id": "bkh",
+ "town": "Bukhara",
+ "source": "https://en.wikipedia.org/wiki/Bukhara",
+ "pool": [
+  {
+   "year": 1220,
+   "text": "Genghis Khan besieged Bukhara for fifteen days resulting in its complete destruction.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1483,
+   "text": "The city's name was mythologized as Albracca in an Italian epic poem.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "culture"
+  },
+  {
+   "year": 1514,
+   "text": "Kalân Mosque was arguably completed, matching the size of Samarkand's mosque.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "culture"
+  },
+  {
+   "year": 1620,
+   "text": "Nodir Devonbegi established a structure around Registan district.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "civic"
+  },
+  {
+   "year": 1712,
+   "text": "Bolo Haouz Mosque was built opposite the citadel of Ark in Registan district.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "culture"
+  },
+  {
+   "year": 1870,
+   "text": "Palace construction started during the reign of Muzaffar bin Nasrullah.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "The Emirate of Bukhara was abolished following the Russian Revolution.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "Red Army troops under Bolshevik general Mikhail Frunze attacked the city.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "Emir Mohammed Alim Khan fled from Bukhara to Dushanbe in Eastern Bukhara.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "The emir's citadel was destroyed and the red flag was raised on Kalyan Minaret.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "The All-Bukharan Revolutionary Committee was established and headed by A.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1922,
+   "text": "Enver Pasha's campaign caused the majority of Bukhara to temporarily fall to Basmachis.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1935,
+   "text": "The mosque located lower than surrounding ground level was excavated by researchers.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "culture"
+  },
+  {
+   "year": 1938,
+   "text": "British diplomat Fitzroy Maclean made a surreptitious visit to Bokhara for sight-seeing.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "An underground brook caused one of the four Bolo Haouz Mosque towers to collapse.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "environment"
+  },
+  {
+   "year": 2008,
+   "text": "The Lab-i Hauz Complex site was listed on the UNESCO World Heritage tentative list.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "civic"
+  },
+  {
+   "year": 2026,
+   "text": "Bukhara became the seventh-largest city in Uzbekistan by population with many residents.",
+   "url": "https://en.wikipedia.org/wiki/Bukhara",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

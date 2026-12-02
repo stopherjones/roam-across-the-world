@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4741,
+  "completionTokens": 3030,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2026,
+   "theme": "civic",
+   "event": "The population was recorded at the beginning of the year by Statistics Norway.",
+   "quote": "At the beginning of 2026, the population was 294,860, according to Statistics Norway.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

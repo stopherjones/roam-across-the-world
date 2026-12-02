@@ -1,0 +1,130 @@
+{
+ "id": "hfa",
+ "town": "Haifa",
+ "source": "https://en.wikipedia.org/wiki/Haifa",
+ "pool": [
+  {
+   "year": 1903,
+   "text": "A branch of the Hejaz Railway known as Jezreel Valley railway was built.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1912,
+   "text": "Construction began on the Technion Institute of Technology Jewish technical school.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "culture"
+  },
+  {
+   "year": 1925,
+   "text": "The Palestine Electric Company inaugurated the Haifa Electrical Power Station.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1947,
+   "text": "Members of the Irgun threw bombs into an Arab crowd outside Consolidated Refineries.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "The Haifa Oil Refinery massacre occurred in the city during this year.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "The New Haifa Symphony Orchestra was established and has more than 5,000 subscribers.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "A group of Sephardi and Mizrahi Jews rioted in Wadi Salib over discrimination claims.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1975,
+   "text": "The Haifa Cinematheque was founded to host the annual Haifa International Film Festival.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The last festival featured Sheryl Crow, Suede and Faith No More as headliners.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "A suicide bombing involving Haifa bus 16 took place in the city.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "A suicide bombing attack occurred at the Matza restaurant in Haifa.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "The Haifa bus 37 suicide bombing took place during this year.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "The Maxim restaurant suicide bombing occurred in the city.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "A total of 49,000 people attended concerts hosted by the New Haifa Symphony Orchestra.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Haifa was struck by 93 Hezbollah rockets during the Second Lebanon War.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "Night buses operated by Egged began running 7 nights a week in Haifa and suburbs.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The Baháʼí gardens were officially designated a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Monocle magazine identified Haifa as the city with the most promising business potential.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The Carmel Tunnels opened for traffic to reduce congestion downtown.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "The Haifa municipality banned constructing any new buildings taller than nine stories on Carmel.",
+   "url": "https://en.wikipedia.org/wiki/Haifa",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

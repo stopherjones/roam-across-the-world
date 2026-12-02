@@ -1,0 +1,100 @@
+{
+ "id": "tbk",
+ "town": "Timbuktu",
+ "source": "https://en.wikipedia.org/wiki/Timbuktu",
+ "pool": [
+  {
+   "year": 1327,
+   "text": "The Djinguereber Mosque was built under the ruler Mansa Musa.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "culture"
+  },
+  {
+   "year": 1468,
+   "text": "The expanding Songhai Empire absorbed Timbuktu in the fifteenth century.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1591,
+   "text": "A Moroccan army defeated the Songhai and made Timbuktu their capital.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1893,
+   "text": "Different tribes governed until the French took over Mali.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "The colonial regime lasted until the country became the Republic of Mali.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "Susan and Roderick McIntosh identified several Iron Age sites along the wadi system.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "environment"
+  },
+  {
+   "year": 1988,
+   "text": "The World Heritage Committee selected parts of Timbuktu's historic centre for inscription.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Several libraries held up to seven hundred thousand manuscripts in the city.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "The mosque underwent restoration efforts due to dangers resulting from sand encroachment.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "UNESCO decided to cease its increased monitoring program during a session.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Timbuktu was captured from the Malian military by rebel groups.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2013,
+   "text": "French and Malian government troops began retaking Timbuktu from Islamist rebels.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2021,
+   "text": "A second coup contributed to the military junta controlling all branches.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2022,
+   "text": "Three hundred thousand of the saved manuscripts were still in Bamako.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "Militants attacked a military base near the city in June.",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

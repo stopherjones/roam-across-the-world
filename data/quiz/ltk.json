@@ -1,0 +1,130 @@
+{
+ "id": "ltk",
+ "town": "Latakia",
+ "source": "https://en.wikipedia.org/wiki/Latakia",
+ "pool": [
+  {
+   "year": 1086,
+   "text": "The Banu Munqidh were succeeded by the Seljuks during the reign of Malik-Shah I.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1097,
+   "text": "Guynemer of Boulogne raided the city with 28 ships coming from Cyprus.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1103,
+   "text": "Forces under Tancred of Hauteville took the city during the First Crusade.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1126,
+   "text": "The cities of Latakia and Jabala were the dowry of Princess Alice.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1136,
+   "text": "The city was sacked by Sawar, governor of Aleppo, in April.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1188,
+   "text": "Saladin captured the city following a siege by the Ayyubids.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1930,
+   "text": "The Alawite State was renamed as the Government of Latakia.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "The decision to re-incorporate the Alawite state into Syria went into effect.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "civic"
+  },
+  {
+   "year": 1944,
+   "text": "The autonomous Alawite territory was reintegrated into Syria.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "The French completely left Syria and a new independent government was created.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "Construction work began on the Port of Latakia with foreign loan aid.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1957,
+   "text": "Egyptian troops landed in Latakia under orders from Gamal Abdel Nasser.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1968,
+   "text": "A major highway linked Latakia with Aleppo and the Euphrates valley.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1973,
+   "text": "The naval Battle of Latakia between Israel and Syria was fought just offshore.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "Clashes broke out following the assassination of an Alawite religious leader.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1986,
+   "text": "The National Museum of Latakia was built near the seafront of the city.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "The city hosted the tenth round of the Mediterranean Games.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Latakia had been a site of protest activity since March of that year.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "Khmeimim Air Base is an airbase converted to use by the Russian military.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "Vladimir Putin visited Russia's main military base located just outside Latakia.",
+   "url": "https://en.wikipedia.org/wiki/Latakia",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

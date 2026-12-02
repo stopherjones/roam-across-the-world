@@ -1,0 +1,130 @@
+{
+ "id": "evn",
+ "town": "Yerevan",
+ "source": "https://en.wikipedia.org/wiki/Yerevan",
+ "pool": [
+  {
+   "year": 1264,
+   "text": "Katoghike Church was built in the centre of Yerevan as a medieval chapel.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1603,
+   "text": "The Safavid Empire forcibly deported hundreds of thousands of Armenians from Yerevan.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1679,
+   "text": "A devastating earthquake completely razed the city of Yerevan to the ground.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "environment"
+  },
+  {
+   "year": 1679,
+   "text": "Many structures of Yerevan were destroyed by foreign invasions or an earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1768,
+   "text": "The Blue Mosque was built at the centre of the city.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1828,
+   "text": "Yerevan officially became part of the Russian Empire after the Treaty of Turkmenchay.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1930,
+   "text": "Saint Paul and Peter Church was demolished by the Soviets.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "Yerevan Opera Theater opened as a major landmark.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1935,
+   "text": "The Yerevan Botanical Garden was opened as one of the largest green spaces.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "environment"
+  },
+  {
+   "year": 1936,
+   "text": "The city was officially renamed back to Yerevan from its previous designation.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "The Research Center of Maternal Health Protection began operating.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "environment"
+  },
+  {
+   "year": 1940,
+   "text": "A monumental sculpture designed by Sergey Merkurov was inaugurated at Lenin Square.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1949,
+   "text": "The Yerevan trolleybus system started operating.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "civic"
+  },
+  {
+   "year": 1954,
+   "text": "Anastas Mikoyan delivered a speech in Yerevan marking the start of the Khrushchev Thaw.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "The Public TV of Armenia went into service.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "culture"
+  },
+  {
+   "year": 1965,
+   "text": "Thousands of Yerevantsis demonstrated publicly on the 50th anniversary of the Armenian genocide.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "The artificial Yerevan Lake was opened on the Hrazdan riverbed south of the center.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "environment"
+  },
+  {
+   "year": 1991,
+   "text": "The Liqvor Pharmaceuticals Factory began operating in the city.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The Watermelon Fest launched and became a popular city event.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2016,
+   "text": "Armed men stormed a police station in the Erebuni District taking several hostages.",
+   "url": "https://en.wikipedia.org/wiki/Yerevan",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

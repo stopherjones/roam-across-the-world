@@ -1,0 +1,130 @@
+{
+ "id": "mec",
+ "town": "Mecca",
+ "source": "https://en.wikipedia.org/wiki/Mecca",
+ "pool": [
+  {
+   "year": 1349,
+   "text": "The Black Death pandemic hit Mecca during this medieval year.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1525,
+   "text": "The Ottoman sultan Suleiman began a construction project to rebuild the aqueduct.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 1803,
+   "text": "The city was captured by the First Saudi state, destroying historic tombs.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1813,
+   "text": "Muhammad Ali Pasha successfully returned Mecca to Ottoman control.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1818,
+   "text": "The Saud were defeated again but survived and founded the Second Saudi state.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1853,
+   "text": "Sir Richard Francis Burton undertook the Muslim pilgrimage disguised as a Muslim.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "culture"
+  },
+  {
+   "year": 1885,
+   "text": "The first press was brought to the city by an Ottoman Wāli named Osman.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "culture"
+  },
+  {
+   "year": 1942,
+   "text": "The most severe flood in the last century occurred in this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "environment"
+  },
+  {
+   "year": 1950,
+   "text": "Radio broadcasts started on the Day of Arafah initiating a powerful station.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "Taxes on pilgrims increased during the Great Depression and lasted until this year.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1979,
+   "text": "Armed dissidents led by Juhayman al-Otaybi seized the Grand Mosque.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "The gate was designed by an Egyptian architect named Samir Elabd for a firm.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "About 95 percent of Mecca's historic buildings have been demolished under Saudi rule.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "A pilgrimage ended in tragedy when a pedestrian tunnel ventilation system failed.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Prince Khalid Al-Faisal has served as the provincial governor since this time.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Mecca and surrounding area became an important site for paleontology with a fossil discovery.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "environment"
+  },
+  {
+   "year": 2010,
+   "text": "The Al Masha'er Al Muqaddassah Metro opened as a metro line.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "Seven hundred pilgrims were killed in a stampede at Mina during a ritual.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "The Haramain High Speed Railway entered operation connecting holy cities.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "The annual Hajj attracted millions of pilgrims to the holy city.",
+   "url": "https://en.wikipedia.org/wiki/Mecca",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

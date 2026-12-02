@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 3399,
+  "completionTokens": 3049,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2024,
+   "theme": "civic",
+   "event": "The official census recorded the total population of Freetown residents.",
+   "quote": "The population of Freetown was 1,347,559 as of the 2024 census.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

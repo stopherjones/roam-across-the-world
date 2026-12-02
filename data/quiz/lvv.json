@@ -1,0 +1,130 @@
+{
+ "id": "lvv",
+ "town": "Lviv",
+ "source": "https://en.wikipedia.org/wiki/Lviv",
+ "pool": [
+  {
+   "year": 1250,
+   "text": "The city of Lviv was founded by Daniel and named after Lev.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1261,
+   "text": "The city of Lviv was invaded by the Mongol forces.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1272,
+   "text": "Lev Danilovich promoted the development of the city of Lviv.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1356,
+   "text": "King Casimir III the Great granted the city town rights.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1582,
+   "text": "The Golden Rose Synagogue was built in Lviv",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "culture"
+  },
+  {
+   "year": 1608,
+   "text": "Lviv University was founded as a Society of Jesus school",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1929,
+   "text": "The young movement named Group Artes was founded.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "Polish Radio Lwów went on air as a station",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Lwów was annexed by the Soviet Union after an invasion.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1939,
+   "text": "The Soviet Union annexed the eastern half of Poland",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "Lviv was taken by the Germans in the initial stage of Operation Barbarossa.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "Inmates at Janowska staged an uprising and attempted escape",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The city became part of the Ukrainian Soviet Socialist Republic.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "A museum related to pharmaceutical history opened",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "The Sholem Aleichem Jewish Culture Society initiated monument construction",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Lviv stayed part of Ukraine with the dissolution of the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "Lviv became part of the newly independent Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1992,
+   "text": "The memorial complex to ghetto victims officially opened",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "KPMG included Lviv as a top technology development city",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The Museum of Salo opened in the city",
+   "url": "https://en.wikipedia.org/wiki/Lviv",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "tbs",
+ "town": "Tbilisi",
+ "source": "https://en.wikipedia.org/wiki/Tbilisi",
+ "pool": [
+  {
+   "year": 1065,
+   "text": "Seljuk Sultan Alp Arslan campaigned against the Kingdom of Georgia, subjugated Tbilisi, and built a mosque in the city.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1122,
+   "text": "Troops of King David IV besieged Tbilisi and took the city after the Battle of Didgori.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1226,
+   "text": "Tbilisi was captured by the Khwarezmian Empire under Shah Jalal al-Din, who massacred tens of thousands of Christians.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1366,
+   "text": "An outbreak of the Black Death struck Tbilisi and caused severe impacts.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1386,
+   "text": "Tbilisi was sacked by the armies of Timur on 22 November.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1795,
+   "text": "The city was captured and devastated by the Iranian Qajar ruler Agha Mohammad Khan.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1918,
+   "text": "The Tbilisi State University was founded, turning Tbilisi into the first Caucasian University City.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "civic"
+  },
+  {
+   "year": 1921,
+   "text": "The Bolshevist Russian 11th Red Army invaded Tbilisi and declared Soviet rule after bitter fighting.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1956,
+   "text": "Tbilisi witnessed mass anti-Russian demonstrations during the 9 March Massacre in protest against Nikita Khrushchev.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "Tbilisi hosted the first state-sanctioned rock festival in the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "The April 9 tragedy occurred as a peaceful protest that turned violent in Tbilisi.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "Mass protests took place after falsified parliamentary elections and concluded with the Rose Revolution.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The Tbilisi area was hit by multiple Russian air attacks during the South Ossetia war.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2012,
+   "text": "The Museum of Modern Art was founded in Tbilisi.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "A flood killed at least twenty people and caused animals from the city zoo to escape.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "environment"
+  },
+  {
+   "year": 2018,
+   "text": "Two independent contemporary art organizations, Kunsthalle Tbilisi and Open Space of Experimental Art, were founded.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "Changes in the ownership of Rustavi 2 prompted employees to leave and create new television channels.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "culture"
+  },
+  {
+   "year": 2021,
+   "text": "Tbilisi was designated as the World Book Capital by UNESCO.",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

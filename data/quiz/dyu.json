@@ -1,0 +1,130 @@
+{
+ "id": "dyu",
+ "town": "Dushanbe",
+ "source": "https://en.wikipedia.org/wiki/Dushanbe",
+ "pool": [
+  {
+   "year": 1676,
+   "text": "Dushanbe first appeared in the historical record via a letter sent to the Tsar.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "civic"
+  },
+  {
+   "year": 1912,
+   "text": "The first newspaper published in Tajik was Bukhara Sharif in Kagan on 11 March.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1913,
+   "text": "Ivan Petrov requested that the Emir of Bukhara close the paper, which happened on 2 January.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1915,
+   "text": "The first hospital in the district was constructed using Russian investment capital.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "civic"
+  },
+  {
+   "year": 1919,
+   "text": "The first Soviet newspaper distributed in Tajikistan was Shulai Inkilob as propaganda for the government.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1923,
+   "text": "Po basmachi detailed the conditions of the Red Army in Tajikistan during the movement.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "The printing industry began operating, eventually consisting of 80% of the republic's capacity.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1927,
+   "text": "The city adopted a piece of legislation concerning urban construction and planning.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "civic"
+  },
+  {
+   "year": 1927,
+   "text": "The first cinema was created where residents watched Nibelung by Frits Lang.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "The new railroad connecting Dushanbe with the Trans-Caspian railroad was completed.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "The first theatre in the city, the Lahouti theater, was built.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "The newspaper Red Tajikistan came into print with a large daily circulation.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1930,
+   "text": "The first bus line began operating within the city of Dushanbe.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1930,
+   "text": "Sadriddin Ayni wrote the first Tajik novel titled Dokhunda.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "The first radio broadcast from Moscow was heard by civilians in Tajikistan.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "Most of the outdated Dushanbe water system was built during the Soviet era.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "environment"
+  },
+  {
+   "year": 1932,
+   "text": "The aging water system of Dushanbe dates from this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "civic"
+  },
+  {
+   "year": 1933,
+   "text": "The Botanical Garden of the Academy of Sciences of Tajikistan was founded.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "environment"
+  },
+  {
+   "year": 1933,
+   "text": "Sari Osiyo was founded as another one of the five cemeteries.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "civic"
+  },
+  {
+   "year": 1979,
+   "text": "The population reached 500,000, registering the highest growth rate in the Soviet Union.",
+   "url": "https://en.wikipedia.org/wiki/Dushanbe",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

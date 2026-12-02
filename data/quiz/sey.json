@@ -1,0 +1,76 @@
+{
+ "id": "sey",
+ "town": "Seydisfjordur",
+ "source": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+ "pool": [
+  {
+   "year": 1848,
+   "text": "The town settlement in the Seyðisfjörður area started.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "civic"
+  },
+  {
+   "year": 1864,
+   "text": "American whaler Thomas Welcome Roys established a whaling station.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1906,
+   "text": "The first telegraph cable connecting Iceland to Europe made landfall in Seyðisfjörður.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1913,
+   "text": "A dam was made in the main river harnessing power for a power plant.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "Dieter Roth and others created a visual art collective in the town.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "culture"
+  },
+  {
+   "year": 1998,
+   "text": "The Skaftfell Center for Visual Art was established in Seyðisfjörður.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "The town became host to the LungA Art Festival.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "The Icelandic mystery television series Trapped was shot in the village.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "The mystery television series Trapped aired on BBC4 in the UK.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "A series of mudflows hit the town destroying several houses.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "environment"
+  },
+  {
+   "year": 2021,
+   "text": "Residents were allowed to return to their homes after protections were installed.",
+   "url": "https://en.wikipedia.org/wiki/Sey%C3%B0isfj%C3%B6r%C3%B0ur",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

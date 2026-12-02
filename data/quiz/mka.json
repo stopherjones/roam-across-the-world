@@ -1,0 +1,70 @@
+{
+ "id": "mka",
+ "town": "Mukalla",
+ "source": "https://en.wikipedia.org/wiki/Mukalla",
+ "pool": [
+  {
+   "year": 1035,
+   "text": "Mukalla was originally established along the coast as a fishing settlement.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1967,
+   "text": "Mukalla stopped being the Qu'aiti Sultanate capital upon joining the new republic.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "Mukalla became part of modern-day Yemen following the official Yemeni unification.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2010,
+   "text": "The port served vessels under 150 meters according to official pilot directions.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Cyclone Chapala struck Mukalla and destroyed the waterfront of the city.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "environment"
+  },
+  {
+   "year": 2015,
+   "text": "Al-Qaeda in the Arabian Peninsula stormed the central prison freeing many prisoners.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "Mukalla served as the capital of the Islamic Emirate of Yemen.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2016,
+   "text": "Coalition troops recaptured Mukalla from Al Qaeda and secured the port area.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2023,
+   "text": "Mukalla held a population of approximately 595,000 residents as Yemen's sixth-largest city.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "A Saudi-led military coalition carried out an airstrike on docked vessels.",
+   "url": "https://en.wikipedia.org/wiki/Mukalla",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 7376,
+  "completionTokens": 5001,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1941,
+   "theme": "power_conflict",
+   "event": "The city experienced the Legionnaires rebellion and a violent pogrom.",
+   "quote": "In January 1941, the city was the scene of the Legionnaires' rebellion and Bucharest pogrom.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2002,
+   "theme": "culture",
+   "event": "Bucharest's jazz profile rose significantly with venues like Green Hours and Art Jazz.",
+   "quote": "Bucharest's jazz profile has especially risen since 2002, with the presence of two venues, Green Hours and Art Jazz, as well as an American presence alongside established Romanians.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

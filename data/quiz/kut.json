@@ -1,0 +1,106 @@
+{
+ "id": "kut",
+ "town": "Kutaisi",
+ "source": "https://en.wikipedia.org/wiki/Kutaisi",
+ "pool": [
+  {
+   "year": 1008,
+   "text": "Kutaisi served as the capital of the Kingdom of Georgia for over a century.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1508,
+   "text": "Selim I, son of the Ottoman sultan, conquered the city of Kutaisi.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1770,
+   "text": "General Gottlieb Heinrich Totleben helped King Solomon I recover the capital Kutaisi.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1810,
+   "text": "The Russian Empire annexed the Imeretian Kingdom, ending the Russian-Turkish wars.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1868,
+   "text": "The Kutaisi Circuit Court was established by Tsar Alexander II's Judicial Reform.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  },
+  {
+   "year": 1879,
+   "text": "A notable blood libel trial took place in the city, attracting Russian Empire attention.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  },
+  {
+   "year": 1885,
+   "text": "The construction of the Kutaisi Synagogue was completed in this year.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "culture"
+  },
+  {
+   "year": 1945,
+   "text": "The Auto Mechanical Plant was originally established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "Georgia gained independence before which Kutaisi served as a major industrial center.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "The Kutaisi FIZ was initiated and established by Fresh Electric.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "President Mikheil Saakashvili signed a constitutional amendment relocating the parliament to Kutaisi.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "President Mikheil Saakashvili inaugurated the new Parliament building in Kutaisi.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Kutaisi became the seat of the Parliament of Georgia to decentralize the government.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "The Hualing FIZ began operating, specializing in wood, stone, furniture, and metal construction.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "AE Solar opened a new fully automated manufacturing line for solar panels.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2021,
+   "text": "A mayoral election was held in Kutaisi, featuring an initial vote and a runoff.",
+   "url": "https://en.wikipedia.org/wiki/Kutaisi",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

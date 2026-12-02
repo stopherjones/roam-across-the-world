@@ -1,0 +1,130 @@
+{
+ "id": "bah",
+ "town": "Manama",
+ "source": "https://en.wikipedia.org/wiki/Manama",
+ "pool": [
+  {
+   "year": 1330,
+   "text": "Under the Jarwanid dynasty, the island became a tributary of the Kingdom of Hormuz.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1521,
+   "text": "Bahrain fell to the expanding Portuguese Empire in the Persian Gulf, defeating Hormuz.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1602,
+   "text": "The Safavid Persians expelled the Portuguese, and Manama became a pearling and commerce center.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1783,
+   "text": "The Bani Utbah tribal confederation invaded Bahrain and expelled resident governor Nasr Al-Madhkur.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1820,
+   "text": "Britain forced Persian Gulf States to sign the General Maritime Treaty prohibiting piracy.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1861,
+   "text": "The Perpetual Truce of Peace and Friendship placed Britain in charge of defense.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Charles Belgrave was appointed as a financial advisor to manage administration and reforms.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1927,
+   "text": "The country's pearling economy collapsed due to Japanese cultured pearls introduction.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "Oil was discovered, granting the country a greater significance in geopolitics.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1940,
+   "text": "Bahrain was bombed by the Italian Air Force during wartime operations.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "The British residency of the Persian Gulf moved to Manama from Bushire.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Anti-British unrest broke out in Manama organised by the National Union Committee.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1971,
+   "text": "Bahrain established itself as an independent nation and declared Manama its capital.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "Financial institutions in the district numbered 187 by this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "The National Action Charter presented by King Hamad bin Isa was approved.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "Bahrain gave women the right to vote in elections for the first time.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "A month-long uprising led to GCC forces intervention and a state of emergency.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2012,
+   "text": "Manama was designated as the capital of Arab culture by the Arab League.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "A bus service launched with a fleet of 141 MAN buses.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "environment"
+  },
+  {
+   "year": 2018,
+   "text": "Manama was named a beta global city by the Globalization and World Cities Research Network.",
+   "url": "https://en.wikipedia.org/wiki/Manama",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

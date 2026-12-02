@@ -1,0 +1,37 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 8950,
+  "completionTokens": 6943,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1154,
+   "theme": "civic",
+   "event": "A town named Qlwn was recorded in the world map description commissioned by King Roger.",
+   "quote": "In 1154, a town called قلون (Qlwn or Quwri) was recorded in the description of the world on the world map (Tabula Rogeriana) commissioned by the Norman King Roger II of Sicily and compiled by Arab cartographer Muhammad al-Idrisi, who described it as \"a small town like a large castle\" among the towns of 'Astlanda'.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1219,
+   "theme": "power_conflict",
+   "event": "Denmark made the first recorded claim to the area after the battle of Lyndanisse.",
+   "quote": "The first recorded claim to the area was made by Denmark after the Battle of Lyndanisse in 1219, followed by a period of alternating Scandinavian and Teutonic rulers.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1980,
+   "theme": "culture",
+   "event": "Conductor Mikk Murdvee was born in the year nineteen eighty.",
+   "quote": "Mikk Murdvee (born 1980), Estonian-Finnish conductor and violinist. Journal of Baltic Studies 39.4 (2008): 451–473. 20th Century Architecture in Tallinn (Tallinn, The Museum of Estonian Architecture, 2000). Constellations 16.1 (2009): 150–166. online Archived 9 July 2020 at the Wayback Machine",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  }
+ ]
+}

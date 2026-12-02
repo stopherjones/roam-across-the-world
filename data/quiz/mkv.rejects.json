@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 10245,
+  "completionTokens": 6384,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 2005,
+   "theme": "civic",
+   "event": "A subway station opened and was later renamed in 2009.",
+   "quote": "The Delovoi Tsentr station opened in 2005 and was renamed Vystavochnaya in 2009.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  },
+  {
+   "year": 1908,
+   "theme": "civic",
+   "event": "A cone-shaped railroad originally opened as a freight-only railway.",
+   "quote": "This cone-shaped railroad opened in 1908 (as a freight-only railway from 1934 until the reopening in 2016).",
+   "stage": "verification",
+   "why": "Source quote has a contradiction regarding the year (opened in 1908, but freight-only from 1934)."
+  }
+ ]
+}

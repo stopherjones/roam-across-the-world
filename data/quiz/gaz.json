@@ -1,0 +1,130 @@
+{
+ "id": "gaz",
+ "town": "Gaza City",
+ "source": "https://en.wikipedia.org/wiki/Gaza_City",
+ "pool": [
+  {
+   "year": 1149,
+   "text": "King Baldwin III built a castle in Gaza for the Knights Templar.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1294,
+   "text": "An earthquake devastated Gaza, damaging the local buildings.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "environment"
+  },
+  {
+   "year": 1348,
+   "text": "The bubonic plague spread to the city killing inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1516,
+   "text": "Gaza was incorporated into the Ottoman Empire.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1832,
+   "text": "Muhammad Ali of Egypt conquered Gaza.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1839,
+   "text": "The bubonic plague struck Gaza again causing stagnation.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1955,
+   "text": "The former CMS hospital building officially became known as the Southern Baptist Hospital.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Gaza City was occupied by Israel during the Six-Day War.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "Leadership of the hospital was taken over by the Episcopal Diocese of Jerusalem.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1988,
+   "text": "The Rashad Shawa Cultural Center was completed in Rimal.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "The city was transferred to the newly created Palestinian National Authority.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1998,
+   "text": "The Arts and Crafts Village was established as a cultural center.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Natural gas reserves known as Gaza Marine were discovered offshore.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1999,
+   "text": "The library was opened after cooperation by Gaza and Dunkirk.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "Gaza began operating its own power plant built by Enron.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The Gaza Theater opened financed by contributions from Norway.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "An armed conflict broke out between Fatah and Hamas factions in Gaza.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "The power plant was bombed and destroyed by the Israel Defense Forces.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Hospitals faced daily power cuts lasting eight to twelve hours with scarce diesel supplies.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Medical permit approval rates for patients exiting Gaza dropped between January and December.",
+   "url": "https://en.wikipedia.org/wiki/Gaza_City",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

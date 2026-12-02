@@ -1,0 +1,130 @@
+{
+ "id": "asb",
+ "town": "Ashgabat",
+ "source": "https://en.wikipedia.org/wiki/Ashgabat",
+ "pool": [
+  {
+   "year": 1881,
+   "text": "The city was officially founded as a fortified garrison and named after the village.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1882,
+   "text": "A wagon road was built through the mountains to Quchan, increasing trade.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1882,
+   "text": "Saint Alexander Nevsky Church was founded as a Russian military garrison parish church.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1885,
+   "text": "The Trans-Caspian railway reached Askhabad, boosting its development and connections.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1885,
+   "text": "The Transcaspian Public Library was established in Askhabad.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1887,
+   "text": "The oldest city park in Ashgabat was founded and is called First Park.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1927,
+   "text": "The original name Ashkhabad was restored alongside a statue of Vladimir Lenin.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "The Ashgabat Botanical Garden was founded as the oldest botanical garden in Central Asia.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "environment"
+  },
+  {
+   "year": 1930,
+   "text": "Asphalt was used for the first time to pave Ashgabat streets.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "The State Children's Library of Turkmenistan was established as the national repository.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "Ukrainian motion picture director Mark Donskoy filmed Rainbow in Ashgabat.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1948,
+   "text": "Much of the city was destroyed by the major Ashgabat earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "environment"
+  },
+  {
+   "year": 1950,
+   "text": "Magtymguly Turkmen State University was founded in the city of Ashgabat.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1951,
+   "text": "The Turkmen Academy of Sciences was founded with multiple scientific research institutes.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1957,
+   "text": "The Abadan State Power Plant was commissioned as the first large power plant.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1980,
+   "text": "The Turkmen State Institute of Economics and Management was founded as a business school.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1998,
+   "text": "Ärtogrul Gazy Mosque, a gift from Turkey, was inaugurated in Ashgabat.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Altyn Asyr was established as a Turkmen national state communication services company.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "The Ashgabat State Power Plant, located in the southern part of the city, began operating.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The Aşgabat Cinema opened as the country's first 3D cinema in the city.",
+   "url": "https://en.wikipedia.org/wiki/Ashgabat",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

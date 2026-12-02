@@ -1,0 +1,37 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 10876,
+  "completionTokens": 8130,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1280,
+   "theme": "power_conflict",
+   "event": "The Mongols took the city again, pillaging markets and burning mosques.",
+   "quote": "On 20 October 1280, the Mongols took the city again, pillaging the markets and burning mosques.",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  },
+  {
+   "year": 1901,
+   "theme": "civic",
+   "event": "The total population of Aleppo was recorded as 108,143 residents.",
+   "quote": "In 1901, the total population of Aleppo was 108,143 of which Muslims were 76,329 (70.58%), Christians — mostly Catholics — 24,508 (22.66%) and Jews 7,306 (6.76%).",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2004,
+   "theme": "civic",
+   "event": "Aleppo recorded a population of 2,132,100 in the official census.",
+   "quote": "Aleppo was the most populous city in Syria, with a population of 2,132,100 as indicated in the latest official census in 2004 by the Syria Central Bureau of Statistics (CBS).",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

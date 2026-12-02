@@ -1,0 +1,130 @@
+{
+ "id": "tvn",
+ "town": "Torshavn",
+ "source": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+ "pool": [
+  {
+   "year": 1035,
+   "text": "The Viking age concluded during this specific historical year in the region.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1271,
+   "text": "A royal trade monopoly was established in Tórshavn by the Norwegian Crown.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1539,
+   "text": "Sources begin mentioning a built-up area in Tórshavn after the reformation.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 1580,
+   "text": "Magnus Heinason built a small fort named Skansin at the harbour.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1655,
+   "text": "King Frederick III granted the Faroe Islands to Kristoffer Gabel.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1673,
+   "text": "Tinganes was ravaged by a fire following a gunpowder store explosion.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "environment"
+  },
+  {
+   "year": 1709,
+   "text": "A smallpox plague struck Tórshavn, killing nearly the entire local population.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 1788,
+   "text": "Tórshavn Cathedral was first built before being partly rebuilt later.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "culture"
+  },
+  {
+   "year": 1808,
+   "text": "HMS Clio entered Tórshavn and briefly captured the fort at Skansin.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1856,
+   "text": "The trade monopoly was abolished and free trade arrived.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1866,
+   "text": "The town council of Tórshavn was officially founded in this year.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 1909,
+   "text": "Tórshavn became a market town sharing the Danish municipal charter.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 1927,
+   "text": "A modern harbour was successfully built in Tórshavn.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1974,
+   "text": "Hoyvík and Hvítanes villages were incorporated into the town area.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "The Tórshavn Jazz Festival began being held annually.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "Tórshavn Cathedral became the seat of the Bishop.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Argir was made part of the town area in Tórshavn.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Kirkjubøur, Hestur, and Nólsoy were integrated into the town area.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The Ministry of Internal Affairs was closed down in Tórshavn.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "The city population reached 14,223 residents according to records.",
+   "url": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,37 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2678,
+  "completionTokens": 3217,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1915,
+   "theme": "environment",
+   "event": "The city experienced slight damage from large earthquakes during this period.",
+   "quote": "In both 1913 and 1915 the city suffered only slight damage in large earthquakes.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1939,
+   "theme": "civic",
+   "event": "A census recorded that Asmara had a population of 98,000 residents, including Italians.",
+   "quote": "According to the 1939 census, Asmara had a population of 98,000, of whom 53,000 were Italian.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1955,
+   "theme": "civic",
+   "event": "Journalist John Gunther noted that Italians built Asmara well with handsome wide streets.",
+   "quote": "Journalist John Gunther noted in 1955 that \"the Italians built [Asmara] well, like Tripoli, with handsome wide streets, ornate public buildings, and even such refinements of civilization as a modern sewage system ...\"",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  }
+ ]
+}

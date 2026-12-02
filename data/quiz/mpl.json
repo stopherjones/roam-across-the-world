@@ -1,0 +1,106 @@
+{
+ "id": "mpl",
+ "town": "Port Louis",
+ "source": "https://en.wikipedia.org/wiki/Port_Louis",
+ "pool": [
+  {
+   "year": 1606,
+   "text": "Dutch settlers started to refer to Port Louis as Harbour of Tortoises.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "environment"
+  },
+  {
+   "year": 1736,
+   "text": "Port Louis became the administrative centre of Mauritius under the French government.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1830,
+   "text": "The City Council of Port Louis was first established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  },
+  {
+   "year": 1838,
+   "text": "The Mauritius Commercial Bank was founded as the oldest bank in Port Louis.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1869,
+   "text": "Port calls of ships fell drastically following the opening of the Suez Canal.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1967,
+   "text": "Activity in the port increased during the seven-year closure of the Suez Canal.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "The Mauritius Ports Authority was established by law for the port authority.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "The cruise ship terminal named after Christian Decotter was opened.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "The government decided to construct a rail system between Curepipe and Port Louis.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "Construction for the light rail transit transport system began in the fall.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Statistics Mauritius conducted a census revealing the population of Port Louis.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2019,
+   "text": "Cargo container capacity reached 1 million TEUs in the port.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "The first stage of Mauritius Metro Express from Port Louis was opened.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Tourism in Mauritius reached 997,290 visitors during the recovery period.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "Alliance du Changement won municipal council seats during the municipal elections.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  },
+  {
+   "year": 2026,
+   "text": "The council elected Christelle Pondard as lord mayor of Port Louis.",
+   "url": "https://en.wikipedia.org/wiki/Port_Louis",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

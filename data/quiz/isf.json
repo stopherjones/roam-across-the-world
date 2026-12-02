@@ -1,0 +1,130 @@
+{
+ "id": "isf",
+ "town": "Isfahan",
+ "source": "https://en.wikipedia.org/wiki/Isfahan",
+ "pool": [
+  {
+   "year": 1170,
+   "text": "Benjamin of Tudela reported that Isfahan had 15,000 Jews.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 1200,
+   "text": "After the fall of the Seljuks, the city temporarily declined.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1387,
+   "text": "Isfahan surrendered to the warlord Timur in this year.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1598,
+   "text": "Abbas the Great made Isfahan his capital and started rebuilding.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1650,
+   "text": "Shah Abbas II built the Khaju Bridge further upstream.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "civic"
+  },
+  {
+   "year": 1775,
+   "text": "Agha Mohammad Khan Qajar moved the capital to Tehran.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "The Isfahan University of Medical Sciences was established.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 1973,
+   "text": "The American School of Isfahan was built.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 1974,
+   "text": "The first technical university in Iran, the Isfahan University of Technology, was established.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 1977,
+   "text": "The Isfahan University of Art was established.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "The Esfahan Province Electricity Distribution Company was established.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "The Isfahan Scientific and Research Town was founded.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "The awarding of the annual Isfahan literature prize began.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Isfahan hosted the International Physics Olympiad.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Industry, mines, and commerce in Isfahan province accounted for massive GDP.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Almost 15% of the people suffered from depression due to severe drought.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "environment"
+  },
+  {
+   "year": 2015,
+   "text": "The Isfahan Metro was opened.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Farmers in Isfahan protested for their water rights amidst shortages.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2019,
+   "text": "Isfahan province governorate said tourism was the number one priority.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Isfahan Fair, a 22-hectare exhibition center, was opened.",
+   "url": "https://en.wikipedia.org/wiki/Isfahan",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

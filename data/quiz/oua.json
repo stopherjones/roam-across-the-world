@@ -1,0 +1,82 @@
+{
+ "id": "oua",
+ "town": "Ouagadougou",
+ "source": "https://en.wikipedia.org/wiki/Ouagadougou",
+ "pool": [
+  {
+   "year": 1050,
+   "text": "Ouagadougou was founded possibly as early as this year by the Soninke Wangara diaspora.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "civic"
+  },
+  {
+   "year": 1495,
+   "text": "The Wagadugu Kingdom became the main center of the Mossi States around this time.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1896,
+   "text": "French forces entered Ouagadougou and burned the city to the ground on 5 September.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1919,
+   "text": "The colonial administration made Ouagadougou the capital of the Upper Volta territory.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1954,
+   "text": "The railroad line from Ivory Coast reached the city, spurring massive population growth.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1956,
+   "text": "Ouagadougou's first municipal elections were held during this year.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "Renovations were done in the park located in Ouagadougou.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "environment"
+  },
+  {
+   "year": 1996,
+   "text": "The green space at Jardin de l'amitie Ouaga-Loudun was renovated.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "The park was renamed Parc Urbain Bangr-Weoogo in January.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "environment"
+  },
+  {
+   "year": 2003,
+   "text": "One of West Africa's largest markets burned down and has since reopened.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Gunmen armed with heavy weapons attacked central Ouagadougou on 15 January.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "An international competition to design a master plan for Yennenga was held in March.",
+   "url": "https://en.wikipedia.org/wiki/Ouagadougou",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

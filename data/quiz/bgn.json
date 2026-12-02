@@ -1,0 +1,130 @@
+{
+ "id": "bgn",
+ "town": "Bergen",
+ "source": "https://en.wikipedia.org/wiki/Bergen",
+ "pool": [
+  {
+   "year": 1070,
+   "text": "According to tradition, the city was founded by King Olav Kyrre.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  },
+  {
+   "year": 1349,
+   "text": "The Black Death was brought to Norway by an English ship.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "environment"
+  },
+  {
+   "year": 1665,
+   "text": "The harbour was the site of the Battle of Vågen.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1789,
+   "text": "Bergen retained its monopoly of trade with northern Norway.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1813,
+   "text": "The Bergen stock exchange, the Bergen børs, was established.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1831,
+   "text": "Bergen was separated from Hordaland as a county of its own.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  },
+  {
+   "year": 1838,
+   "text": "It was established as a municipality on the first of January.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "The Norwegian School of Economics was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "Bergen was occupied on the first day of the German invasion.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "The Dutch cargo ship Voorbode anchored off the fortress and blew up.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The University of Bergen was established during this year.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "culture"
+  },
+  {
+   "year": 1970,
+   "text": "An unidentified person was found dead at Isdalen Ice Valley.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "The municipality absorbed four surrounding municipalities and became a part of Hordaland.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "The Eurovision Song Contest took place in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "Bergen was designated as a European Capital of Culture.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Time magazine named the city one of Europe's secret capitals.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The modern tram Bergen Light Rail opened between the city centre and Nesttun.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "The city joined the UNESCO Creative Cities Network in the gastronomy category.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2017,
+   "text": "Bergen served as the host city for the UCI Road World Championships.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "Vestland county was created after the merger of Hordaland and Sogn og Fjordane.",
+   "url": "https://en.wikipedia.org/wiki/Bergen",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

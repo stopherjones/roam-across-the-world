@@ -1,0 +1,38 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 8061,
+  "completionTokens": 6449,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1312,
+   "theme": "power_conflict",
+   "event": "Henry VII became the Holy Roman Emperor in 1312",
+   "quote": "Its succession of rulers culminated when Henry VII became the Holy Roman Emperor in 1312.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  },
+  {
+   "year": 2014,
+   "theme": "commerce_industry",
+   "event": "Jean-Claude Juncker faced media disclosures regarding corporate tax avoidance known as LuxLeaks",
+   "quote": "In early November 2014, just days after becoming head of the European Commission, Luxembourg's former Prime Minister Jean-Claude Juncker was hit by media disclosures—derived from a document leak known as LuxLeaks—that Luxembourg had turned into a major European centre of corporate tax avoidance under his premiership.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1962,
+   "theme": "culture",
+   "event": "Luxembourg hosted the Eurovision Song Contest for the first time",
+   "quote": "It has won the competition a total of five times, in 1961, 1965, 1972, 1973 and 1983 and hosted the contest in 1962, 1966, 1973, and 1984.",
+   "source": "https://en.wikipedia.org/wiki/Luxembourg",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  }
+ ]
+}

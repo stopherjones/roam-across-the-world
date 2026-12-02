@@ -1,0 +1,130 @@
+{
+ "id": "buh",
+ "town": "Bucharest",
+ "source": "https://en.wikipedia.org/wiki/Bucharest",
+ "pool": [
+  {
+   "year": 1459,
+   "text": "Bucharest was first mentioned as a historical city in official records.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "civic"
+  },
+  {
+   "year": 1703,
+   "text": "Coltea hospital was built by Mihai Cantacuzino featuring multiple buildings and a church.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "civic"
+  },
+  {
+   "year": 1733,
+   "text": "Pantelimon hospital was established as another conventional medical facility by Grigore II Ghica.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "civic"
+  },
+  {
+   "year": 1812,
+   "text": "The Treaty of Bucharest was signed between the Ottoman and Russian Empires.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1813,
+   "text": "Caragea's plague struck the city and caused severe public health issues.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "environment"
+  },
+  {
+   "year": 1821,
+   "text": "An uprising led by Tudor Vladimirescu ended the Phanariotes rule.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1933,
+   "text": "The Grivița Strike took place during the Great Depression.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "Arcul de Triumf was built in its current prominent architectural form.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "A royal coup brought Romania into the Allied military camp.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1977,
+   "text": "A major earthquake centered in Vrancea claimed fifteen hundred lives.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "environment"
+  },
+  {
+   "year": 1979,
+   "text": "The oldest metro line M1 was opened for public transport.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1989,
+   "text": "Works on the canal were suspended while proposals were made to resume construction.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1996,
+   "text": "The Museum of the Romanian Peasant received a European museum award.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The National Museum of Contemporary Art opened in the parliament wing.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Bucharest imposed in the circle of important festivals with the Bucharest International Film Festival.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "A new memorial was unveiled to commemorate the anti-communist revolution.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "The first officially organised Chinese festival took place in Nichita Stanescu Park.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Bucharest hosted the international CowParade with dozens of decorated cow sculptures.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Bucharest established its own contemporary art biennale known as the Bucharest Biennale.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "The Basarab Overpass was inaugurated and opened to traffic completing the inner ring.",
+   "url": "https://en.wikipedia.org/wiki/Bucharest",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "bis",
+ "town": "Bissau",
+ "source": "https://en.wikipedia.org/wiki/Bissau",
+ "pool": [
+  {
+   "year": 1680,
+   "text": "Bissau helped the Portuguese in a conflict with the Papels of Cacheu.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1687,
+   "text": "The city was founded as a Portuguese trading post by colonial authorities.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1696,
+   "text": "The town had a fort, a church, and a hospital established.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "civic"
+  },
+  {
+   "year": 1696,
+   "text": "Bacompulco died during this period of early colonial administrative development.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1753,
+   "text": "The Portuguese returned to Bissau but faced determined Papel resistance.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1775,
+   "text": "The fort was rebuilt by the Grão Pará and Maranhão Company.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1869,
+   "text": "Bissau was raised to the status of commune to govern efficiently.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "civic"
+  },
+  {
+   "year": 1915,
+   "text": "Portuguese forces defeated the Kingdom of Bissau and incorporated it.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "The capital was transferred from Bolama to Bissau by authorities.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "civic"
+  },
+  {
+   "year": 1959,
+   "text": "A bloody repression of a dockworkers strike pushed nationalists toward resistance.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1968,
+   "text": "The city was attacked by nationalist forces during the liberation struggle.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1971,
+   "text": "Nationalist forces attacked the city during the ongoing independence conflict.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1973,
+   "text": "PAIGC guerrillas declared independence while Bissau remained the colonial capital.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1998,
+   "text": "Intense fighting occurred during the beginning of the Guinea-Bissau Civil War.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2009,
+   "text": "The city held more than 25% of the country population during census.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Karpowership cut power to the city due to an unpaid bill.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2025,
+   "text": "Bissau joined the UNESCO Global Network of Learning Cities successfully.",
+   "url": "https://en.wikipedia.org/wiki/Bissau",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4150,
+  "completionTokens": 3197,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1929,
+   "theme": "power_conflict",
+   "event": "The Independence Party established an overall majority that lasted until 1978.",
+   "quote": "The Independence Party was historically the city's ruling party; it had an overall majority from its establishment in 1929 until 1978, when it narrowly lost.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "mlt",
+ "town": "Valletta",
+ "source": "https://en.wikipedia.org/wiki/Valletta",
+ "pool": [
+  {
+   "year": 1488,
+   "text": "A small watchtower dedicated to Saint Elmo was built on the peninsula.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1552,
+   "text": "The Aragonese watchtower was demolished and the larger Fort Saint Elmo was built.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1566,
+   "text": "The foundation stone of the city was laid by Grand Master de Valette.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1571,
+   "text": "Valletta became the capital when Grand Master Pierre de Monte moved.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1634,
+   "text": "A gunpowder factory explosion killed twenty two people inside Valletta.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1731,
+   "text": "The Manoel Theatre was constructed in just ten months by order of the Grand Master.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "culture"
+  },
+  {
+   "year": 1823,
+   "text": "The Valletta carnival was the scene of a human crush tragedy.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1931,
+   "text": "The railway was closed down after buses became a popular transport means.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1939,
+   "text": "Valletta was abandoned as the headquarters of the Royal Navy Mediterranean Fleet.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1980,
+   "text": "The twenty fourth Chess Olympiad took place inside Valletta.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "The city was officially recognised as a World Heritage Site by UNESCO.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "environment"
+  },
+  {
+   "year": 1993,
+   "text": "The Valletta Local Council was established by the Local Councils Act.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Saint James Cavalier was converted into a Centre of Creativity.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Work began to build the Valletta Waterfront Project cruise terminal.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Eurostat estimates the labour force for the greater Valletta area.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "Valletta hosted the Valletta Summit on Migration discussing the crisis.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "Valletta was listed as the sunniest city in all of Europe.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "The Central Bank of Malta issued commemorative coins for the foundation anniversary.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "Valletta was chosen as the European Capital of Culture.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "Cortona became twinned with the city of Valletta.",
+   "url": "https://en.wikipedia.org/wiki/Valletta",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "tsh",
+ "town": "Tashkent",
+ "source": "https://en.wikipedia.org/wiki/Tashkent",
+ "pool": [
+  {
+   "year": 1219,
+   "text": "Genghis Khan destroyed Tashkent and the city was later rebuilt.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1391,
+   "text": "Timur set out from Tashkent to fight Tokhtamysh Khan.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1542,
+   "text": "The mausoleum was constructed by the royal architect Gulyam Husayn.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "culture"
+  },
+  {
+   "year": 1784,
+   "text": "Yunus Khoja united the entire city and created an independent Tashkent state.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1809,
+   "text": "Tashkent was annexed to the Khanate of Kokand.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1865,
+   "text": "Tashkent fell to the Russian Empire and became the capital of Russian Turkestan.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1928,
+   "text": "The first fully electronic television set was presented to the public.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "culture"
+  },
+  {
+   "year": 1964,
+   "text": "The contribution made to early television by Grabovsky was officially acknowledged.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "culture"
+  },
+  {
+   "year": 1966,
+   "text": "A powerful earthquake destroyed much of Tashkent's old city.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "environment"
+  },
+  {
+   "year": 1976,
+   "text": "Ilkhom Theater was founded by Mark Weil in Tashkent.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "culture"
+  },
+  {
+   "year": 1977,
+   "text": "The Tashkent Metro opened as the first metro system in Central Asia.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Tashkent was named a cultural capital of the Islamic world.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Tashkent celebrated 2,200 years of its written history.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "The city's trolleybus system was shut down.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Tram transport in the city was discontinued.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "The transport was named after Islam Karimov, the first president of independent Uzbekistan.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Construction began on a new Downtown business district.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Yangihayot District was created in Tashkent.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "The Center for Progressive Reforms ranked Tashkent first among Uzbekistan's regions.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Tashkent was the leading contributor to the national GDP.",
+   "url": "https://en.wikipedia.org/wiki/Tashkent",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

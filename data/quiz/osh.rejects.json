@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "promptTokens": 1781,
+  "completionTokens": 1526,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 902,
+   "theme": "power_conflict",
+   "event": "A porticoed pavilion was built on a mountain spur in Osh.",
+   "quote": "Farther down, on a spur of the same mountain, I had a porticoed pavilion built in 902 (1496-7)\"",
+   "stage": "code check",
+   "why": "year out of range"
+  }
+ ]
+}

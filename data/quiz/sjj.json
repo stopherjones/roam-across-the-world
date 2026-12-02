@@ -1,0 +1,130 @@
+{
+ "id": "sjj",
+ "town": "Sarajevo",
+ "source": "https://en.wikipedia.org/wiki/Sarajevo",
+ "pool": [
+  {
+   "year": 1238,
+   "text": "Papal documents noted a cathedral dedicated to Saint Paul was built.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1507,
+   "text": "Firuz Bey wrote a letter mentioning the name Sarajevo first.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1537,
+   "text": "Gazi Husrev-beg established a school of Sufi philosophy as a tertiary institution.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1541,
+   "text": "Vekil-Harrach built a pilgrim's mosque known as the Hadžijska Mosque.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "civic"
+  },
+  {
+   "year": 1697,
+   "text": "Prince Eugene of Savoy led a raid conquering Sarajevo and burning it.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1893,
+   "text": "Discoveries at Butmir were made on grounds in the suburb Ilidža.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "environment"
+  },
+  {
+   "year": 1930,
+   "text": "First regular flights using an airfield in Butmir began with Aeroput.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1941,
+   "text": "Sarajevo was captured by the 16th Motorized Infantry Division after bombing.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Vladimir Perić Valter died while leading the liberation of the city.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1969,
+   "text": "Sarajevo Airport opened for domestic traffic at its present location.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1981,
+   "text": "Sarajevo's GDP per capita reached 133% of the Yugoslav average.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1984,
+   "text": "Sarajevo hosted the Winter Olympics during a prosperous era.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The musical band Letu Štuke formed in Yugoslavia before releasing an album.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "The developmental period of the Sarajevo school of pop rock concluded.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The Sarajevo Film Festival was established during the Bosnian War.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "American heavy metal band Savatage released a specific holiday song.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The Trans-Siberian Orchestra re-released a popular holiday song on their debut album.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The Central Bank of Bosnia and Herzegovina opened in Sarajevo.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "The Sarajevo Stock Exchange began trading operations in the city.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "The Alija Izetbegović Museum was opened inside the old town fort.",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

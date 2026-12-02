@@ -1,0 +1,130 @@
+{
+ "id": "bsk",
+ "town": "Bishkek",
+ "source": "https://en.wikipedia.org/wiki/Bishkek",
+ "pool": [
+  {
+   "year": 1825,
+   "text": "The Khanate of Kokand established the fortress of Pishpek to control local caravan routes.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1844,
+   "text": "The forces of Ormon Khan briefly captured the fortress of Pishpek.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1860,
+   "text": "Russian forces led by Colonel Apollon Zimmermann destroyed the fortress of Pishpek.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1868,
+   "text": "A Russian settlement was established on the site of the Pishpek fortress.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 1925,
+   "text": "The Kara-Kirghiz Autonomous Oblast promoted Pishpek to be its capital.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 1926,
+   "text": "The Communist Party of the Soviet Union renamed the city Frunze.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "The first bus services were introduced in the city of Bishkek.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "Frunze became the capital of the Kirghiz Soviet Socialist Republic.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "German prisoners of war built the train station that survived without renovations.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "culture"
+  },
+  {
+   "year": 1951,
+   "text": "The first trolleybus services were introduced in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "A state of emergency was declared following severe ethnic riots in southern Kyrgyzstan.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "The city was renamed Bishkek by the Kyrgyz parliament.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "The United States obtained the right to use Manas International Airport as an air base.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "Russia established the Kant Air Base near Kant, east of Bishkek.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "Askarbek Salymbekov resigned from his position as mayor of the city.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Arstanbek Nogoev was removed from his mayoral position through a presidential decree.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "Nariman Tuleyev was appointed mayor before being dismissed by the interim government.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Isa Omurkulov was re-elected the mayor of Bishkek after serving as an interim mayor.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "Over 246 construction firms were active in Kyrgyzstan focusing on upscale residences.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2023,
+   "text": "A World Bank study estimated a specific mean annual concentration of particulate matter in Bishkek.",
+   "url": "https://en.wikipedia.org/wiki/Bishkek",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 3296,
+  "completionTokens": 3274,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": -1500,
+   "theme": "commerce_industry",
+   "event": "The Edomites built the first port in Aqaba called Elath to trade copper.",
+   "quote": "The Edomites, who ruled over Edom just south of the Dead Sea, are believed to have built the first port in Aqaba called Elath around 1500 BC, turning it into a major hub for the trade of copper as the Phoenicians helped them develop their maritime economy.",
+   "stage": "code check",
+   "why": "year out of range"
+  },
+  {
+   "year": 1961,
+   "theme": "civic",
+   "event": "The Jordanian census recorded 8,908 inhabitants residing within Aqaba.",
+   "quote": "The Jordanian census of 1961 found 8,908 inhabitants in 'Aqaba.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "asm",
+ "town": "Asmara",
+ "source": "https://en.wikipedia.org/wiki/Asmara",
+ "pool": [
+  {
+   "year": 1382,
+   "text": "The first mention of Asmara comes from a Latin itinerary during the reign of Emperor Dawit I.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1889,
+   "text": "Asmara started to grow quickly after being occupied by Italy in the nineteenth century.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "civic"
+  },
+  {
+   "year": 1897,
+   "text": "Governor Ferdinando Martini made Asmara the capital city of Italian Eritrea.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1903,
+   "text": "The Italian School of Asmara operated as an Italian primary school with a Montessori department.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "culture"
+  },
+  {
+   "year": 1913,
+   "text": "The city suffered only slight damage during large earthquakes occurring in the region.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "environment"
+  },
+  {
+   "year": 1935,
+   "text": "Most of central Asmara was built by the Italians within a span of six years.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "The Art Deco Cinema Impero opened and is considered one of the world's finest examples.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Asmara Brewery was built under the name of Melotti and continues to employ many people.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1943,
+   "text": "The city became home to the US Army's Kagnew Station installation for several decades.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1952,
+   "text": "The United Nations resolved to federate the former colony under Ethiopian rule.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "The University of Asmara functioned as an educational institution until its later closure.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "Emperor Haile Selassie I ended the federal arrangement and declared the territory a province.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1961,
+   "text": "The Eritrean War of Independence began, eventually leading to the independence of Eritrea.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1977,
+   "text": "The US Army's Kagnew Station installation concluded its operation in the city.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "The Eritrean War of Independence concluded, resulting in the independence of Eritrea.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "The Eritrean Orthodox Tewahedo Church became autocephalous with Asmara as its see.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "culture"
+  },
+  {
+   "year": 1998,
+   "text": "The archbishop was elevated to the rank of Patriarchate of Eritrea.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "The Historic Center of Asmara was placed on the World Monuments Fund's Watch List.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "The University of Asmara concluded its active operational period.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The EU/Eritrea Cultural Project was launched with an expected completion date.",
+   "url": "https://en.wikipedia.org/wiki/Asmara",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "kwi",
+ "town": "Kuwait City",
+ "source": "https://en.wikipedia.org/wiki/Kuwait_City",
+ "pool": [
+  {
+   "year": 1792,
+   "text": "The East India Company was successfully diverted directly to Kuwait in this year.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1937,
+   "text": "Oil was discovered in Kuwait while most of the inhabitants remained impoverished.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1950,
+   "text": "A major public-works programme began to enable Kuwaitis to enjoy a modern standard of living.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Kuwait became the largest oil exporter in the Persian Gulf region.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1952,
+   "text": "The state approved a new master plan financed by massive growth from oil.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1958,
+   "text": "Al Arabi magazine was first published and became the most popular in the Arab world.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "Kuwait became independent with the end of the British protectorate under an Emir.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1963,
+   "text": "Kuwait held its first parliamentary elections under the terms of the newly drafted constitution.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "Kuwait University was officially established during the mid twentieth century period.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "The Kuwaiti government gerrymandered electoral districts in favour of the Islamists.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "The Kuwait National Assembly Building was completed by orders of Jan Utzon.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "Emir Jaber made the decision and suspended the parliament of Kuwait.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "Iraqi forces invaded and annexed Kuwait following disputes over the oil fields.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "The military coalition succeeded in driving out the Iraqi forces from Kuwait.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "Kuwait became the springboard for the United States-led invasion of neighbouring Iraq.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "Saad Al-Sabah succeeded the Emir but was removed nine days later by parliament.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2026,
+   "text": "Iran struck Kuwait following Operation Epic Fury, damaging airports, oil refineries and desalination plants.",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

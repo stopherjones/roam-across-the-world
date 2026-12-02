@@ -1,0 +1,124 @@
+{
+ "id": "mzr",
+ "town": "Mazar-i-Sharif",
+ "source": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+ "pool": [
+  {
+   "year": 1817,
+   "text": "The Balkh and Mazar-i Sharif region became an independent city state.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1837,
+   "text": "Bukharans conquered the city while Balkh was still able to retain autonomy.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1849,
+   "text": "The city was conquered and annexed into the nation of Afghanistan.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1992,
+   "text": "Dostum mutinied against Mohammad Najibullah's government and formed his new party.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1997,
+   "text": "Abdul Malik Pahlawan betrayed Dostum, forcing him to flee from Mazar-i-Sharif.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1998,
+   "text": "The Taliban retaliated by attacking the city and killing many non-combatants.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2001,
+   "text": "Mazar-i-Sharif fell to the U.S.-backed Afghan military alliance, Northern Alliance.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "Small-scale clashes between militias belonging to different commanders persisted throughout the year.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "An office of the Afghan Independent Human Rights Commission opened in Mazar.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "The discovery of new Hellenistic remains was announced in Mazar-i-Sharif.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Rail service from Mazar-i-Sharif to Uzbekistan officially began.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Ten foreign employees working for UNAMA were killed by angry demonstrators.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2016,
+   "text": "A suicide attacker rammed a truck bomb into the wall of the German consulate.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "A coordinated Taliban attack killed more than 100 people at Camp Shaheen.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2018,
+   "text": "Forty houses in a suburb used unexploded Soviet Grad surface-to-surface rockets as construction materials.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "environment"
+  },
+  {
+   "year": 2020,
+   "text": "The city was regarded as one of the dangerous cities in the country.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2021,
+   "text": "Mazar-i-Sharif was seized by Taliban fighters during the wider offensive.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2022,
+   "text": "Islamic State Khorasan Province killed 31 people by bombing a Shia mosque.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2023,
+   "text": "The Taliban-appointed Governor of Balkh, Daud Muzamil, was killed in a bomb blast.",
+   "url": "https://en.wikipedia.org/wiki/Mazar-i-Sharif",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

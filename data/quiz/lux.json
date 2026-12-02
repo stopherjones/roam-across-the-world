@@ -1,0 +1,130 @@
+{
+ "id": "lux",
+ "town": "Luxembourg",
+ "source": "https://en.wikipedia.org/wiki/Luxembourg",
+ "pool": [
+  {
+   "year": 1815,
+   "text": "The historic territory was restored after the defeat of Napoleon",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1867,
+   "text": "Luxembourg regained independence following the Luxembourg Crisis",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1921,
+   "text": "Luxembourg and Belgium formed the economic union BLEU",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1956,
+   "text": "Luxembourg participated in the inaugural Eurovision Song Contest",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "Luxembourg won the Eurovision Song Contest for the first time",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "The government was made illegal to collect statistics on religious beliefs practices.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "The Language Regimen Act established Luxembourgish as the sole national language of people.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "A promulgated law required administrations to reply in the language citizens asked questions.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "civic"
+  },
+  {
+   "year": 1988,
+   "text": "A special tax scheme law established audiovisual investment growth for films.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "Luxembourg was relegated after the Eurovision Song Contest",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "The historic city of Luxembourg was declared a UNESCO World Heritage Site",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "Luxembourg chose not to return to the Eurovision competition",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Luxembourg had an estimated 5,000 illegal immigrants residing inside the nation.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Luxembourg counted 162,000 immigrants, which accounted for 37 percent of total population.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "A Eurobarometer poll showed forty-four percent of citizens believed there is God.",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "A cross-border area served as the European Capital of Culture",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "The nation was added to a G20 grey list concerning banking secrecy laws",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Agriculture employed about 2.1% of the active population with 2,200 holdings",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "environment"
+  },
+  {
+   "year": 2010,
+   "text": "Luxembourg was represented at the World Expo in Shanghai with its own pavilion",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The Sunday Telegraph reported on secret accounts held in Luxembourg banks",
+   "url": "https://en.wikipedia.org/wiki/Luxembourg",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

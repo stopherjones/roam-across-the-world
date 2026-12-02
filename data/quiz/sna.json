@@ -1,0 +1,130 @@
+{
+ "id": "sna",
+ "town": "Sanaa",
+ "source": "https://en.wikipedia.org/wiki/Sanaa",
+ "pool": [
+  {
+   "year": 1062,
+   "text": "Sanaa was captured by the Sulayhid dynasty led by Ali al-Sulayhi.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1175,
+   "text": "The Ayyubid forces under Turan-Shah gained control of Sanaa for Saladin.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1547,
+   "text": "Ottoman forces conquered Sanaa under the military leadership of Özdemir Pasha.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1607,
+   "text": "A fort was constructed on Jabal Nuqum to serve as a lookout point.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1629,
+   "text": "Local Zaydi imams forced out the Ottoman troops from the area.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1680,
+   "text": "Jews returned to build the new Jewish Quarter outside city walls.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "civic"
+  },
+  {
+   "year": 1941,
+   "text": "A city group called for a national renaissance and an Islamic parliament.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "civic"
+  },
+  {
+   "year": 1962,
+   "text": "Pro-republican officers staged a coup overthrowing the Imamate government in Sanaa.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1972,
+   "text": "The Tawilah aquifer was first identified beneath Sanaa.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "environment"
+  },
+  {
+   "year": 1983,
+   "text": "The city was made into a governorate called Amanat al-Asimah.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "The city was declared a World Heritage Site by the United Nations.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "Water extraction from the Tawilah aquifer exceeded the natural recharge rate.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "environment"
+  },
+  {
+   "year": 1995,
+   "text": "The number of wells in the Sanaa area exceeded five thousand.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "environment"
+  },
+  {
+   "year": 1996,
+   "text": "The Internet was first launched in Yemen.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "The public water supply served a minority of Sanaa residents.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2000,
+   "text": "The main water treatment plant in Bani al-Harith District was commissioned.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "The first plant at the Hizyaz station was completed with a specific capacity.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "YemenNet was launched as the main internet service provider in Sanaa.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "The traditional song of Sanaa was designated as a UNESCO Intangible Cultural Heritage.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Sanaa was chosen as the Arab Cultural Capital by the Arab League.",
+   "url": "https://en.wikipedia.org/wiki/Sanaa",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

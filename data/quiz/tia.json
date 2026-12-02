@@ -1,0 +1,130 @@
+{
+ "id": "tia",
+ "town": "Tirana",
+ "source": "https://en.wikipedia.org/wiki/Tirana",
+ "pool": [
+  {
+   "year": 1614,
+   "text": "Sylejman Pasha Bargjini founded Tirana centered around the Old Mosque and türbe.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1821,
+   "text": "The small commercial centre and hammam was completed by Molla's son Etëhem.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "culture"
+  },
+  {
+   "year": 1889,
+   "text": "The Albanian language started to be taught in the schools of Tirana.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "culture"
+  },
+  {
+   "year": 1908,
+   "text": "The patriotic club Bashkimi was founded in the city of Tirana.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "civic"
+  },
+  {
+   "year": 1913,
+   "text": "Tirana was liberated after the Treaty of London forced the Serbian army to retreat.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "The Dibran community formed an important segment of the population from this year onward.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1928,
+   "text": "Zog of Albania was crowned King Zog I in the city of Tirana.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1930,
+   "text": "The Dëshmorët e Kombit Boulevard was built and named after the king.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1939,
+   "text": "Fascist forces captured Tirana and appointed a puppet government during the conflict.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "The Communist Party of Albania was founded during a meeting in Tirana.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "The Gestapo executed eighty-six anti-fascists in Tirana with support from local forces.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "The town was liberated following a fierce battle between Communists and German forces.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "The National Museum of Archaeology at Mother Teresa Square was founded.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "Enver Hoxha's funeral was held within the capital city of Tirana.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Tirana Airport became a NATO airbase serving missions in the former Yugoslavia.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "Windows were shattered across the capital when the Gërdec explosions were felt.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "environment"
+  },
+  {
+   "year": 2011,
+   "text": "Ecovolis was launched offering bicycle rental services at centrally located stations.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The Tirana Railway Station was closed and moved to Kashar by the government.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "Pope Francis made an official state visit to the city of Tirana.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Albania surpassed Spain by becoming the country with the most coffee houses per capita.",
+   "url": "https://en.wikipedia.org/wiki/Tirana",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

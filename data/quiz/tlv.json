@@ -1,0 +1,130 @@
+{
+ "id": "tlv",
+ "town": "Tel Aviv",
+ "source": "https://en.wikipedia.org/wiki/Tel_Aviv",
+ "pool": [
+  {
+   "year": 1887,
+   "text": "The first neighborhood, Neve Tzedek, was founded by Mizrahi Jews due to Jaffa overcrowding.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1909,
+   "text": "Jewish families gathered on a desolate sand dune to establish Tel Aviv by lottery.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1910,
+   "text": "The official Hebrew name Tel Aviv was adopted for the growing settlement.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1920,
+   "text": "The Tel Aviv Beit Hadar railway station was opened",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1921,
+   "text": "The Jaffa riots resulted in numerous casualties among both Arab and Jewish residents.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1923,
+   "text": "Tel Aviv became the first town wired for electricity in Palestine.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "Passage Pensak was built as the country's first shopping arcade.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "The Tel Aviv museum of art was established in Meir Dizengoff's house.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "Tel Aviv was granted the status of an independent municipality separate from Jaffa.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1938,
+   "text": "Friction during the Arab revolt led to the opening of Tel Aviv Port.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1940,
+   "text": "Italian airstrikes hit the city and killed 137 people during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "The Israeli Declaration of Independence was proclaimed inside the city.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "The municipality was officially renamed to Tel Aviv-Yafo to preserve the historical name.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "The Kiryat Atidim high tech zone opened and aided high-tech growth.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1983,
+   "text": "Dizengoff Center opened as Israel's first shopping mall.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "Scud missiles launched from Iraq struck the city during the Gulf War.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1994,
+   "text": "The first suicide attack occurred on the Line 5 bus.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1995,
+   "text": "Prime Minister Yitzhak Rabin was assassinated at a political peace rally.",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "City lights are turned off annually in support of Earth Hour",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "environment"
+  },
+  {
+   "year": 2011,
+   "text": "The municipality launched Tel-O-Fun bicycle sharing system with rental stations",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

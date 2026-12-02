@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 3994,
+  "completionTokens": 4283,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1922,
+   "theme": "civic",
+   "event": "The council of notables was created, giving Lome an early political life.",
+   "quote": "Their businesses, their coconut groves, and their large land holdings made them a bourgeoisie with which the new French colonial authorities had to reckon, prompting the creation of the council of notables in 1922 (elective from 1925), which gave Lome an early political life in French-speaking Africa.",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  },
+  {
+   "year": 1909,
+   "theme": "commerce_industry",
+   "event": "A railway network was deployed from Lome to Atakpamé.",
+   "quote": "From this development, a network of railways could be deployed: to Aného in 1905, to Kpalimé in 1907 and to Atakpamé in 1909.",
+   "source": "https://en.wikipedia.org/wiki/Lom%C3%A9",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  }
+ ]
+}

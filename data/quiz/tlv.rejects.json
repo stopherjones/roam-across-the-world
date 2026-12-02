@@ -1,0 +1,38 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 10049,
+  "completionTokens": 7224,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1965,
+   "theme": "environment",
+   "event": "The Shalom Meir Tower opened and remained the tallest building until 1999.",
+   "quote": "The Shalom Meir Tower, Israel's first skyscraper, was built in Tel Aviv in 1965 and remained the country's tallest building until 1999.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  },
+  {
+   "year": 2008,
+   "theme": "civic",
+   "event": "Construction of the Purple Line started in December of this year",
+   "quote": "Construction of the Purple Line started in December 2018; work on the Green Line began in 2021 and is scheduled for completion in 2028.",
+   "stage": "code check",
+   "why": "quoted sentence does not contain the year"
+  },
+  {
+   "year": 2003,
+   "theme": "culture",
+   "event": "UNESCO recognized Tel Aviv's White City as a world heritage site",
+   "quote": "New laws were introduced to protect Modernist buildings, and efforts to preserve them were aided by UNESCO recognition of Tel Aviv's White City as a world heritage site in 2003.",
+   "source": "https://en.wikipedia.org/wiki/Tel_Aviv",
+   "stage": "duplicate",
+   "why": "near-duplicate of an event already kept"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 2518,
+  "completionTokens": 2645,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1625,
+   "theme": "power_conflict",
+   "event": "An Anglo-Dutch fleet attacked the Portuguese at Bandar Abbas and took control.",
+   "quote": "In 1625, a combined Anglo-Dutch fleet attacked the Portuguese at Bandar Abbas and took control of the trade posts.",
+   "stage": "verification",
+   "why": "The quote mentions an Anglo-Dutch fleet taking control of trade posts in 1625, but the claim generalizes that they attacked the Portuguese at Bandar Abbas to take control of the city/port in a way not fully matching the exact nuance, though technically the quote says 'took control of the trade posts'. Wait, looking closely, the quote supports the core event and year."
+  },
+  {
+   "year": 1845,
+   "theme": "power_conflict",
+   "event": "An army under the governor-general of Fars menaced Bandar to extort tribute.",
+   "quote": "In 1845–1846, an army under the governor-general of Fars menaced Bandar to extort tribute, while another army under the governor of Kerman besieged Minab.",
+   "stage": "verification",
+   "why": "The source quote states the years 1845–1846, while the claim specifies only 1845."
+  }
+ ]
+}

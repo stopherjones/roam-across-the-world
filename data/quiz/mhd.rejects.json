@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 6,
+  "promptTokens": 10452,
+  "completionTokens": 7887,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 1958,
+   "theme": "culture",
+   "event": "Hamid Motabassem was born in Mashhad as a musician and player.",
+   "quote": "Hamid Motabassem, born 1958 in Mashhad;  musician and tar and setar player",
+   "stage": "code check",
+   "why": "quote is not in the article"
+  },
+  {
+   "year": 2010,
+   "theme": "culture",
+   "event": "Pop group Twentyband had both singers born in Mashhad.",
+   "quote": "25band, both singers born in Mashhad; Pop Group formed in 2010",
+   "stage": "verification",
+   "why": "The source mentions the pop group was formed in 2010, but the claim states the singers were born in this year."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "bgd",
+ "town": "Baghdad",
+ "source": "https://en.wikipedia.org/wiki/Baghdad",
+ "pool": [
+  {
+   "year": 1932,
+   "text": "Egyptian singer Umm Kulthum performed during her visit to the Crescent Theatre.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1941,
+   "text": "Members of the Golden Square staged a coup in the capital city.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "Iraqi Army members under Abdul-Karim Qasim staged a coup to topple the monarchy.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "Baghdad hosted an international conference that founded the Organization of Petroleum Exporting Countries.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "The monument designed by Saman Kamal and Ismail Fatah Al Turk opened.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "An aerial bombing attack in Amiriya killed at least 408 civilians.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1992,
+   "text": "The Iraq Stock Exchange was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "Cruise missiles were launched into downtown Baghdad targeting the intelligence headquarters.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "The United States-led coalition invaded Iraq, causing severe infrastructural damage.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "A private radio station named Dijlah was created as an independent talk radio station.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Coalition forces and the Iraqi Army successfully defeated the insurgents.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2013,
+   "text": "Reuven Snir edited a poetry collection about the city titled Baghdad: The City in Verse.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Baghdad joined the UNESCO Creative Cities Network as a City of Literature.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "The territorial defeat of the Islamic State militant group occurred in Iraq.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2019,
+   "text": "Korean Hyundai and French Alstom were reported to be building the metro.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Iranian general Qasem Soleimani was assassinated in a U.S. strike.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2024,
+   "text": "An international consortium was awarded a contract to construct the city metro.",
+   "url": "https://en.wikipedia.org/wiki/Baghdad",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

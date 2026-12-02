@@ -1,0 +1,118 @@
+{
+ "id": "pia",
+ "town": "Praia",
+ "source": "https://en.wikipedia.org/wiki/Praia",
+ "pool": [
+  {
+   "year": 1460,
+   "text": "The island of Santiago was discovered by António da Noli in this year.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "environment"
+  },
+  {
+   "year": 1585,
+   "text": "Privateer Sir Francis Drake attacked Ribeira Grande and Praia during this time period.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1615,
+   "text": "The village Praia de Santa Maria was first mentioned growing near the natural harbour.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "civic"
+  },
+  {
+   "year": 1712,
+   "text": "Privateer Jacques Cassard attacked Ribeira Grande and Praia during this time period.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1770,
+   "text": "Praia superseded Cidade Velha and officially became the capital of Cape Verde.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "civic"
+  },
+  {
+   "year": 1781,
+   "text": "The naval battle of Porto Praya took place at Praia Harbour.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1826,
+   "text": "The Jaime Mota Barracks were constructed as some of the oldest buildings in Praia.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1832,
+   "text": "Praia was visited as the first stop of Charles Darwin's voyage with HMS Beagle.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "culture"
+  },
+  {
+   "year": 1858,
+   "text": "Praia officially became a city securing its status as the capital of Cape Verde.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "Cape Verde declared independence following the Carnation Revolution in Portugal.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "Praia became a member of UCCLA, an international organization of capital cities.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "The Ethnographic Museum in Praia was founded to preserve local cultural heritage.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "About one third of the city's population lives below the poverty line.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2015,
+   "text": "A project called EcobusCV started running a fleet of dual fuel minibuses.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "The estimated population of Praia has reached a total of 151,436 residents.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2016,
+   "text": "The historic centre of Praia was placed on the tentative list of World Heritage Sites.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Minibus services operated by the EcobusCV project were officially suspended.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "The Sucupira terminal for intercity share taxis was opened in the city centre.",
+   "url": "https://en.wikipedia.org/wiki/Praia",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

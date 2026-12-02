@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 7476,
+  "completionTokens": 5680,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 2020,
+   "theme": "environment",
+   "event": "Monaco announced its first recorded case of COVID-19.",
+   "quote": "On 29 February 2020, Monaco announced its first case of COVID-19, a man who was admitted to the Princess Grace Hospital Centre then transferred to Nice University Hospital in France.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1837,
+   "theme": "commerce_industry",
+   "event": "Monaco issued its first decimal coins of the Monégasque franc continuing until 2001.",
+   "quote": "Monaco issued its own coins in various devaluations connected to the écu already in the seventeenth century, but its first decimal coins of the Monégasque franc were issued in 1837 continued until 2001.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  }
+ ]
+}

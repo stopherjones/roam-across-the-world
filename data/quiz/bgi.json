@@ -1,0 +1,130 @@
+{
+ "id": "bgi",
+ "town": "Bangui",
+ "source": "https://en.wikipedia.org/wiki/Bangui",
+ "pool": [
+  {
+   "year": 1889,
+   "text": "Bangui was established as a French outpost and named after its location.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "civic"
+  },
+  {
+   "year": 1906,
+   "text": "Bangui was chosen as the new headquarters for the French administration.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "Bangui received its first bank when a branch was established there.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "The Central African Republic became independent from France.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "civic"
+  },
+  {
+   "year": 1966,
+   "text": "Bokassa seized power in the Central African Republic in a military coup.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1970,
+   "text": "President Jean-Bédel Bokassa inaugurated the University of Bangui.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "culture"
+  },
+  {
+   "year": 1970,
+   "text": "The National Hotel was established in the city with thirty rooms.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1981,
+   "text": "Widespread violence took place in Bangui following elections and a leadership change.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1981,
+   "text": "General André Kolingba took over control from the local French military.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "E le Songo, the country's first newspaper, began publication in Bangui.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "A conference of public health officials was held in Bangui.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "The Oubangui Hotel was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1988,
+   "text": "Bokassa was sentenced to life imprisonment after going on trial.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "About two hundred soldiers mutinied in Bangui demanding salary increases and abdication.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "The city was named as one of the most dangerous cities in the world.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "Political factions and religious groups signed the Bangui Agreements to reconcile competitors.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "Several towns and Bangui itself were attacked by forces of General François Bozizé.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "The archaeological sites were added to the UNESCO World Heritage Tentative List.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "The International Criminal Court opened a field office in Bangui.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "Severe rains left eleven thousand people homeless in flood-prone neighbourhoods.",
+   "url": "https://en.wikipedia.org/wiki/Bangui",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "tnr",
+ "town": "Antananarivo",
+ "source": "https://en.wikipedia.org/wiki/Antananarivo",
+ "pool": [
+  {
+   "year": 1610,
+   "text": "King Andrianjaka expelled the Vazimba inhabitants of Analamanga to found Antananarivo.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1794,
+   "text": "King Andrianampoinimerina restored Antananarivo as the capital of a united Kingdom of Imerina.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1820,
+   "text": "European artisan missionaries arrived in Antananarivo and opened the first public schools.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "culture"
+  },
+  {
+   "year": 1867,
+   "text": "Queen Ranavalona II issued a decree permitting stone and brick construction in buildings.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 1869,
+   "text": "LMS missionaries built their first brick house in Antananarivo.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "culture"
+  },
+  {
+   "year": 1873,
+   "text": "Prime Minister Rainilaiarivony built the Andafiavaratra Palace as his personal residence and office.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "The population of Antananarivo grew to 175,000 as the city expanded rapidly after World War II.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "A new city plan created suburban zones with large houses and gardens for the wealthy.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 1959,
+   "text": "Severe floods prompted large-scale embankments and the establishment of new ministerial complexes in Anosy.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "environment"
+  },
+  {
+   "year": 1962,
+   "text": "A sister city relationship was established between Antananarivo and Nice in France.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Ivato International Airport was opened approximately 15 km from the city center.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "The rotaka political clashes brought down President Philibert Tsiranana in Antananarivo.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1981,
+   "text": "Antananarivo was officially twinned with Yerevan in Armenia.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "A cultural venue was built by the Government of China to host concerts and performances.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Government officials divided and relocated Friday market merchants to resolve traffic and safety hazards.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "Marc Ravalomanana abolished specific assembly restrictions to liberalize freedom of assembly in the city.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The west wall of the roofless shell of Manjakamiadina collapsed.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "CUA authorities partnered with Île-de-France planners to develop the Plan Vert – Plan Bleu strategy.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "Water was cut off at public pumps and street lights suffered brownouts due to unpaid debts to Jirama.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "The political crisis resulted in Andry Rajoelina replacing Marc Ravalomanana as head of state.",
+   "url": "https://en.wikipedia.org/wiki/Antananarivo",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

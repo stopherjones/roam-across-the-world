@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "promptTokens": 1904,
+  "completionTokens": 2118,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1886,
+   "theme": "civic",
+   "event": "The colony had a population totaling two thousand five hundred inhabitants recorded.",
+   "quote": "In 1886, the colony had a population of 2500 habitants.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 1975,
+   "theme": "power_conflict",
+   "event": "French forces were completely withdrawn between the years 1973 and 1975.",
+   "quote": "Between 1973 and 1975, French forces were withdrawn.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  }
+ ]
+}

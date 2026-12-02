@@ -1,0 +1,130 @@
+{
+ "id": "pnr",
+ "town": "Pointe-Noire",
+ "source": "https://en.wikipedia.org/wiki/Pointe-Noire",
+ "pool": [
+  {
+   "year": 1484,
+   "text": "Portuguese navigators saw an outcropping of black rocks on the headland near Ndji-Ndji.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "environment"
+  },
+  {
+   "year": 1883,
+   "text": "The land of the Loango kingdom was acquired by France through a treaty negotiated by Lieutenant Cordier.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1910,
+   "text": "French Equatorial Africa was created, allowing French companies to exploit the Middle Congo.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1923,
+   "text": "Pointe-Noire was chosen as the terminus of the Congo-Ocean Railway connecting to the Atlantic coast.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1927,
+   "text": "Drinking water became available in the growing city which had about three thousand inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1934,
+   "text": "The Congo-Ocean Railway was completed connecting Brazzaville with the Atlantic coast.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1934,
+   "text": "The first airport in the city finished construction named Agostinho-Neto International Airport.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1936,
+   "text": "The very first hospital was built inside the growing city of Pointe-Noire.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "The Pointe-Noire Harbour welcomed its first ship and became the seaport for French Equatorial Africa.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1950,
+   "text": "Pointe-Noire reached twenty thousand inhabitants and became the capital of the Middle Congo.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1957,
+   "text": "The Middle Congo transformed into the Republic of Congo although it was still not independent.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "Legislative election incidents led leaders to transfer the capital away due to political opposition influence.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "Pointe-Noire continued growing and stood as the most modern city when Congo gained independence.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "The discovery of oil accelerated city growth and attracted people along with Elf-Aquitaine facilities.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1982,
+   "text": "The total population doubled following the earlier discovery of oil around the region.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The local population reached three hundred sixty thousand inhabitants across the urban area.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "Civil wars caused an influx of refugees from surrounding provinces toward Pointe-Noire.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "The city became an autonomous department and a commune following the new constitution.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "A train departing from Pointe-Noire derailed resulting in the deaths of many passengers.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "environment"
+  },
+  {
+   "year": 2011,
+   "text": "The department of Pointe-Noire included the district of Tchiamba-Nzassi formerly part of Kouilou.",
+   "url": "https://en.wikipedia.org/wiki/Pointe-Noire",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

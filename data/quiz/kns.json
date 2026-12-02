@@ -1,0 +1,130 @@
+{
+ "id": "kns",
+ "town": "Kaunas",
+ "source": "https://en.wikipedia.org/wiki/Kaunas",
+ "pool": [
+  {
+   "year": 1362,
+   "text": "The brick castle was captured after a siege and destroyed by the Teutonic Order.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1363,
+   "text": "Crusaders burned down the newly constructed wooden castle on the island of Virgalė.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1387,
+   "text": "Christianization of Lithuania marked the shift from Lithuanian paganism to Catholicism.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "culture"
+  },
+  {
+   "year": 1404,
+   "text": "The Lithuanians eventually took control of the contested area after ongoing fighting.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1408,
+   "text": "Vytautas the Great granted Kaunas the city rights and its coat of arms.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  },
+  {
+   "year": 1410,
+   "text": "Kaunas Castle became a residence of the elder after the Battle of Grunwald.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "A military coup d'état took place in Kaunas in the late 1920s.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "The Lithuanian Ecclesiastical Province was established with a center in Kaunas.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "The Kaunas Mosque was built commemorating the five hundredth death anniversary of Vytautas the Great.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "Jonas Laužikas established a special education school in Kaunas.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "The construction of the Christ's Resurrection Church started as a monument to independence.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "culture"
+  },
+  {
+   "year": 1936,
+   "text": "The Kaunas Mint was reestablished to produce coins of the Republic of Lithuania.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1941,
+   "text": "The June Uprising began in Kaunas organized by the Lithuanian Activist Front.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "The national anthem of Lithuania was played on the radio in Kaunas.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "Kaunas was captured by the Red Army leading to the continuation of Soviet repressions.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1956,
+   "text": "People in the Kaunas region supported the uprising in Hungary by rioting.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "Romas Kalanta immolated himself in the garden of the Musical Theatre.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  },
+  {
+   "year": 1987,
+   "text": "A non-sanctioned rally took place near the Kaunas Archcathedral Basilica marking Maironis.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  },
+  {
+   "year": 1988,
+   "text": "The initiating group of the Kaunas movement of Sąjūdis was formed.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  },
+  {
+   "year": 1989,
+   "text": "Cardinal Vincentas Sladkevičius called for the independence of Lithuania in his sermon.",
+   "url": "https://en.wikipedia.org/wiki/Kaunas",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

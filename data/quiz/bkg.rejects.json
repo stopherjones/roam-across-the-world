@@ -1,0 +1,29 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 5,
+  "promptTokens": 7260,
+  "completionTokens": 4845,
+  "chunksRead": 2,
+  "chunksAvailable": 2
+ },
+ "rejects": [
+  {
+   "year": 2000,
+   "theme": "civic",
+   "event": "Bangkok held a significant portion of the country doctors and physician ratio",
+   "quote": "In 2000, Bangkok had 39.6 per cent of the country's doctors and a physician-to-population ratio of 1:794, compared to a median of 1:5,667 among all provinces.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2026,
+   "theme": "commerce_industry",
+   "event": "Euromonitor International ranked Bangkok first globally for international arrivals.",
+   "quote": "In their 2026 report Euromonitor international ranked Bangkok first in the world for international arrivals in 2025 with 30.3 million arrivals ahead of Hong-Kong (23.2 million) and London (22.7 million).",
+   "stage": "verification",
+   "why": "The 2026 report actually ranked Bangkok for the year 2025, not 2026."
+  }
+ ]
+}

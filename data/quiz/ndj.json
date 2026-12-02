@@ -1,0 +1,124 @@
+{
+ "id": "ndj",
+ "town": "N'Djamena",
+ "source": "https://en.wikipedia.org/wiki/N'Djamena",
+ "pool": [
+  {
+   "year": 1900,
+   "text": "The French commander Émile Gentil founded the settlement as Fort-Lamy during colonization.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1942,
+   "text": "A German aircraft successfully bombed the airfield at Fort-Lamy and destroyed supplies.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "The population of the city had almost doubled to 18,435 residents.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "Fort-Lamy received its first bank branch opened by a Paris-based institution.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1956,
+   "text": "Fort-Lamy held its very first municipal elections on November 18.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "civic"
+  },
+  {
+   "year": 1960,
+   "text": "Chad officially gained its independence from France.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1968,
+   "text": "The population of the city reached 126,483 following independence.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "civic"
+  },
+  {
+   "year": 1973,
+   "text": "President François Tombalbaye changed the city name to N'Djamena during his program.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "The city was partly destroyed during the outbreak of civil war.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1980,
+   "text": "The city was occupied by Libya during an intervention in the conflict.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "Habré marched on the city, occupying it and installing himself as president.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "President Habré was dislodged by a former general of his named Idriss Déby.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "The population surpassed half a million people, reaching 529,555 residents.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "A rebel attack by the United Front for Democratic Change was defeated.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "The city was attacked again by UFDD and RFC rebels in battle.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2009,
+   "text": "The city was named the Capital of Islamic Culture by an international organization.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Chad signed a contract with a Chinese group to build a railway.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "A further railway feasibility study was funded for the transit project.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "French military forces maintained a base in N'Djamena to counter regional rebels.",
+   "url": "https://en.wikipedia.org/wiki/N'Djamena",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

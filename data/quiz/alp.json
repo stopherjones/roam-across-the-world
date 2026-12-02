@@ -1,0 +1,130 @@
+{
+ "id": "alp",
+ "town": "Aleppo",
+ "source": "https://en.wikipedia.org/wiki/Aleppo",
+ "pool": [
+  {
+   "year": 1017,
+   "text": "The city eventually fell to the Fatimid Caliphate after being disputed for decades.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1024,
+   "text": "Salih ibn Mirdas launched an attack and was invited into the city.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1087,
+   "text": "Aq Sunqur al-Hajib became the Seljuk governor under Sultan Malik Shah I.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1128,
+   "text": "Aleppo became capital of the expanding Zengid dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1138,
+   "text": "A deadly earthquake ravaged the city and the surrounding area.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "environment"
+  },
+  {
+   "year": 1183,
+   "text": "Aleppo came under the control of Saladin and the Ayyubid dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1939,
+   "text": "Aleppo lost its main access to the sea by Antakya and Iskenderun.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1944,
+   "text": "The population of Aleppo was counted at around 325,000 residents.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "civic"
+  },
+  {
+   "year": 1945,
+   "text": "Club d'Alep social club opened in a nineteenth century mansion.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "culture"
+  },
+  {
+   "year": 1947,
+   "text": "An Arab mob attacked the Jewish quarter after a UN partition decision.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "The first coup d'état in modern Syrian history was carried out by Hussni Zaim.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "The Aleppo Public Park opened near the Aziziyah district.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "civic"
+  },
+  {
+   "year": 1954,
+   "text": "An architectural plan by André Guitton proposed wide avenues for cars.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "An estimated 700 Jewish individuals remained residing in Aleppo.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "The Popular Traditions Museum opened inside the historic Beit Achiqbash house.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "Thirty-two military cadets were massacred by the Muslim Brotherhood.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "Guitton's master plan was abandoned and replaced by Stefano Bianca.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "UNESCO included the Old City of Aleppo on the World Heritage List.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "The International Academy of Gastronomy awarded Aleppo its culinary prize.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2008,
+   "text": "Pure water flow was restored through the Quweiq River.",
+   "url": "https://en.wikipedia.org/wiki/Aleppo",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

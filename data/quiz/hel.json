@@ -1,0 +1,130 @@
+{
+ "id": "hel",
+ "town": "Helsinki",
+ "source": "https://en.wikipedia.org/wiki/Helsinki",
+ "pool": [
+  {
+   "year": 1548,
+   "text": "A town was founded in the village of Forsby and called Helsinge fors",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 1550,
+   "text": "King Gustav I of Sweden established the trading town called Helsingfors",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1640,
+   "text": "Count Per Brahe the Younger moved the centre of the city",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 1710,
+   "text": "The plague killed most of the population of Helsinki",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "environment"
+  },
+  {
+   "year": 1743,
+   "text": "The Market Square began organizing its traditional herring market",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1757,
+   "text": "The Sederholm House was built at the intersection of Senate Square",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 1928,
+   "text": "Kotiharjun Sauna opened as the oldest continuously operating public sauna",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 1950,
+   "text": "The Linnanmäki Amusement Park opened under non-profit ownership",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "The Seurasaari Midsummer Bonfires began featuring music and dancing",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "Electric operation of commuter trains was first begun",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 1982,
+   "text": "The Helsinki Metro subway system was built and put into operation",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 1999,
+   "text": "The glass-walled Sanomatalo was constructed next to Kiasma",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Beijing and Helsinki officially became sister cities on July 14.",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "The city hosted the 52nd Eurovision Song Contest",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Helsinki served as the World Design Capital",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Löyly opened as a waterfront complex combining saunas and restaurants",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "The Port of Helsinki overtook Dover to become the busiest passenger port.",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "The Helsinki Central Library Oodi opened as a prominent architectural addition",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "The 35-storey Majakka was completed as Finland's tallest building",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Sauna culture in Finland was inscribed on UNESCO's intangible list",
+   "url": "https://en.wikipedia.org/wiki/Helsinki",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

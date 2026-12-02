@@ -1,0 +1,21 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4322,
+  "completionTokens": 2417,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 1782,
+   "theme": "civic",
+   "event": "The Tartu Town Hall was built between this year and 1789.",
+   "quote": "The city was rebuilt along Late Baroque and Neoclassical lines including the Tartu Town Hall which was built between 1782 and 1789.",
+   "stage": "code check",
+   "why": "year appears in the event text (gives the answer away)"
+  }
+ ]
+}

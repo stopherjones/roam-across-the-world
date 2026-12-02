@@ -1,0 +1,130 @@
+{
+ "id": "abd",
+ "town": "Abidjan",
+ "source": "https://en.wikipedia.org/wiki/Abidjan",
+ "pool": [
+  {
+   "year": 1896,
+   "text": "French colonists decided to move away from Grand-Bassam to a safer place.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "environment"
+  },
+  {
+   "year": 1903,
+   "text": "The location of Abidjan officially became a town.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "civic"
+  },
+  {
+   "year": 1904,
+   "text": "The rail terminus was located in the Port-Bouët area of Abidjan.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "A park in the Attécoubé community was converted and conserved.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "environment"
+  },
+  {
+   "year": 1931,
+   "text": "A new wharf was constructed, causing the city to expand quickly.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1933,
+   "text": "Abidjan was designated as the capital city of the French colony.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "Abidjan became the third capital of Ivory Coast by decree.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "civic"
+  },
+  {
+   "year": 1951,
+   "text": "The completion of the Vridi Canal enabled Abidjan to become an important sea port.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "Abidjan remained the capital after independence from France.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "civic"
+  },
+  {
+   "year": 1964,
+   "text": "The Jeux d'Abidjan took place in the city of Abidjan during this year.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1966,
+   "text": "The final of the CAF Champions League took place in Abidjan.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "The final of the African Cup Winners' Cup took place in Abidjan.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "Another final of the African Cup Winners' Cup was held in Abidjan.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "The CCIA building skyscraper was completed in Abidjan.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1983,
+   "text": "Yamoussoukro was designated as the official political capital of Ivory Coast.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "The African Cup Winners' Cup final was hosted in Abidjan this year.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "One of the finals of the African Youth Cup of Nations took place.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "The main football event organised in Abidjan was the African Cup of Nations.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "St. Paul's Cathedral was completed after a groundbreaking by Pope John Paul II.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "A political situation began in the country affecting development projects like the new complex.",
+   "url": "https://en.wikipedia.org/wiki/Abidjan",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-02",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

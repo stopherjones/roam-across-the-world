@@ -1,0 +1,53 @@
+{
+ "stats": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 3,
+  "promptTokens": 4047,
+  "completionTokens": 2809,
+  "chunksRead": 1,
+  "chunksAvailable": 1
+ },
+ "rejects": [
+  {
+   "year": 2023,
+   "theme": "civic",
+   "event": "The population was recorded in the census as around eighty-four thousand people.",
+   "quote": "It is the capital of the Tombouctou Region, one of the 19 administrative regions of Mali, with a population of around eighty-four thousand people in the 2023 census.",
+   "stage": "code check",
+   "why": "vague wording in the event text"
+  },
+  {
+   "year": 2007,
+   "theme": "culture",
+   "event": "Three thousand weapons were burned in a ceremony dubbed the Flame of Peace.",
+   "quote": "When the Tuareg rebellion ended in 1996 under the Konaré administration, 3,000 weapons were burned in a ceremony dubbed the Flame of Peace on 29 March 2007 – to commemorate the ceremony, a monument was built.",
+   "stage": "verification",
+   "why": "The source quote states the weapons were burned on 29 March 2007, while the rebellion ended in 1996, but the claim associates the event itself to the year 2007 rather than clarifying the exact date context in a way that matches the quiz's format cleanly, or rather the claim year is 2007 while the quote mentions multiple years."
+  },
+  {
+   "year": 2008,
+   "theme": "environment",
+   "event": "An Iron Age tell complex was excavated by archaeologists from universities.",
+   "quote": "An Iron Age tell complex located nine kilometres (5+1⁄2 mi) southeast of the Timbuktu near the Wadi el-Ahmar was excavated between 2008 and 2010 by archaeologists from Yale University and the Mission Culturelle de Tombouctou.",
+   "stage": "verification",
+   "why": "The source quote says the Iron Age tell complex was excavated between 2008 and 2010, not just in 2008."
+  },
+  {
+   "year": 2015,
+   "theme": "culture",
+   "event": "Timbuktu has hosted the Living Together festival annually during the winter.",
+   "quote": "Annually, during the winter, Timbuktu has hosted the Living Together festival since 2015.",
+   "stage": "verification",
+   "why": "The source quote states the festival has been hosted since 2015, which makes 2015 the starting year rather than the claim's implication that 2015 is the sole year or representative of the event's static year."
+  },
+  {
+   "year": 2020,
+   "theme": "power_conflict",
+   "event": "All branches are currently under a military junta that began due to a coup.",
+   "quote": "All branches are currently under a military junta that began due to a coup in 2020 and another in 2021.",
+   "stage": "verification",
+   "why": "The source quote mentions coups in both 2020 and 2021, not just 2020."
+  }
+ ]
+}
