@@ -319,6 +319,7 @@ function tileCss(){
 var EXT_ICON="<svg class='ext' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' aria-label='Opens in an external website' role='img'><path d='M14 4h6v6'/><path d='M20 4l-9 9'/><path d='M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5'/></svg>";
 function tileHtml(t){
  var inner=(t.ext?EXT_ICON:"")+"<span class='em' aria-hidden='true'>"+t.emoji+"</span><span>"+esc(t.title)+"</span>";
+ if(t.searchTerm!==undefined)return "<button type='button' class='btn tile' title='"+esc(t.title)+"' onclick='"+cityStayAction("searchModalOpen",[t.title,t.searchTerm])+"'>"+inner+"</button>";
  if(t.onclick)return "<button type='button' class='btn tile"+(t.cls?" "+t.cls:"")+"' title='"+esc(t.title)+"' onclick=\""+t.onclick+"\">"+inner+"</button>";
  return "<a class='btn tile' href='"+t.href+"' target='_blank' rel='noopener' title='"+esc(t.title)+"'>"+inner+"</a>";
 }
@@ -337,7 +338,7 @@ function paintCss(){
  if(!document.getElementById('paint-css')){
   var st=document.createElement('style');st.id='paint-css';
   st.textContent=".paint-back{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:999;display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box}.paint-box{background:#1b2630;color:#e8eef2;border-radius:10px;max-width:520px;width:100%;max-height:90vh;overflow:auto;padding:16px;box-sizing:border-box}.paint-box img{max-width:100%;height:auto;border-radius:6px;display:block;margin:8px 0}.paint-item{border-top:1px solid #2c3a45;padding:12px 0}.paint-close{float:right;background:#7bbfae;color:#0d1419;border:0;border-radius:6px;padding:6px 12px;font-size:1em;cursor:pointer}.paint-credit{font-size:.8em;opacity:.7}.paint-icon{background:none;border:0;font-size:1.2em;cursor:pointer;padding:0 0 0 .4em;margin-left:auto}";
-  st.textContent+=".paint-box a:link,.paint-box a:visited{color:#5cc2b0;text-decoration-thickness:.08em;text-underline-offset:2px}.paint-box a:hover,.paint-box a:active{color:#a5e8dc}";
+  st.textContent+=".paint-box a:link,.paint-box a:visited{color:#5cc2b0;text-decoration-thickness:.08em;text-underline-offset:2px}.paint-box a:hover,.paint-box a:active{color:#a5e8dc}.search-modal-term{width:100%;box-sizing:border-box;min-height:9em;margin:8px 0 12px;font:inherit;resize:vertical}.city-notes-input{display:block;width:100%;min-height:12em;box-sizing:border-box;margin:8px 0 12px;font:inherit;resize:vertical}.search-modal-provider{display:block;width:100%;box-sizing:border-box;margin:6px 0 12px;padding:8px;font:inherit}";
   document.head.appendChild(st);
  }
 }
@@ -459,6 +460,55 @@ function cityJournalModal(title,body,backAction,stayId){
  document.body.appendChild(back);
  var close=back.querySelector(".paint-close");if(close)close.focus();
 }
+function searchModalOpen(title,term){
+ var body="<label for='search-modal-provider'>Search with</label><select id='search-modal-provider' class='search-modal-provider'><option value='google'>Google</option><option value='ecosia'>Ecosia</option><option value='duckduckgo'>DuckDuckGo</option></select><label for='search-modal-term'>Search term</label><textarea id='search-modal-term' class='search-modal-term'>"+esc(term)+"</textarea><button type='button' class='btn' onclick='launchSearch()'>Search</button><p id='search-modal-feedback' class='mute' role='status'></p>";
+ cityJournalModal(title+" search",body,null);
+ var input=document.getElementById("search-modal-term");if(input)input.focus();
+}
+function launchSearch(){
+ var modal=document.getElementById("paint-modal"),input=modal&&modal.querySelector("#search-modal-term"),provider=modal&&modal.querySelector("#search-modal-provider"),term=input?input.value.trim():"";
+ if(!term){var feedback=modal&&modal.querySelector("#search-modal-feedback");if(feedback)feedback.textContent="Enter a search term first.";return}
+ var searchUrls={google:"https://www.google.com/search?q=",ecosia:"https://www.ecosia.org/search?q=",duckduckgo:"https://duckduckgo.com/?q="};
+ var base=searchUrls[provider&&provider.value]||searchUrls.google;
+ window.open(base+encodeURIComponent(term),"_blank","noopener,noreferrer");
+ paintingsClose();
+}
+function cityNotesHtml(stay){
+ var text=String(stay.notes||""),html="",last=0,match,re=/https?:\/\/[^\s<>\"']+/g;
+ while((match=re.exec(text))){
+  var url=match[0],link=url;
+  while(/[.,!?;:)\]}]$/.test(link))link=link.slice(0,-1);
+  html+=esc(text.slice(last,match.index));
+  if(link){
+   html+="<a href='"+esc(link)+"' target='_blank' rel='noopener noreferrer'>"+esc(link)+"</a>"+esc(url.slice(link.length));
+  }else html+=esc(url);
+  last=match.index+url.length;
+ }
+ html+=esc(text.slice(last));
+ return text.trim()?"<p class='stay-notes-text'>"+html+"</p>":"<p class='mute'>No notes for this stay yet.</p>";
+}
+function openStayNotes(stayId,returnToJournal){
+ var c=campAch();if(!c)return;
+ var stay=ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0];
+ if(!stay)return;
+ var backAction="";
+ if(returnToJournal){
+  var current=document.getElementById("paint-modal"),previousAction=current?current.getAttribute("data-back-action"):"";
+  backAction="openCityStay("+JSON.stringify(stay.id)+","+JSON.stringify(previousAction||"")+")";
+ }
+ var body="<label class='city-notes-label' for='city-stay-notes'>Notes for "+esc(journeyName(stay.cityId))+"</label><textarea id='city-stay-notes' class='city-notes-input' rows='8'>"+esc(stay.notes||"")+"</textarea><button type='button' class='btn' onclick='"+cityStayAction("saveStayNotes",[stay.id])+"'>Save notes</button><p id='city-notes-feedback' class='mute' role='status'></p>";
+ cityJournalModal("Notes · "+journeyName(stay.cityId),body,backAction,stay.id);
+}
+function saveStayNotes(stayId){
+ var modal=document.getElementById("paint-modal"),input=modal&&modal.querySelector("#city-stay-notes");
+ if(!input)return;
+ var c=campAch();if(!c)return;
+ var stay=ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0];
+ if(!stay)return;
+ stay.notes=input.value;
+ save();
+ var feedback=modal.querySelector("#city-notes-feedback");if(feedback)feedback.textContent="Notes saved.";
+}
 function countryCityStays(country){
  var c=campAch();if(!c)return[];
  return ensureCityStays(c).filter(function(stay){return stay&&PLACE_COUNTRY[stay.cityId]===country})
@@ -515,6 +565,7 @@ function cityStayContentHtml(stay,data,error){
    return"<article class='sighting-card' role='listitem'><a class='sighting-thumb' href='"+url+"' target='_blank' rel='noopener' aria-label='View "+esc(s.name)+" on iNaturalist'><img src='"+esc(s.imageUrl)+"' alt='Photo of "+esc(s.name)+"' loading='lazy'></a><div class='sighting-info'><b>"+esc(s.name)+"</b><small>"+esc(s.locationName||s.locationId||"")+"</small><a href='"+url+"' target='_blank' rel='noopener'>View on iNaturalist</a><small class='sighting-credit'>"+esc(naturePhotoCredit(s.credit||s.attribution,s.representative))+"</small></div></article>";
   }).join("")+"</div>":"<p class='mute'>No sightings recorded in this city yet. Use Nature while exploring to add them.</p>");
  return"<p class='mute stay-date'>"+esc(stay.at||"Recorded stay")+"</p><div class='stay-interactions'>"+
+  "<section class='stay-interaction-card'><h3>Notes</h3>"+cityNotesHtml(stay)+"<button type='button' class='btn alt' onclick='"+cityStayAction("openStayNotes",[stay.id,true])+"'>Edit notes</button></section>"+
   "<section class='stay-interaction-card'><h3>Local dishes</h3>"+localBody+"</section>"+
   "<section class='stay-interaction-card'><h3>Nature</h3>"+natureBody+"</section>"+
   "<section class='stay-interaction-card'><h3>Favourite paintings</h3>"+citySavedCollectionHtml(paintings,"paintings")+"</section>"+
@@ -548,6 +599,11 @@ function saveStayDish(stayId){
  save();
  openCityStay(stay.id,modal.getAttribute("data-back-action"));
 }
+function notesOpen(pid){
+ visitPlace(pid,"activity");
+ var stay=recordCityStay(pid);
+ if(stay)openStayNotes(stay.id,false);
+}
 function cuisineOpen(pid){
  visitPlace(pid,"activity");
  var stay=recordCityStay(pid);
@@ -560,9 +616,9 @@ function thingsHtml(){
  tileCss();
  var q=function(s){return encodeURIComponent(s).replace(/%20/g,"+")},c=q(N[S.loc].n);
  var core=[
-  {full:"Discover the local music scene",emoji:"🎵",title:"Music",ext:true,href:"https://www.google.com/search?q=tell+me+about+the+music+scene+in+"+c+".+Give+me+examples+of+artists+covering+traditional%2C+mainstream+and+more+locally+unique+music+where+applicable"},
-  {full:"Discover the local sports scene",emoji:"⚽",title:"Sport",ext:true,href:"https://www.google.com/search?q=tell+me+about+the+sports+scene+in+"+c+".+Give+me+examples+covering+traditional%2C+mainstream+and+more+locally+unique+sports+where+applicable"},
-  {full:"Explore local folklore and legends",emoji:"📜",title:"Folklore",ext:true,href:"https://www.google.com/search?q="+c+"%3A+tell+me+about+local+folklore%2C+myths+and+unusual+histories"}
+  {full:"Discover the local music scene",emoji:"🎵",title:"Music",ext:true,searchTerm:"tell me about the music scene in "+N[S.loc].n+". Give me examples of artists covering traditional, mainstream and more locally unique music where applicable"},
+  {full:"Discover the local sports scene",emoji:"⚽",title:"Sport",ext:true,searchTerm:"tell me about the sports scene in "+N[S.loc].n+". Give me examples covering traditional, mainstream and more locally unique sports where applicable"},
+  {full:"Explore local folklore and legends",emoji:"📜",title:"Folklore",ext:true,searchTerm:N[S.loc].n+": tell me about local folklore, myths and unusual histories"}
  ].filter(function(t){return thingOn(t.full)});
  // Themes with data for this town. Paintings always comes from the paintings data; other themes (e.g. UNESCO) go here too.
  var pics=(typeof PAINTINGS!=="undefined"&&PAINTINGS[S.loc])||[];
@@ -580,7 +636,7 @@ function thingsHtml(){
  extra.push({emoji:"🎬",title:"A day in... videos",ext:true,href:"https://www.youtube.com/results?search_query="+encodeURIComponent(N[S.loc].n+" Must See").replace(/%20/g,"+")});
  // Your own search links from Settings, as tiles too.
  customLinks(N[S.loc].n).forEach(function(l){extra.push({emoji:"🔗",title:l[0],href:l[2]})});
- var tiles=core.concat(extra);
+ var tiles=[{emoji:"📝",title:"Notes",onclick:"notesOpen('"+S.loc+"')"}].concat(core,extra);
  if(!tiles.length)return "<div class='panel'><h2>Things to do</h2><p class='mute'>All the things to do links are turned off. Turn them back on in Settings.</p></div>";
  return "<div class='panel'><h2>Things to do</h2><div class='tiles'>"+tiles.map(tileHtml).join("")+"</div></div>";
 }
@@ -634,7 +690,6 @@ function mountTimeline(){
 // Points from the City Timeline are paid as pounds, once for each town in each leg
 function awardTimeline(city,pts,max){
  timelineFullMarks(pts,max);
- visitPlace(S.loc,"timeline");
  S.camp.timelinePaid=S.camp.timelinePaid||{};
  if(S.camp.timelinePaid[city])return "You have already earned from "+city+" this leg.";
  S.camp.timelinePaid[city]=1;
