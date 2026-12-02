@@ -53,7 +53,7 @@ function tlPrompt(city) {
 }
 
 async function tlAskModel(city) {
-  var r = await fetch(TL_PROXY, {
+  var r = await groqFetch(TL_PROXY, {
     method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ model: TL_MODEL, messages: [{ role: "user", content: tlPrompt(city) }], max_tokens: 4000 })
   });

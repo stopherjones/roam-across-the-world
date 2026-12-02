@@ -274,28 +274,16 @@ function planClean(map){
  if(map.getLayer("p-miss"))map.removeLayer("p-miss");if(map.getSource("p-miss"))map.removeSource("p-miss");map.setMinZoom(0)
 }
 function planPanel(){return planPanelBase()}
-// Destination introductions: generated live through the Groq proxy (Cloudflare Worker), one request per city, cached for the session
-var FLAVOUR_URL="https://groq-proxy.chrisjones59.workers.dev/chat/completions",FLAVOUR_MODEL="openai/gpt-oss-120b",FLAV={};
-function flavourPrompt(c){return"You are producing a travel TV show - provide a short, light, informative voiceover script introducing "+c+". Your response should start \""+c+"\", then cover its geographic location, history and current significance. Keep it to around 100 words."}
-function flavourFor(c){
- if(FLAV[c])return FLAV[c];
- FLAV[c]=fetch(FLAVOUR_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:FLAVOUR_MODEL,messages:[{role:"user",content:flavourPrompt(c)}]})})
-  .then(function(r){if(!r.ok)throw new Error("status "+r.status);return r.json()})
-  .then(function(j){var t=((j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content)||"").replace(/\*\*/g,"").trim();if(!t)throw new Error("empty reply");return t})
-  .catch(function(e){delete FLAV[c];throw e});
- return FLAV[c]
-}
 // Pre-written intros from data/intros.json (filled by the scheduled generator). Loaded once; missing or failed load means no pre-written text.
 var INTROS_READY=fetch("data/intros.json").then(function(r){if(!r.ok)throw new Error("intros "+r.status);return r.json()}).catch(function(){return {}});
 function fillFlavour(){
  var el=document.getElementById("flavour-text");if(!el||!S||S.phase!=="plan")return;
- var key=S.goal,c=N[key].n;
+ var key=S.goal;
  INTROS_READY.then(function(map){
   if(!S||S.goal!==key)return;
   var e=map&&map[key];
   if(e&&e.text){setIntro(e.text,false);return}
-  // No pre-written text for this town yet: fall back to the live call.
-  flavourFor(c).then(function(t){if(S&&S.goal===key)setIntro(t,true)},function(){if(S&&S.goal===key)setIntro("An introduction isn't available right now.")});
+  setIntro("An introduction isn't available right now.",false);
  });
 }
 function mkHash(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
