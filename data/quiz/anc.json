@@ -1,0 +1,130 @@
+{
+ "id": "Anchorage",
+ "town": "Anchorage",
+ "source": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+ "pool": [
+  {
+   "year": 1778,
+   "text": "Cook turned into an inlet between two landmarks he called Cape Douglas and Mount St.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "environment"
+  },
+  {
+   "year": 1888,
+   "text": "Gold was discovered along Turnagain Arm just south of modern-day Anchorage, attracting prospectors.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1912,
+   "text": "Alaska officially became an organized incorporated United States territory.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 1915,
+   "text": "First settled as a tent city near the mouth of Ship Creek during railroad construction.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1920,
+   "text": "The city of Anchorage was officially incorporated in November.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "A new hospital was opened in Anchorage by the Providence Health System.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "culture"
+  },
+  {
+   "year": 1948,
+   "text": "Electric power cooperative Chugach Electric Association was founded as a nonprofit organization.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1956,
+   "text": "Anchorage won the prestigious All-America City Award for the first time.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 1958,
+   "text": "Alaska Regional Hospital opened downtown at 825 L Street as a Presbyterian hospital.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "culture"
+  },
+  {
+   "year": 1964,
+   "text": "The massive Good Friday earthquake struck Anchorage hard at a magnitude of 9.2.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "environment"
+  },
+  {
+   "year": 1968,
+   "text": "ARCO discovered oil in Prudhoe Bay on the Alaska North Slope, sparking an economic boom.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1975,
+   "text": "The City of Anchorage merged with the Greater Anchorage Area Borough to form a municipality.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 1976,
+   "text": "Voters approved a plan to build a new capital city near Willow.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "Several major shopping centers including Anchorage 5th Avenue Mall opened their doors.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2000,
+   "text": "Nearly 245,000 people visited a total of 678 public performances.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Anchorage received the All-America City Award from the National Civic League.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Several dogs were killed by timber wolves while on walks with their owners.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "environment"
+  },
+  {
+   "year": 2010,
+   "text": "The official census reported a population of 291,826 residents in Anchorage.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "Christopher Constant and Felix Rivera became the first openly gay candidates elected to public office.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Anchorage began conducting municipal elections entirely by mail, achieving record voter turnout.",
+   "url": "https://en.wikipedia.org/wiki/Anchorage%2C_Alaska",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

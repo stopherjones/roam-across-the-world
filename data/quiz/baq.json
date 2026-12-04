@@ -1,0 +1,130 @@
+{
+ "id": "baq",
+ "town": "Barranquilla",
+ "source": "https://en.wikipedia.org/wiki/Barranquilla",
+ "pool": [
+  {
+   "year": 1849,
+   "text": "President Tomás Cipriano de Mosquera issued a decree that revitalized the bay of Sabanilla.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1857,
+   "text": "Barranquilla was granted the status of ciudad by the Constituent Assembly.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1892,
+   "text": "The Italian colony gifted a statue of Christopher Columbus to the city.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1910,
+   "text": "The Syrian colony gifted the Statue of Liberty to Independence Park.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1921,
+   "text": "Parque Tomás Surí Salcedo was built and named for the Minister.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "environment"
+  },
+  {
+   "year": 1921,
+   "text": "President Marco Fidel Suárez called the city the Puerta de Oro de la República.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1929,
+   "text": "Commercial radio in Colombia began with the broadcast of La Voz de Barranquilla.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "People destroyed the Theatre Columbia during a mutiny against hunger.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1934,
+   "text": "Emisora Atlántico was founded by a technician and a Venezuelan poet.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1935,
+   "text": "A municipal football stadium was built to host the National Game III.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "The Estadio Romelio Martínez and Rex Theatre were built as Art Deco style buildings.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1936,
+   "text": "President Alfonso Lopez inaugurated the Maritime Terminal Barranquilla.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "Barranquilla hosted the Central American and Caribbean Games.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Centro Cultural Colombo Americano was inaugurated as a cultural icon.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1957,
+   "text": "The Concert of the Month has been conducted for the dissemination of classical music.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "The government created the first zone of Colombia in Barranquilla.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1976,
+   "text": "Sinfonía Latina was presented at the Municipal Theater of Barranquilla.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "The expansion of the city led to the creation of the Metropolitan Area.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "Estadio Metropolitano Roberto Meléndez opened with capacity for spectators.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "civic"
+  },
+  {
+   "year": 1989,
+   "text": "Museo Aeronáutico was founded at the Naval Officers School ARC.",
+   "url": "https://en.wikipedia.org/wiki/Barranquilla",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

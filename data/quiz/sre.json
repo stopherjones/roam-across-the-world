@@ -1,0 +1,112 @@
+{
+ "id": "sre",
+ "town": "Sucre",
+ "source": "https://en.wikipedia.org/wiki/Sucre",
+ "pool": [
+  {
+   "year": 1525,
+   "text": "Aleixo Garcia contacts Charcas, marking first European encounter",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1535,
+   "text": "Diego de Almagro's expedition passes through Charcas without visiting Chuquisaca",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1538,
+   "text": "Founding of Sucre as Ciudad de la Plata de la Nueva Toledo",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1559,
+   "text": "King Philip II creates the Audiencia de Charcas in La Plata",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1601,
+   "text": "Founding of the Recoleta Monastery by Franciscans",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "culture"
+  },
+  {
+   "year": 1609,
+   "text": "Establishment of an archbishopric in Sucre",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "culture"
+  },
+  {
+   "year": 1624,
+   "text": "Foundation of St Francis Xavier University of Chuquisaca",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "culture"
+  },
+  {
+   "year": 1776,
+   "text": "Audiencia transferred to Viceroyalty of the Río de la Plata",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1809,
+   "text": "Bell of Basilica rings, starting Bolivian independence movement",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1825,
+   "text": "Bolivia becomes last Spanish imperial territory in South America to gain independence",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1826,
+   "text": "Sucre proclaimed provisional capital of newly independent Upper Peru",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1827,
+   "text": "Supreme Court of the Nation established",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1839,
+   "text": "Law renames city Sucre, naming it capital of Bolivia",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1896,
+   "text": "Completion of a notable republican architecture building",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "culture"
+  },
+  {
+   "year": 1898,
+   "text": "Government seat moved from Sucre to La Paz after Potosí's decline",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Neoclassical Supreme Court building inaugurated",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "Sucre designated a UNESCO World Heritage Site",
+   "url": "https://en.wikipedia.org/wiki/Sucre",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

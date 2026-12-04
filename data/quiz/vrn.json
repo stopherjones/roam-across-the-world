@@ -1,0 +1,124 @@
+{
+ "id": "vrn",
+ "town": "Verona",
+ "source": "https://en.wikipedia.org/wiki/Verona",
+ "pool": [
+  {
+   "year": 1135,
+   "text": "Verona was organised as a free commune following the eclipse of the counts.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1226,
+   "text": "Ezzelino III da Romano converted the office of podestà into a permanent lordship.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1387,
+   "text": "The Battle of Castagnaro was fought between Giovanni Ordelaffi and John Hawkwood.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1405,
+   "text": "Verona submitted to Venice after a period of Carrarese rule.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1630,
+   "text": "Around 33,000 people died in Verona during the plague outbreak.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1797,
+   "text": "Verona was occupied by Napoleon before the populace drove out the French.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1822,
+   "text": "The Congress of Verona met as part of international conferences enforcing Europe.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "civic"
+  },
+  {
+   "year": 1866,
+   "text": "Verona became part of a united Italy following the war of independence.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "civic"
+  },
+  {
+   "year": 1932,
+   "text": "A structure was rebuilt after being demolished by French troops.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "culture"
+  },
+  {
+   "year": 1938,
+   "text": "The Jewish population in Verona was hit by the Manifesto of Race.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "civic"
+  },
+  {
+   "year": 1944,
+   "text": "Galeazzo Ciano was executed at Castelvecchio during a show trial in Verona.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1975,
+   "text": "Trolleybuses in Verona were replaced by buses.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "Verona has been governed by the City Council based in Palazzo Barbieri.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Public transit has been operated by the provincial public transport company ATV.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "The Verona funicular opened to provide access to the Roman theatre museum.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Verona became the first city in Italy to declare itself pro-life.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Damiano Tommasi was elected as the current mayor of Verona in June.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "Immigrants make up a specific percentage of the population in Verona.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2026,
+   "text": "Verona is the largest city in Veneto with a stated population.",
+   "url": "https://en.wikipedia.org/wiki/Verona",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "dnd",
+ "town": "Dundee",
+ "source": "https://en.wikipedia.org/wiki/Dundee",
+ "pool": [
+  {
+   "year": 1550,
+   "text": "Broughty Castle was recaptured by French and Scots forces during war",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1651,
+   "text": "The Siege of Dundee took place led by George Monck",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1669,
+   "text": "Grissel Jaffray was executed for witchcraft in Dundee",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1864,
+   "text": "The Dalhousie wrecked off the mouth of the River Tay",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "environment"
+  },
+  {
+   "year": 1865,
+   "text": "A crowd crush occurred in Bell Street Hall causing multiple deaths",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "civic"
+  },
+  {
+   "year": 1879,
+   "text": "The first Tay Rail Bridge collapsed during a violent storm",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "environment"
+  },
+  {
+   "year": 1935,
+   "text": "Mills Observatory was given to the city by John Mills.",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Dundee is home to a full-time repertory ensemble which originated",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "Dundee was bombed by the Luftwaffe during World War II",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "NCR Corporation selected the city for UK operations base.",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1959,
+   "text": "The crew of the lifeboat Mona drowned during a maritime accident",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "environment"
+  },
+  {
+   "year": 1964,
+   "text": "The Thomson-Leng Musical Society was founded in Dundee",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "culture"
+  },
+  {
+   "year": 1967,
+   "text": "A school shooting took place at St John's Roman Catholic High School",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "civic"
+  },
+  {
+   "year": 1969,
+   "text": "The Whitehall Theatre opened in the city of Dundee",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "The Invergowrie rail accident happened resulting in fatalities",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "Radio Tay was launched in the city of Dundee",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "Shipbuilding completely ceased within the city.",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1982,
+   "text": "The Dundee Repertory Theatre is built as a base for the Scottish Dance Theatre",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "The first ZX Spectrum home computers were produced locally.",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1984,
+   "text": "The city was declared an Enterprise Zone to combat unemployment.",
+   "url": "https://en.wikipedia.org/wiki/Dundee",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

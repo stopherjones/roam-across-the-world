@@ -1,0 +1,130 @@
+{
+ "id": "pmo",
+ "town": "Palermo",
+ "source": "https://en.wikipedia.org/wiki/Palermo",
+ "pool": [
+  {
+   "year": 1072,
+   "text": "A Norman conquest took place following dynastic quarrels in the city.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1160,
+   "text": "Zisa was historically used by the kings of Palermo for hunting.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "civic"
+  },
+  {
+   "year": 1198,
+   "text": "Frederick II became the King of Sicily after being inherited.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1330,
+   "text": "The population of Palermo had declined to fifty-one thousand people.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "civic"
+  },
+  {
+   "year": 1624,
+   "text": "Saint Rosalia freed the city from the Black Death.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 1631,
+   "text": "The monument to Charles V was erected on Piazza Bologni.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 1690,
+   "text": "The cathedral built a heliometer or solar observatory.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 1785,
+   "text": "The Palermo Botanical Garden was founded as Italy's largest.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "environment"
+  },
+  {
+   "year": 1942,
+   "text": "Palermo was heavily bombed by the Allied air forces.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "Troops entered Palermo and were greeted with a thunderous welcome.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The city was declared the seat of the Regional Parliament.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "civic"
+  },
+  {
+   "year": 1948,
+   "text": "The element technetium was discovered in the University of Palermo.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "Two thieves removed Caravaggio's Nativity with St.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "The Teatro Massimo was closed for renovation.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The Teatro Massimo was reopened and restored.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Palermo finalized a public tram system operated by AMAT.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "Sicilian Mafia activity was reported as notorious in Passo Rigano.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2022,
+   "text": "A street art project was inaugurated as a joint effort.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "Immigrants make up five percent of the total population.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "civic"
+  },
+  {
+   "year": 2026,
+   "text": "The municipality of Palermo has a specific population count.",
+   "url": "https://en.wikipedia.org/wiki/Palermo",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

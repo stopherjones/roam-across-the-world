@@ -1,0 +1,118 @@
+{
+ "id": "lms",
+ "town": "Limassol",
+ "source": "https://en.wikipedia.org/wiki/Limassol",
+ "pool": [
+  {
+   "year": 1926,
+   "text": "The Communist party of Cyprus was formed in the city.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "The first free municipal elections were won by Ploutis Servas.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "The Port of Limassol became the main seaport of the Republic.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1974,
+   "text": "Tourism began to flourish following the Turkish invasion of Cyprus.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "A museum was established housing over 500 exhibits across rooms.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Limassol introduced its very first beer festival in July.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Andreas Christou was re-elected mayor to serve a second term.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The European People's Party held an extraordinary party summit there.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2013,
+   "text": "The new development hosted its first ocean-going yachts.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "Tripadvisor ranked the city as a top up-and-coming destination globally.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "The city was given the 89th spot in a quality ranking.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "The global city classification dropped by one category.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "GaWC classified the settlement as a high sufficiency city.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "CoDM received a luxury hospitality and lifestyle award for resorts.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "The city achieved the 90th position in quality ranking.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "The non-profit foundation established exhibitions in a carob warehouse.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "The municipal bus network consists of around fifty-three lines.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Administrative changes occurred following local government reform legislation.",
+   "url": "https://en.wikipedia.org/wiki/Limassol",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

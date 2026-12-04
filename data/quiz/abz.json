@@ -1,0 +1,130 @@
+{
+ "id": "Aberdeen",
+ "town": "Aberdeen",
+ "source": "https://en.wikipedia.org/wiki/Aberdeen",
+ "pool": [
+  {
+   "year": 1495,
+   "text": "King's College was founded, creating the fifth oldest university in the English speaking world.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "culture"
+  },
+  {
+   "year": 1495,
+   "text": "The University of Aberdeen began as King's College, Aberdeen, founded by William Elphinstone.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "culture"
+  },
+  {
+   "year": 1593,
+   "text": "Marischal College, a separate institution, was founded in New Aberdeen by George Keith.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "culture"
+  },
+  {
+   "year": 1739,
+   "text": "The Aberdeen Infirmary at Woolmanhill appeared as one of the first social services.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "civic"
+  },
+  {
+   "year": 1747,
+   "text": "Aberdeen is home to Scotland's oldest newspaper the Press and Journal, first published.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "culture"
+  },
+  {
+   "year": 1750,
+   "text": "Robert Gordon's College was founded by the merchant Robert Gordon in Aberdeen.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "Aberdeen became Scotland's top fishing port with a vastly expanded steam trawling industry.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1943,
+   "text": "Luftwaffe Dornier aircraft attacked the city in a devastating wartime bombing raid.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "A Luftwaffe raid dropped 129 bombs on Aberdeen resulting in 125 deaths.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "Seaton Park was acquired for the city on the edge of St Machar's Cathedral.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "environment"
+  },
+  {
+   "year": 1964,
+   "text": "A typhoid outbreak occurred in Aberdeen with 400 cases and three fatalities.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1967,
+   "text": "The faster main line to Perth via Forfar closed as a result of Beeching cuts.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1971,
+   "text": "Quarrying finally ceased in the city after a long history of stone extraction.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1975,
+   "text": "The burgh was replaced by the larger City of Aberdeen district within the Grampian region.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "The Aberdeen taxi driver George Murdoch was killed in an unsolved murder case.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "The oil platform Piper Alpha exploded and collapsed, killing 165 people near Aberdeen.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "environment"
+  },
+  {
+   "year": 1992,
+   "text": "University status was awarded and it became Robert Gordon University in Aberdeen.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "Bristow Helicopters Flight 56C was struck by lightning and emergency landed in the sea.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "Textile production ended when Richards of Aberdeen permanently closed its doors.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "The President of the SRU stated hope to establish a professional team in Aberdeen.",
+   "url": "https://en.wikipedia.org/wiki/Aberdeen",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

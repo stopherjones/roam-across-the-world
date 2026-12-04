@@ -1,0 +1,130 @@
+{
+ "id": "kwe",
+ "town": "Guiyang",
+ "source": "https://en.wikipedia.org/wiki/Guiyang",
+ "pool": [
+  {
+   "year": 1378,
+   "text": "A structure in Guiyang was originally built during the Ming Dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1413,
+   "text": "Guiyang officially became the provincial capital during the Ming dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1598,
+   "text": "A structure was initially built during the Ming Dynasty in Guiyang.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1696,
+   "text": "The city of Guiyang was made the seat of the Roman Catholic Apostolic Vicariate.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1715,
+   "text": "The Apostolic Vicariate seat in Guiyang was suppressed.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1846,
+   "text": "The Roman Catholic Apostolic Vicariate in Guiyang was restored.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "Xifeng Concentration Camp was set up by the KMT government during the Second Sino-Japanese War.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "The Apostolic Vicariate of Guiyang was promoted to the Roman Catholic Archdiocese of Guiyang.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1960,
+   "text": "A large iron and steel plant came into production in Guiyang.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1982,
+   "text": "A historical structure in Guiyang was being rebuilt most recently.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1988,
+   "text": "Xifeng Concentration Camp was added to the list of major historical and cultural sites.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Guiyang Longdongbao International Airport was officially opened.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Hydro electric plants supplied over 70% of the city's electricity in Guiyang.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "environment"
+  },
+  {
+   "year": 2008,
+   "text": "The main southern railway station in Guiyang was rebuilt.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "Guiyang added a modern orbital expressway to its highway network.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Guiyang Metro officially began construction.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "Targeted developments in big data helped Guiyang rapidly emerge as an innovation hub.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Guiyang was named as the Best-Performing City in China by the Milken Institute.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "GDP for the Guiyang region totaled 353.8 billion yuan.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2025,
+   "text": "Guiyang features over 3,000 coffee shops in the city.",
+   "url": "https://en.wikipedia.org/wiki/Guiyang",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

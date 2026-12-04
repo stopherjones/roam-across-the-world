@@ -1,0 +1,130 @@
+{
+ "id": "khh",
+ "town": "Kaohsiung",
+ "source": "https://en.wikipedia.org/wiki/Kaohsiung",
+ "pool": [
+  {
+   "year": 1603,
+   "text": "Chen Di wrote the first Chinese records of the region during an expedition.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "culture"
+  },
+  {
+   "year": 1630,
+   "text": "Large scale immigration of Han Chinese began due to famine in Fujian.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1662,
+   "text": "The Dutch were expelled by the Kingdom of Tungning founded by Ming loyalists.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1673,
+   "text": "Chi Jin Mazu Temple opened its original bamboo-and-thatch structure on Cijin Island.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "culture"
+  },
+  {
+   "year": 1684,
+   "text": "The Qing dynasty annexed Taiwan and renamed the town Fongshan County.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1895,
+   "text": "Taiwan was ceded to Japan as part of the Treaty of Shimonoseki.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "The Kaohsiung Incident occurred when the government suppressed a human rights commemoration.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1989,
+   "text": "Carrefour entered Asia by opening its first hypermarket store in Kaohsiung.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "Frank Hsieh was elected Mayor of Kaohsiung and transformed the city.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Chen Chu won the municipal election as the first elected female mayor.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The GDP per capita in nominal terms reached approximately US$24,000.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Kaohsiung Mass Rapid Transit opened for service to the public.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Kaohsiung City merged with Kaohsiung County to form a larger special municipality.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Two metro stations were ranked among the world's most beautiful subway systems.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Construction of Phase 1 of the Waterside Light Rail began.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "A series of gas explosions occurred in the Cianjhen and Lingya Districts.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "environment"
+  },
+  {
+   "year": 2014,
+   "text": "The Kaohsiung Exhibition Center was opened by the city government.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Weiwuying opened as the largest performance arts center under one roof.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "Kuomintang candidate Han Kuo-yu won the mayoral election.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Han Kuo-yu was recalled and Chen Chi-mai won the by-election.",
+   "url": "https://en.wikipedia.org/wiki/Kaohsiung",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

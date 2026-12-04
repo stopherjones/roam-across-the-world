@@ -1,0 +1,130 @@
+{
+ "id": "rba",
+ "town": "Rabat",
+ "source": "https://en.wikipedia.org/wiki/Rabat",
+ "pool": [
+  {
+   "year": 1170,
+   "text": "Almohads established the city as a naval base and gave it a title",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1609,
+   "text": "Philip III decreed the expulsion of all Moriscos from Spain",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1627,
+   "text": "Rabat and neighboring Salé united to form the Republic of Bou Regreg",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1666,
+   "text": "Al-Rashid conquered the area and united most of Morocco under rule",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1829,
+   "text": "Austria shelled the city following a lost pirate attack ship",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1912,
+   "text": "The Treaty of Fes established the protectorate in March",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1936,
+   "text": "Rabat population grew to approximately eighty-three thousand residents",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Rabat population grew to approximately one hundred fifty-six thousand",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Morocco achieved independence and Rabat became its capital",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1957,
+   "text": "Mohammed V University was founded in the city",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "National Institute of Statistics and Applied Economics was founded",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "civic"
+  },
+  {
+   "year": 1962,
+   "text": "Mohammed V Theatre opened in the centre of the town",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "The fifth Arab League summit took place in the city",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1971,
+   "text": "The population of Rabat had grown to around three hundred sixty-eight thousand",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "civic"
+  },
+  {
+   "year": 1973,
+   "text": "The Rabat Zoo opened in part to house royal lions",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "environment"
+  },
+  {
+   "year": 1974,
+   "text": "The Arab League summit was held in Rabat",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "National School of Architecture was founded in the city",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "The sixth edition of the Pan Arab Games was held",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "HEM Business School was founded as a private institution",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "The network opened after a construction cost of billions",
+   "url": "https://en.wikipedia.org/wiki/Rabat",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

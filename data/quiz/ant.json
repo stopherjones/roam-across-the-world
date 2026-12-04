@@ -1,0 +1,130 @@
+{
+ "id": "Antwerp",
+ "town": "Antwerp",
+ "source": "https://en.wikipedia.org/wiki/Antwerp",
+ "pool": [
+  {
+   "year": 1481,
+   "text": "The heritage library in Antwerp was established and is one of the oldest.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "culture"
+  },
+  {
+   "year": 1531,
+   "text": "The Stock Exchange in Antwerp originally opened as the world's first commodity exchange.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1576,
+   "text": "Spanish soldiers sacked the city during the violent event known as the Sack of Antwerp.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1579,
+   "text": "The city joined the Union of Utrecht and became the capital of the Dutch Revolt.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1585,
+   "text": "Alessandro Farnese captured Antwerp after a long siege involving Protestant surrender terms.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1832,
+   "text": "General Chassé surrendered ending the historical Siege of Antwerp following a French attack.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1843,
+   "text": "The renowned Antwerp zoo officially opened making it one of the world's oldest.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "culture"
+  },
+  {
+   "year": 1869,
+   "text": "Designed by landscape architect Édouard Keilig, the city park finally opened its gates.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "environment"
+  },
+  {
+   "year": 1872,
+   "text": "The historic Stock Exchange in Antwerp was rebuilt after its original construction.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1933,
+   "text": "A heritage library building designed by Emiel Van Averbeke was opened.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "German military forces occupied the city of Antwerp during the war.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "The British 11th Armoured Division successfully liberated the city from occupation.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1956,
+   "text": "A Ten-Year Plan began expanding and modernizing the port infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1988,
+   "text": "The Port of Nagoya, Japan became twinned or sister city to Antwerp.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "A new museum was founded to collect, conserve and exhibit Belgian fashion.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "The district was the site of the massive Antwerp diamond heist.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The Red Star Line Museum opened its doors to display immigrant history.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "The Globalization and World Cities Research Network rated Antwerp as a Global City.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "The city's central Groenplaats proudly hosted the official FIBA 3x3 World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "Borsbeek officially became a designated district of the city of Antwerp.",
+   "url": "https://en.wikipedia.org/wiki/Antwerp",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

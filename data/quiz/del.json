@@ -1,0 +1,130 @@
+{
+ "id": "del",
+ "town": "Delhi",
+ "source": "https://en.wikipedia.org/wiki/Delhi",
+ "pool": [
+  {
+   "year": 1052,
+   "text": "Tomara Rajput King Anang Pal built Lal Kot and several temples.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1192,
+   "text": "Prithviraj Chauhan was defeated by Muhammad Ghori in the second battle of Tarain.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1206,
+   "text": "Qutb-ud-din assumed control of Ghori's Indian possessions and laid the foundation.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1290,
+   "text": "The Mamluk Sultanate was overthrown by Jalal ud din Firuz Khalji.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1398,
+   "text": "Timur captured and sacked Delhi, massacring one hundred thousand captive civilians.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1526,
+   "text": "Babur invaded India and defeated the last Lodhi sultan.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1928,
+   "text": "The Delhi Flying Club was established with two de Havilland Moth aircraft.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1931,
+   "text": "The new capital of New Delhi was officially inaugurated.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "New Delhi was officially declared the capital of the Union of India.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "civic"
+  },
+  {
+   "year": 1951,
+   "text": "Delhi hosted the inaugural Asian Games.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "Delhi became a union territory following the States Reorganisation Act.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "Delhi was the primary site in the nationwide anti-Sikh pogroms.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1986,
+   "text": "Lotus Temple was completed as a Baháʼí House of Worship.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "Delhi became the National Capital Territory.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "The CSE started a public interest litigation in the Supreme Court.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "environment"
+  },
+  {
+   "year": 2001,
+   "text": "The Parliament of India building in New Delhi was attacked by militants.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2001,
+   "text": "Migration and natural growth made Delhi one of the fastest growing cities.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "Delhi won an award for its efforts to curb air pollution.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "environment"
+  },
+  {
+   "year": 2006,
+   "text": "FM radio gained popularity following the inauguration of several new stations.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Terminal 3 was constructed to handle additional millions of passengers.",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

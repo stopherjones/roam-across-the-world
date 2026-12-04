@@ -1,0 +1,106 @@
+{
+ "id": "pgn",
+ "town": "Perpignan",
+ "source": "https://en.wikipedia.org/wiki/Perpignan",
+ "pool": [
+  {
+   "year": 1172,
+   "text": "Count Girard II bequeathed his lands to the Counts of Barcelona in Perpignan.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1197,
+   "text": "Perpignan acquired the institutions of a partly self-governing commune.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "civic"
+  },
+  {
+   "year": 1276,
+   "text": "Perpignan became the capital of the mainland territories for the new state.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1285,
+   "text": "King Philippe III of France died in Perpignan during his return.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1318,
+   "text": "The Hôtel de Ville or City Hall dates back to this year.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "civic"
+  },
+  {
+   "year": 1344,
+   "text": "Peter IV of Aragon annexed the Kingdom of Majorca in Perpignan.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1463,
+   "text": "Louis XI attacked and occupied Perpignan during this year.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1642,
+   "text": "Perpignan was besieged and captured by the French during the Thirty Years' War.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1892,
+   "text": "Floods occurred in Perpignan when the Têt destroyed 39 houses.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "environment"
+  },
+  {
+   "year": 1904,
+   "text": "The walls surrounding Perpignan designed by Vauban were razed for urban development.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "civic"
+  },
+  {
+   "year": 1907,
+   "text": "Perpignan was a seat of agitation by southern wine quality producers.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1963,
+   "text": "Salvador Dalí visited Perpignan and declared its railway station the universe center.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The free three-day Guitares au Palais has been held each year in Perpignan.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Perpignan officially became the Capital of Catalan Culture in this year.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Indoor markets were opened in Perpignan, being privately owned and costing €1.5 million.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Louis Aliot of the National Rally was elected mayor of Perpignan.",
+   "url": "https://en.wikipedia.org/wiki/Perpignan",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

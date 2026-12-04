@@ -1,0 +1,130 @@
+{
+ "id": "tna",
+ "town": "Jinan",
+ "source": "https://en.wikipedia.org/wiki/Jinan",
+ "pool": [
+  {
+   "year": 1852,
+   "text": "The Ji River disappeared when the Yellow River changed its course northwards.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "environment"
+  },
+  {
+   "year": 1904,
+   "text": "The Jiaoji railway was completed, opening Jinan to foreign trade.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1912,
+   "text": "The north-south Jinpu railway from Tianjin to Pukou was completed in Jinan.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1928,
+   "text": "Clashes developed between Japanese troops stationed in Jinan and Kuomintang troops.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1928,
+   "text": "The Neolithic Longshan culture was first discovered at Chengziya to the east of Jinan.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "Japanese forces withdrew from Jinan back to their garrison in Qingdao.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1931,
+   "text": "About 2,000 Japanese lived in Jinan, involved partly in the opium trade.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "Japanese troops from the 10th Division entered Jinan during the Second Sino-Japanese War.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "Units of the People's Liberation Army took Jinan during the Battle of Jinan.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1966,
+   "text": "Earthquakes from the Xingtai earthquake sequence damaged houses in Jinan.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "environment"
+  },
+  {
+   "year": 1966,
+   "text": "The Cultural Revolution started in Jinan with a local newspaper article.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "culture"
+  },
+  {
+   "year": 1967,
+   "text": "Fighting erupted in front of the provincial government during the May 7th Incident.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1967,
+   "text": "The tallest statue of Mao Zedong in Shandong province was erected on a campus.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "Large public protests were staged by people protesting the occupation of Zhenbao Island.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "civic"
+  },
+  {
+   "year": 1976,
+   "text": "Mao's death was mourned by people at an official service in 1 August Square.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "The Jinan High-tech Industrial Development zone was founded as one of the first.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Jinan achieved a total economic output of 256.3 billion yuan according to statistical data.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Jinan achieved a GDP of 301.7 billion yuan, ranking sixth among provincial capitals.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "Jinan's GDP reached 335.0 billion yuan, representing an increase over the previous year.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "Jinan hosted the 11th All China Games during the month of October.",
+   "url": "https://en.wikipedia.org/wiki/Jinan",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

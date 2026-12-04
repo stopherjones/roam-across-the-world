@@ -1,0 +1,130 @@
+{
+ "id": "hkg",
+ "town": "Hong Kong",
+ "source": "https://en.wikipedia.org/wiki/Hong_Kong",
+ "pool": [
+  {
+   "year": 1780,
+   "text": "The name of the territory was first romanised as He-Ong-Kong.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1841,
+   "text": "British forces began controlling Hong Kong shortly after the signing of the convention.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1841,
+   "text": "Cricket in Hong Kong has been played since at least this year.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1842,
+   "text": "Hong Kong Island was formally ceded in perpetuity to the United Kingdom.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1860,
+   "text": "The colony of Hong Kong expanded to the Kowloon Peninsula.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1866,
+   "text": "The national cricket team has been active since this particular year.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1926,
+   "text": "The government officially adopted the two-word name Hongkong.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "The Badminton Association of Hong Kong, China, was established.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1941,
+   "text": "The Imperial Japanese Army attacked Hong Kong during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "The British resumed control of Hong Kong after Japanese occupation.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1953,
+   "text": "The Hong Kong Rugby Football Union was founded during this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1954,
+   "text": "The A1 Division Championship has served as the city's top-tier amateur league.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "Hong Kong hosted the first AFC Asian Cup and won third place.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "The Chinese University of Hong Kong was established to teach using Chinese.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Pro-PRC protestors clashed with the British colonial government.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1969,
+   "text": "The Hong Kong Cricket Association was granted associate membership by the ICC.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "Bruce Lee's The Way of the Dragon was released outside Hong Kong.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "Diplomatic negotiations resulted in the Sino-British Joint Declaration.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2003,
+   "text": "An archaeological investigation took place in Wong Tei Tung in Sai Kung Peninsula.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "environment"
+  },
+  {
+   "year": 2009,
+   "text": "Betting on horse races generated an average US$12.7 million in gambling turnover.",
+   "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

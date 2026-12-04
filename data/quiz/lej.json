@@ -1,0 +1,130 @@
+{
+ "id": "lej",
+ "town": "Leipzig",
+ "source": "https://en.wikipedia.org/wiki/Leipzig",
+ "pool": [
+  {
+   "year": 1409,
+   "text": "Leipzig University was founded as one of Europe's oldest universities.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1650,
+   "text": "The Einkommende Zeitungen were first published in the city.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1813,
+   "text": "The composer Richard Wagner was born in Leipzig in the Brühl.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1828,
+   "text": "Reclam was founded as one of the large publishing houses.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1839,
+   "text": "The Leipzig-Dresden railway line went into operation as the first German long-distance railway.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1843,
+   "text": "Felix Mendelssohn established Germany's first musical conservatoire in the city.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "Carl Friedrich Goerdeler was elected mayor of Leipzig.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1937,
+   "text": "The Nazi government awarded the city the epithet Reichsmessestadt Leipzig.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "civic"
+  },
+  {
+   "year": 1938,
+   "text": "Leipzig Synagogue was destroyed by the Nazis.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "Felix Mendelssohn Bartholdy College of Music and Theatre was closed due to World War II.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1945,
+   "text": "Carl Friedrich Goerdeler was later executed by the Nazis.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "The Bach-Archiv Leipzig was founded in Leipzig by Werner Neumann.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1955,
+   "text": "The German Institute for Literature was founded under a specific name.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1968,
+   "text": "Paul's Church was destroyed by the Communist government.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1989,
+   "text": "Leipzig was dubbed a Hero City by the Soviet Union title equivalent.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "Leipzig has been divided administratively into ten Stadtbezirke boroughs.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "The Leipzig University of Applied Sciences was founded, merging several older schools.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The institute was refounded with new teachers after its closure.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Bio City Leipzig was established as a biotechnology business incubator.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "A former open-pit coal mine was developed as a tourist area.",
+   "url": "https://en.wikipedia.org/wiki/Leipzig",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

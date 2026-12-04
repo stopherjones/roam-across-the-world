@@ -1,0 +1,130 @@
+{
+ "id": "dbv",
+ "town": "Dubrovnik",
+ "source": "https://en.wikipedia.org/wiki/Dubrovnik",
+ "pool": [
+  {
+   "year": 1419,
+   "text": "Bonino of Milano replaced the first Roland with a Gothic statue",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "culture"
+  },
+  {
+   "year": 1667,
+   "text": "Devastating earthquake almost destroyed entire city",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1806,
+   "text": "French forces occupied the neutral Republic of Ragusa",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1808,
+   "text": "Marshal Marmont abolished the Republic of Ragusa",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1815,
+   "text": "Former Dubrovnik noble assembly met for the last time",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "civic"
+  },
+  {
+   "year": 1901,
+   "text": "Narrow-gauge railway opened connecting Dubrovnik with Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "Dubrovnik became part of Zeta Banovina after Yugoslavia divided into banovinas",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "civic"
+  },
+  {
+   "year": 1929,
+   "text": "George Bernard Shaw visited Dubrovnik and praised it",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Dubrovnik incorporated into newly created Banovina of Croatia",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "Dubrovnik Summer Festival founded",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "culture"
+  },
+  {
+   "year": 1965,
+   "text": "Adriatic Highway opened, boosting tourist development",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1969,
+   "text": "Dubrovnik Cable Car was first constructed",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "civic"
+  },
+  {
+   "year": 1970,
+   "text": "Dubrovnik tram system ceased operation",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "Narrow‑gauge railway connection to Mostar and Sarajevo ended",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1979,
+   "text": "Old City of Dubrovnik inscribed as UNESCO World Heritage Site",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Dubrovnik besieged by Yugoslav People's Army for seven months",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "Cable car severely damaged during the Siege of Dubrovnik",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "Kathy Wilkes named by Dubrovnik City Council",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "Kathy Wilkes term ended",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "City took steps to reduce excessive tourist numbers in Old Town",
+   "url": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

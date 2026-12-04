@@ -1,0 +1,100 @@
+{
+ "id": "yei",
+ "town": "Bursa",
+ "source": "https://en.wikipedia.org/wiki/Bursa",
+ "pool": [
+  {
+   "year": 1326,
+   "text": "Bursa became the capital city of the early Ottoman Empire following its capture.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1402,
+   "text": "Muhammad Sultan Mirza had Bursa pillaged and burned after the defeat of Bayezid.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1403,
+   "text": "Mehmed Çelebi annexed Bursa in the aftermath of the Battle of Ulubad.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1492,
+   "text": "Sephardic Jews arrived in the city after the expulsion from Spain.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "culture"
+  },
+  {
+   "year": 1827,
+   "text": "Bursa was set as the capital of Hüdavendigâr Eyalet.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "civic"
+  },
+  {
+   "year": 1888,
+   "text": "An Armenian co-founded the Bursa Sericulture Institute to provide formal silk cultivation instruction.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1892,
+   "text": "Ottoman records listed 7,541 Armenians among the inhabitants of Bursa.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "civic"
+  },
+  {
+   "year": 1913,
+   "text": "The artifact is currently reserved in the British Museum.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "culture"
+  },
+  {
+   "year": 1915,
+   "text": "Deportations of Bursa's Armenians began during this turbulent historical period.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1920,
+   "text": "Greek troops of Asia Minor captured Bursa in the Greek Summer Offensive.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1922,
+   "text": "The Turkish Nationalist Army recaptured Bursa during the Great Offensive.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1923,
+   "text": "Alliance Israélite Universelle modern school closed during the secularization program.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "culture"
+  },
+  {
+   "year": 2021,
+   "text": "There are sixty Jews left in Bursa along with active communal sites.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Mustafa Bozbey was elected mayor from the main opposition Republican People's Party.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2025,
+   "text": "The province has an estimated population of over three million inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Bursa",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

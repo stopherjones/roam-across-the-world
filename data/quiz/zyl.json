@@ -1,0 +1,100 @@
+{
+ "id": "zyl",
+ "town": "Sylhet",
+ "source": "https://en.wikipedia.org/wiki/Sylhet",
+ "pool": [
+  {
+   "year": 1303,
+   "text": "Shamsuddin Firoz Shah conquered Sylhet by defeating Gour Govinda in this year.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1867,
+   "text": "The Sylhet municipal board was established to manage local governance.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "civic"
+  },
+  {
+   "year": 1897,
+   "text": "An earthquake demolished the town before a new European model town was built.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "environment"
+  },
+  {
+   "year": 1947,
+   "text": "Sylhet became part of East Pakistan following a referendum and partition.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "St Albans district council supported a housing project to establish friendship links.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The government declared Sylhet as the sixth divisional headquarters of the country.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "The municipality was upgraded into the Sylhet City Corporation.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "civic"
+  },
+  {
+   "year": 2002,
+   "text": "Osmani International Airport received its very first international arrival from Kuwait.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "The municipality board was upgraded to a City Corporation with twenty-seven wards.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Work began to upgrade the airport to international standards with new terminal buildings.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "Sylhet was officially made a metropolitan city under local governance acts.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "The first direct international flight from Dubai landed at the local airport.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Sylhet Medical University was established in the city to maintain medical educational standards.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "Work began on a new international passenger terminal building and cargo infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2021,
+   "text": "A gazette notification was issued to expand the area of the City Corporation.",
+   "url": "https://en.wikipedia.org/wiki/Sylhet",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

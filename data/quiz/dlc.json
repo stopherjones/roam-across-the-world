@@ -1,0 +1,130 @@
+{
+ "id": "dlc",
+ "town": "Dalian",
+ "source": "https://en.wikipedia.org/wiki/Dalian",
+ "pool": [
+  {
+   "year": 1898,
+   "text": "Russia coerced a lease of the area from the Qing dynasty.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Dalian Catholic Church was built in downtown Dalian west of the railway station.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "culture"
+  },
+  {
+   "year": 1932,
+   "text": "Japan leased the area from Manchukuo after establishing that puppet state.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "The USSR returned Dalian to Chinese administration without any compensation.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "A harbor for oil tankers was completed at the oil pipeline terminus.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1981,
+   "text": "The Chinese State Council renamed the city from Lüda back to Dalian.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "The Chinese Government designated the city a Special Economic Zone.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1987,
+   "text": "The first marathon was held making it one of the oldest races.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "Dalian Commodity Exchange was founded as Northeast China futures exchange.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "Xinghai Square was built at the centennial of the City of Dalian.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "The United Nations Environment Programme awarded the Dalian Municipal Government.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "environment"
+  },
+  {
+   "year": 2005,
+   "text": "Dalian expanded the international airport with direct flights to major cities.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "China Daily named Dalian China most livable city.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Intel announced plans to build a semiconductor fabrication facility in Dalian.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "About 1,000 people protested and blocked traffic as a response.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The Dalian PX protest occurred in August.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Dalian ranked 82nd in the Global City Competitiveness Index.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "The city GDP registered a 5.8 percent increase reaching the sum.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Dalian ranked 48th in the Global Financial Centres Index.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "Forty-nine nests were built for the black-faced spoonbill on islands.",
+   "url": "https://en.wikipedia.org/wiki/Dalian",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

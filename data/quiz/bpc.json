@@ -1,0 +1,70 @@
+{
+ "id": "bpc",
+ "town": "Bamenda",
+ "source": "https://en.wikipedia.org/wiki/Bamenda",
+ "pool": [
+  {
+   "year": 1884,
+   "text": "Germany claimed the territory as a protectorate, establishing administrative control over the area.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1916,
+   "text": "British and French forces drove the Germans out of the territory during the First World War.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1919,
+   "text": "The administration of the Northwest Region and Bamenda became solely British.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1961,
+   "text": "Southern Cameroons, including Bamenda, officially joined the Federal Republic of Cameroon.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "A group of Bamenda elites launched a political party in Ntarikon Bamenda despite police presence.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The SCNC was born in Bamenda following the issuance of the Bamenda Declaration.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Bamenda III was created and headquartered in the Nkwen area.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "Protests started in the city in reaction to the appointment of French-speaking judges.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2017,
+   "text": "The ongoing Anglophone crisis started as a continuation of protests and heavily impacted Bamenda.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2020,
+   "text": "Cameroon launched Operation Bamenda Clean to expel separatist militias from the city.",
+   "url": "https://en.wikipedia.org/wiki/Bamenda",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

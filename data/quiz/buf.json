@@ -1,0 +1,76 @@
+{
+ "id": "buffalo",
+ "town": "buffalo",
+ "source": "https://en.wikipedia.org/wiki/Buffalo",
+ "pool": [
+  {
+   "year": 1885,
+   "text": "Ted Buffalo, a Native American football player, was born in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "civic"
+  },
+  {
+   "year": 1912,
+   "text": "Buffalo Electric Vehicle Company operated as an American car company starting in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1913,
+   "text": "The Buffalo nickel copper-nickel coin began being minted in this exact year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1950,
+   "text": "Osaka Kintetsu Buffaloes operated as a Japanese baseball team starting in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "civic"
+  },
+  {
+   "year": 1951,
+   "text": "Norton Buffalo was an American singer-songwriter and musician born in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "Calgary Buffaloes played as an Alberta Junior Hockey League team beginning this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "civic"
+  },
+  {
+   "year": 1965,
+   "text": "de Havilland Canada DHC-5 Buffalo was a Canadian turboprop aircraft manufactured during this period.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1966,
+   "text": "Calgary Buffaloes played as a Western Canada Junior Hockey League team in this period.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "Black Buffalo, a Japanese professional wrestler, was born in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Orix Buffaloes is a Japanese baseball team established starting in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "American Buffalo bullion coin was introduced for collectors and investors in this year.",
+   "url": "https://en.wikipedia.org/wiki/Buffalo",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

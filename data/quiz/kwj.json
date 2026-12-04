@@ -1,0 +1,94 @@
+{
+ "id": "kwj",
+ "town": "Gwangju",
+ "source": "https://en.wikipedia.org/wiki/Gwangju",
+ "pool": [
+  {
+   "year": 1392,
+   "text": "Traditional houses here estimated as having been built during the first year of Joseon period.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "culture"
+  },
+  {
+   "year": 1929,
+   "text": "A confrontation between Korean and Japanese students at Naju Station became the immediate catalyst.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "The construction of a designated industrial zone encouraged growth in the automobile industry.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1980,
+   "text": "Peaceful demonstrations took place in Gwangju against Chun Doo-hwan, leader of military coup.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1986,
+   "text": "Gwangju separated from South Jeolla Province to become a Directly Governed City.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "civic"
+  },
+  {
+   "year": 1987,
+   "text": "After civilian rule was reinstated, a national cemetery was established to honor victims.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "Gwangju became a Metropolitan City after separating from South Jeolla Province previously.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "The fair or event was first launched in this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "Gwangju World Cup Stadium was one of the venues used for the World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "The annual Asian pop music festival was held at the Gwangju World Cup Stadium.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "The International Design Alliance appointed Gwangju as the host destination of the congress.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Gwangju served as the venue for the Summer Universiade games.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "Han Kang became the winner of the prestigious Nobel Prize in Literature.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "culture"
+  },
+  {
+   "year": 2026,
+   "text": "The city was merged with South Jeolla Province into a new provincial-level city.",
+   "url": "https://en.wikipedia.org/wiki/Gwangju",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

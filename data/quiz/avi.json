@@ -1,0 +1,130 @@
+{
+ "id": "avi",
+ "town": "Avignon",
+ "source": "https://en.wikipedia.org/wiki/Avignon",
+ "pool": [
+  {
+   "year": 1303,
+   "text": "Pope Boniface VIII formally constituted the medieval University of Avignon in a Bull.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "culture"
+  },
+  {
+   "year": 1316,
+   "text": "John XXII began the construction of the palace, continued through the century.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1348,
+   "text": "Pope Clement VI bought the town from Joanna I of Naples during the Avignon Papacy.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1610,
+   "text": "The papal mint was built and later became a music-school.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "civic"
+  },
+  {
+   "year": 1765,
+   "text": "Jean Althen introduced the culture of the madder plant to the local area.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1775,
+   "text": "The Crillon Canal was dug to irrigate the territories of Montfavet, Pontet, and Vedène.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "environment"
+  },
+  {
+   "year": 1791,
+   "text": "Papal control persisted until the French Revolution when it became part of France.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1799,
+   "text": "The Hotel d'Europe opened and became one of the oldest hotels in France.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1947,
+   "text": "The Festival d'Avignon was founded, comprising traditional theatrical events and other arts.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "culture"
+  },
+  {
+   "year": 1976,
+   "text": "The Musée du Petit Palais opened at the end of the square overlooked by the Palais des Papes.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "A harbor master began managing all river traffic connected to the city's river operations.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1994,
+   "text": "River tourism began in the area with the introduction of three river boat-hotels.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1995,
+   "text": "UNESCO listed the city as a World Heritage Site due to its architectural and cultural importance.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "The Gare d'Avignon TGV was opened in the Courtine district south of the city.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "Floods struck the area, showing that high water events have never really stopped.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "The commune of Les Angles in Gard ceded 13 hectares to Avignon.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "The public transport operator introduced a bicycle sharing system called the Vélopop'.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The Palais des Papes became the most visited tourist attraction with 572,972 paying visitors.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The two railway stations were connected by a link line known as the Virgule.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "The Avignon tramway began operation, bringing a tram system back to the city.",
+   "url": "https://en.wikipedia.org/wiki/Avignon",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

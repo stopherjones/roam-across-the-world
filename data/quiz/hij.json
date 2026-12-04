@@ -1,0 +1,130 @@
+{
+ "id": "hij",
+ "town": "Hiroshima",
+ "source": "https://en.wikipedia.org/wiki/Hiroshima",
+ "pool": [
+  {
+   "year": 1589,
+   "text": "Hiroshima founded as a castle town on the Ōta River delta.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1593,
+   "text": "Mōri Terumoto moved into the newly built Hiroshima Castle.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1619,
+   "text": "Hiroshima came under the rule of the Asano clan.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1868,
+   "text": "Hiroshima rapidly transformed into a major urban and industrial hub after the Meiji Restoration.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1889,
+   "text": "Hiroshima officially gained city status.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1894,
+   "text": "San'yō Railway was extended to Hiroshima, linking it to the harbor.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1945,
+   "text": "Hiroshima struck by the Makurazaki Typhoon (Typhoon Ida).",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "environment"
+  },
+  {
+   "year": 1946,
+   "text": "John Hersey's \"Hiroshima\" published in The New Yorker on August 31.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 1949,
+   "text": "Design selected for Hiroshima Peace Memorial Park.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1949,
+   "text": "Hiroshima proclaimed a City of Peace by the Japanese parliament.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1949,
+   "text": "Hiroshima University established as part of national university restructuring.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "Hiroshima Peace Memorial Museum opened in the Peace Park.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "Historic Hiroshima Castle rebuilt after wartime destruction.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "Professional symphony orchestra began performing at Wel City Hiroshima.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 1966,
+   "text": "Peace Pagoda constructed by Nipponzan‑Myōhōji in Hiroshima.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 1968,
+   "text": "Hiroshima Prefectural Art Museum opened near Shukkei‑en gardens.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "Hiroshima University relocated to a larger campus in Higashihiroshima.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "civic"
+  },
+  {
+   "year": 1978,
+   "text": "Hiroshima Museum of Art, featuring French Renaissance works, opened.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Greater Hiroshima GDP reached US$61.3 billion.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "President Barack Obama visited Hiroshima, the first sitting U.S. president to do so.",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

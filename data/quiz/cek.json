@@ -1,0 +1,76 @@
+{
+ "id": "cek",
+ "town": "Chelyabinsk",
+ "source": "https://en.wikipedia.org/wiki/Chelyabinsk",
+ "pool": [
+  {
+   "year": 1736,
+   "text": "Colonel Alexey Tevkelev founded the fortress of Chelyaba to protect surrounding trade routes.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1774,
+   "text": "During Pugachev's Rebellion, the Chelyabinsk fortress withstood a siege by the rebel forces.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1892,
+   "text": "The Samara-Zlatoust Railway was completed, connecting Chelyabinsk with Moscow and European Russia.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1913,
+   "text": "The Chelyabinsk Regional Museum was founded and holds about 300,000 exhibits today.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "The Chelyabinsk Tractor Plant was built, advancing the industrial capabilities of the city.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1980,
+   "text": "Molnija watches were given as gifts to participants of the Moscow Olympic Games.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "The Gorky shopping center was built with an area of 55,000 square metres.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The Rodnik shopping center was built with a large area of 135,000 square metres.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "A superbolide meteor descended over the Ural Mountains, exploding at a high altitude.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "environment"
+  },
+  {
+   "year": 2014,
+   "text": "Chelyabinsk's seven city districts were granted civil status by the local authorities.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Chelyabinsk made an appearance in Family Guy as Season 21, Episode 19.",
+   "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

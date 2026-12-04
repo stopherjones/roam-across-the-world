@@ -1,0 +1,118 @@
+{
+ "id": "xfs",
+ "town": "Foshan",
+ "source": "https://en.wikipedia.org/wiki/Foshan",
+ "pool": [
+  {
+   "year": 1372,
+   "text": "The Foshan Ancestral Temple, a Taoist temple to the Northern God, was rebuilt.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 1391,
+   "text": "A Buddhist monastery that was located nearby was completely destroyed.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 1949,
+   "text": "The Ancestral Temple was converted into the Foshan Municipal Museum after Communists won.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1951,
+   "text": "Foshan left Nanhai County to become a separate county-level city.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "civic"
+  },
+  {
+   "year": 1954,
+   "text": "Foshan was designated as the seat of the prefectural government.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "civic"
+  },
+  {
+   "year": 1973,
+   "text": "Agriculture and consumer industries were permitted to become an export production base.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1983,
+   "text": "Foshan was promoted to a prefecture-level city with its former core becoming Chancheng District.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "The Foshan Hi-Tech Development Zone was officially founded.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "Foshan Fosti played in the eight team top tier division.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Shunde and Nanhai joined the urban core as a full district.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Guangdong Sunray Cave played at Nanhai District Stadium.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Guangdong Sunray Cave moved to the Century Lotus Stadium.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The very first line of FMetro was opened to the public.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "Sunray Cave played the final games of China League One back at Century Lotus Stadium.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "The city hosted The Foshan Open golf event on the European Challenge Tour.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Foshan achieved a ¥0.8 trillion gross domestic product.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "Foshan served as one of the host cities for the FIBA Basketball World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "A Japanese-themed street became a hit with young people unable to travel abroad.",
+   "url": "https://en.wikipedia.org/wiki/Foshan",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

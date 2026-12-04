@@ -1,0 +1,130 @@
+{
+ "id": "ein",
+ "town": "Eindhoven",
+ "source": "https://en.wikipedia.org/wiki/Eindhoven",
+ "pool": [
+  {
+   "year": 1232,
+   "text": "Duke Hendrik I of Brabant granted city rights to Eindhoven.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 1486,
+   "text": "Eindhoven was plundered and burned by troops from Guelders.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1502,
+   "text": "Reconstruction finished with stronger rampart and new castle.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 1543,
+   "text": "Eindhoven fell again due to neglected defence works.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1554,
+   "text": "A big fire destroyed 75% of the houses.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "environment"
+  },
+  {
+   "year": 1583,
+   "text": "Spanish troops captured Eindhoven and demolished city walls.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1942,
+   "text": "RAF first air raid targeted Philips factory, killing 148 civilians.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "Luftwaffe bombing during Operation Market Garden killed 227 civilians.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1992,
+   "text": "Muziekcentrum Frits Philips opened as a concert hall.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Ooievaarsnest neighborhood named best large‑city neighbourhood in the Netherlands.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "environment"
+  },
+  {
+   "year": 2005,
+   "text": "One third of Dutch research spending occurred in/around Eindhoven.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "A50 highway completed, linking Eindhoven to Nijmegen and Zwolle.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "Major renovation of Parktheater finished, expecting 300,000 visitors yearly.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Referendum held to elect a mayor in Eindhoven.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "New research lab for high‑grade packaging materials announced.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Intelligent Community of the Year awarded to Eindhoven.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "Coalition formed between PvdA, D66, SP and GreenLeft.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "John Jorritsma succeeded Rob van Gijzel as mayor.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Jeroen Dijsselbloem succeeded Jorritsma as mayor.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "civic"
+  },
+  {
+   "year": 2026,
+   "text": "Eindhoven named the world’s most relaxing city to live in.",
+   "url": "https://en.wikipedia.org/wiki/Eindhoven",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "xgn",
+ "town": "Granada",
+ "source": "https://en.wikipedia.org/wiki/Granada",
+ "pool": [
+  {
+   "year": 1020,
+   "text": "Zawi ben Ziri became secretary to Habbus ibn Maksan, handling tax collection.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  },
+  {
+   "year": 1066,
+   "text": "Granada massacre ended the Golden Age of Jewish culture.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1090,
+   "text": "Almoravids began ruling Granada.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1166,
+   "text": "Almohads took control of Granada.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1349,
+   "text": "Madrasa al‑Yusufiyya founded, later becoming Palacio de la Madraza.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "culture"
+  },
+  {
+   "year": 1492,
+   "text": "Granada surrendered to the Catholic Monarchs, ending Muslim rule.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1500,
+   "text": "Granada's Town Council received its constitutive charter.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  },
+  {
+   "year": 1531,
+   "text": "University of Granada founded by Charles V on former madrasa site.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  },
+  {
+   "year": 1568,
+   "text": "Second Morisco Rebellion erupted in the Alpujarras.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1830,
+   "text": "Washington Irving lived in Granada and wrote Tales of the Alhambra.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "culture"
+  },
+  {
+   "year": 1936,
+   "text": "Granada sided with Nationalists at the outbreak of the Spanish Civil War.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1994,
+   "text": "UNESCO World Heritage site extended to include the Albaicín district.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "Sierra Nevada Ski Station hosted the FIS Alpine World Ski Championships.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "Construction of the Granada metro light‑rail network began.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "Granada metro service started on 21 September.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Granada exported products worth $1.3 billion.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2021,
+   "text": "Mayor Salvador resigned after losing PP support.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "34,904 residents born abroad represented 14.83 % of Granada's population.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

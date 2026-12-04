@@ -9,10 +9,10 @@
 //   node tools/quiz-build.mjs gva "Geneva" --provider=groq       one town
 //   node tools/quiz-build.mjs --start=0 --count=5                a slice of cities without quiz files
 //   node tools/quiz-build.mjs --retry-errors                    retry all recorded failures (Gemini 503s retry automatically)
+//   node tools/quiz-build.mjs --retry-matching-errors           retry Gemini call and unexpected-token failures only
 //   node tools/quiz-build.mjs --force                            rebuild every city in the game
 //
-// Output: data/quiz/<id>.json (the game reads this) and data/quiz/<id>.rejects.json (what was dropped,
-// why, and how many model calls and tokens the town used), plus data/quiz/build-errors.json for failures.
+// Output: data/quiz/<id>.json (the game reads this) and data/quiz/build-errors.json for failures.
 // A town with fewer than 10 usable events writes no quiz file and is recorded as a failure.
 //
 // Settings you may want to change are in SETTINGS below. Extra options:
@@ -358,6 +358,18 @@ async function selftest() {
     pendingCities(sampleCities, hasQuiz, failures, { retryErrors: true }).eligible.map(c => c.id).join() === "pending,failed,temporary");
   ok("force includes existing quizzes and recorded failures",
     pendingCities(sampleCities, hasQuiz, failures, { force: true }).eligible.length === sampleCities.length);
+  const matchingFailureCities = [
+    { id: "quota" }, { id: "unexpected" }, { id: "insufficient" }
+  ];
+  const matchingFailures = {
+    ...failures,
+    quota: { error: "gemini call failed: 429 quota exceeded" },
+    unexpected: { error: "Unexpected token 'x' in JSON" },
+    insufficient: { error: "Only 3 usable events; at least 10 are required." }
+  };
+  ok("matching-error retry selects only Gemini call and unexpected-token failures",
+    pendingCities([...sampleCities, ...matchingFailureCities], hasQuiz, matchingFailures, { retryMatchingErrors: true })
+      .eligible.map(c => c.id).join() === "temporary,quota,unexpected");
   const text = [
     "Gothenburg was founded in 1621 by King Gustav II Adolf as a trading port.",
     "== History ==",
@@ -430,24 +442,39 @@ function rejectCounts(rejects) {
   }, {});
 }
 
-export function pendingCities(cities, hasQuiz, errors = {}, { force = false, retryErrors = false } = {}) {
+export function pendingCities(cities, hasQuiz, errors = {}, {
+  force = false, retryErrors = false, retryMatchingErrors = false
+} = {}) {
   const candidates = cities.filter(city => force || !hasQuiz(city.id));
   const retryable = candidates.filter(city => isRetryableGemini503(errors[city.id]));
-  const blocked = candidates.filter(city => errors[city.id] && !retryable.includes(city));
-  const eligible = candidates.filter(city => force || retryErrors || !errors[city.id] || retryable.includes(city));
-  return { candidates, blocked, retryable, eligible };
+  const matchingRetryable = candidates.filter(city => isRetryableMatchingError(errors[city.id]));
+  const retryableForMode = retryMatchingErrors ? matchingRetryable : retryable;
+  const blocked = candidates.filter(city => errors[city.id] && !retryableForMode.includes(city));
+  const eligible = candidates.filter(city => force || retryErrors ||
+    (retryMatchingErrors
+      ? matchingRetryable.includes(city)
+      : !errors[city.id] || retryable.includes(city)));
+  return { candidates, blocked, retryable, matchingRetryable, eligible };
 }
 
 function isRetryableGemini503(error) {
   return error?.stats?.provider === "gemini" && /\bgemini call failed:\s*503\b/i.test(error.error || "");
 }
 
-async function processOne({ id, town, country = "", wikiTitle }, { force = false, retryErrors = false, errors = {} } = {}) {
+function isRetryableMatchingError(error) {
+  return typeof error?.error === "string" &&
+    (/^gemini call failed:/i.test(error.error) || /^unexpected token\b/i.test(error.error));
+}
+
+async function processOne({ id, town, country = "", wikiTitle }, {
+  force = false, retryErrors = false, retryMatchingErrors = false, errors = {}
+} = {}) {
   const quizDir = path.join(root, "data", "quiz");
   const outPath = path.join(quizDir, id + ".json");
   if (!force && fs.existsSync(outPath)) { console.log(`${id} (${town}): already exists, skipping`); return; }
-  if (!force && errors[id] && !retryErrors) {
-    console.log(`${id} (${town}): previous failure recorded, skipping (use --retry-errors to retry)`);
+  if (!force && errors[id] && !retryErrors &&
+    !(retryMatchingErrors && isRetryableMatchingError(errors[id]))) {
+    console.log(`${id} (${town}): previous failure recorded, skipping (use --retry-errors or --retry-matching-errors to retry)`);
     return;
   }
 
@@ -476,8 +503,6 @@ async function processOne({ id, town, country = "", wikiTitle }, { force = false
     }
 
     fs.mkdirSync(quizDir, { recursive: true });
-    fs.writeFileSync(path.join(quizDir, id + ".rejects.json"),
-      JSON.stringify({ stats: { ...stats, chunksRead: out.chunksRead, chunksAvailable: out.chunksAvailable }, rejects: out.rejects }, null, 1) + "\n");
     fs.writeFileSync(outPath, JSON.stringify(toGameFile(out, id, town, stats.model), null, 1) + "\n");
     if (errors[id]) {
       delete errors[id];
@@ -508,6 +533,7 @@ if (process.argv.includes("--selftest")) {
 
   const force = args.includes("--force");
   const retryErrors = args.includes("--retry-errors");
+  const retryMatchingErrors = args.includes("--retry-matching-errors");
   const startArg = args.find(a => a.startsWith("--start="));
   const countArg = args.find(a => a.startsWith("--count="));
   const start = startArg ? Math.max(0, parseInt(startArg.split("=")[1], 10) || 0) : 0;
@@ -523,21 +549,25 @@ if (process.argv.includes("--selftest")) {
       allCities,
       id => fs.existsSync(path.join(root, "data", "quiz", id + ".json")),
       errors,
-      { force, retryErrors }
+      { force, retryErrors, retryMatchingErrors }
     );
-    const { candidates, blocked, retryable, eligible } = selection;
+    const { candidates, blocked, retryable, matchingRetryable, eligible } = selection;
     const cities = eligible.slice(start, start + count);
+    const retryCount = retryMatchingErrors ? matchingRetryable.length : retryable.length;
+    const retryDescription = retryMatchingErrors
+      ? "matching recorded failures to retry"
+      : "recorded Gemini 503 failures to retry";
     console.log(`Loaded ${allCities.length} current game cities; ${candidates.length} without quiz files` +
-      `, ${retryable.length} recorded Gemini 503 failures to retry, ${blocked.length} other recorded failures` +
-      `${retryErrors || force ? " (retrying)" : " (skipped)"}.`);
+      `, ${retryCount} ${retryDescription}, ${blocked.length} other recorded failures` +
+      `${retryErrors || retryMatchingErrors || force ? " (retrying)" : " (skipped)"}.`);
     console.log(`Running pending entries [${start}..${start + cities.length - 1}] (${cities.length} cities)\n`);
     for (let i = 0; i < cities.length; i++) {
-      await processOne(cities[i], { force, retryErrors, errors });
+      await processOne(cities[i], { force, retryErrors, retryMatchingErrors, errors });
       if (i < cities.length - 1) await sleep(TOWN_DELAY_MS);
     }
   } else {
     const [id, town = id, wikiTitle = town] = positional;
     const errors = readBuildErrors();
-    await processOne({ id, town, wikiTitle }, { force, retryErrors, errors });
+    await processOne({ id, town, wikiTitle }, { force, retryErrors, retryMatchingErrors, errors });
   }
 }

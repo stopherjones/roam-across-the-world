@@ -1,0 +1,130 @@
+{
+ "id": "goj",
+ "town": "Nizhny Novgorod",
+ "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+ "pool": [
+  {
+   "year": 1221,
+   "text": "Grand prince Yuri II of Vladimir founded the small Russian wooden hillfort.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1350,
+   "text": "The seat of the powerful Suzdal Principality moved to Nizhny Novgorod.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1377,
+   "text": "The Laurentian Codex of the Primary Chronicle was written by local monk Laurentius.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "culture"
+  },
+  {
+   "year": 1781,
+   "text": "The historical coat of arms of Nizhny Novgorod was officially approved.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 1817,
+   "text": "The Makaryev Fair transferred to Nizhny Novgorod and attracted millions of visitors.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1896,
+   "text": "An All-Russia Exhibition was organized at the trade centre of Nizhny Novgorod.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "The Fair was closed, changing the direction of the city economy.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "The city was renamed Gorky in honour of author Maxim Gorky.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "The first section of the Nizhny Novgorod Metro underground rapid transit system launched.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "The original name of Nizhny Novgorod was reinstated ending its closed status.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "An exact copy of the Red Square statue of Minin and Pozharsky was placed.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "The current city coat of arms and flag were adopted.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The Lobachevsky Plaza business centre was built in the centre.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The first high-speed rail Sapsan train to Moscow and Saint Petersburg launched.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "The cableway connecting Nizhny Novgorod and Bor was successfully launched.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "A new airport terminal opened, able to handle around 300 passengers per hour.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Vladimir Putin opened the new 70th Anniversary of Victory Plant.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "A new multimedia exhibition called Russia is My History was opened.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "Nizhny Novgorod served as one of the host cities of the FIFA World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "Nizhny Novgorod was recognized as the best city in Russia in quality of life.",
+   "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

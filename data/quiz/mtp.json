@@ -1,0 +1,130 @@
+{
+ "id": "mtp",
+ "town": "Montpellier",
+ "source": "https://en.wikipedia.org/wiki/Montpellier",
+ "pool": [
+  {
+   "year": 1160,
+   "text": "The law school was founded by Placentinus, a doctor from Bologna University.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1180,
+   "text": "William VIII of Montpellier gave freedom for all to teach medicine.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1200,
+   "text": "The two surviving towers of the city walls were built.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "environment"
+  },
+  {
+   "year": 1204,
+   "text": "Montpellier became a possession of the Kings of Aragon through marriage.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1220,
+   "text": "The University of Montpellier was established as one of the oldest.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1349,
+   "text": "Montpellier was sold to France by James III of Majorca.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1350,
+   "text": "Two letters of King John prove that a faculty of theology existed.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1421,
+   "text": "Martin V granted canonical institution to the faculty of theology.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1432,
+   "text": "Jacques Cœur established himself in the city and it became economic centre.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1536,
+   "text": "The city gained a bishop who moved from Maguelone.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "civic"
+  },
+  {
+   "year": 1593,
+   "text": "The Jardin des plantes de Montpellier was founded as the oldest botanical garden.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "environment"
+  },
+  {
+   "year": 1622,
+   "text": "A truce ended 40 days of bombardment following King Louis XIII besieging the city.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1810,
+   "text": "The faculties of science and of letters were re-established.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1880,
+   "text": "The faculty of law was re-established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "Film screenings of over 200 films have been held annually.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "The festival was founded by Dominique Bagouet and Jean-Paul Montanari.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Montpellier has been divided into seven official neighbourhoods.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Montpellier City Council is based at the completed Hôtel de Ville.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "Montpellier was nominated for Best Emerging Culture City of the Year.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "People live in the city proper and its metropolitan area.",
+   "url": "https://en.wikipedia.org/wiki/Montpellier",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

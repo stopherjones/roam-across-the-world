@@ -1,0 +1,130 @@
+{
+ "id": "lhv",
+ "town": "Le Havre",
+ "source": "https://en.wikipedia.org/wiki/Le_Havre",
+ "pool": [
+  {
+   "year": 1517,
+   "text": "King Francis I founded the city and port.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1793,
+   "text": "The city changed its name to Hâvre de Marat.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1795,
+   "text": "The city changed its name to simply Le Havre.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1852,
+   "text": "Ingouville and parts of Graville-l'Eure and Sanvic were annexed.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1852,
+   "text": "Fanny Loviot departed from Le Havre as an emigrant to San Francisco.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1862,
+   "text": "The Protestant Church of Le Havre was built in the city centre.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "The leisure boat harbour of Le Havre was created.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1934,
+   "text": "Henry Miller located part of the action of Tropic of Cancer in Le Havre.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "Tintin embarks on the vessel City of Lyon in L'Oreille cassée.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "culture"
+  },
+  {
+   "year": 1938,
+   "text": "Le Quai des brumes by Marcel Carné used the port facilities.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The city served as a framework for the novel Un rude hiver.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "culture"
+  },
+  {
+   "year": 1951,
+   "text": "Émile Danoën won the Popular Novel Prize for Une maison soufflée aux vents.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "culture"
+  },
+  {
+   "year": 1953,
+   "text": "The municipality annexed Bleville area.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1953,
+   "text": "The Protestant Church was rebuilt by architects Jacques Lamy and Gérard Dupasquier.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "The municipality annexed all of Sanvic.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "Le Cerveau by Gérard Oury was filmed in the city.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "culture"
+  },
+  {
+   "year": 1971,
+   "text": "Part of Harfleur was annexed to the city.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The National Agency for Urban Renewal signed an agreement.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "Le Havre joined the network of Energy Cities.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "environment"
+  },
+  {
+   "year": 2020,
+   "text": "The city had twenty-six hotels with total rooms.",
+   "url": "https://en.wikipedia.org/wiki/Le_Havre",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

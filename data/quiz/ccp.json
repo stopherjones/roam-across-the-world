@@ -1,0 +1,130 @@
+{
+ "id": "ccp",
+ "town": "Concepcion",
+ "source": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+ "pool": [
+  {
+   "year": 1854,
+   "text": "Concepcion Marino passed away after participating in the Venezuelan independence war.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1857,
+   "text": "Concepcion Arguello passed away after becoming a nun and Nikolai fiancee.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1893,
+   "text": "Concepcion Arenal passed away after working as a Spanish feminist writer.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1901,
+   "text": "Concepcion Bona passed away after acting as a Dominican independence campaigner.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1919,
+   "text": "Concepcion Gimeno de Flaquer passed away after working as a Spanish writer.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "Concepcion Lombardo passed away as the wife of Mexican president Miramon.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1934,
+   "text": "Concepcion Saiz Otero passed away after working as a Spanish feminist educator.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1937,
+   "text": "Concepcion Cabrera de Armida passed away as a Mexican Catholic mystic.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1938,
+   "text": "Concepcion Blasco Oliver passed away after working as a Spanish philanthropist.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Concepcion Aleixandre passed away after serving as a notable Spanish physician.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Concepcion Castaneda Ortiz was born and later became a Mexican politician.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1959,
+   "text": "Concepcion Espejel was born and later served as a Spanish magistrate.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Concepcion Dueso Garces was born and became a Spanish goalball player.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Concepcion Felix passed away after working as a Filipina human rights activist.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "Cesar Concepcion passed away after working as a famous Puerto Rican musician.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "Concepcion Cascajosa was born and became a Spanish communication scholar.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "Concepcion Bellorin was born and later became a Spanish female judoka.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1981,
+   "text": "Concepcion Montaner was born and later became a Spanish long jumper.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "Concepcion Mendizabal Mendoza passed away as a pioneer Mexican civil engineer.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1988,
+   "text": "Bernabe Concepcion was born as a Filipino boxer in the world.",
+   "url": "https://en.wikipedia.org/wiki/Concepci%C3%B3n",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

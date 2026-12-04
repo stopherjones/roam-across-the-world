@@ -1,0 +1,130 @@
+{
+ "id": "hfe",
+ "town": "Hefei",
+ "source": "https://en.wikipedia.org/wiki/Hefei",
+ "pool": [
+  {
+   "year": 1066,
+   "text": "Temple of Lord Bao was built near the tomb of Lord Bao in Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "culture"
+  },
+  {
+   "year": 1077,
+   "text": "Taxes collected from the Luchow Prefecture reached 50315 Guan.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1912,
+   "text": "The city of Hefei was renamed as Hefei County.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1932,
+   "text": "A Chinese company built a railway linking Hefei with Yuxikou and Huainan.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1945,
+   "text": "Hefei was made the capital of Anhui following the Second Sino-Japanese War.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1952,
+   "text": "Hefei was designated the provincial capital of Anhui.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "A cotton mill was opened in Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1970,
+   "text": "The University of Science and Technology of China relocated to Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "culture"
+  },
+  {
+   "year": 1978,
+   "text": "The Chinese Academy of Sciences opened a Hefei branch.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Hefei established a High-Tech Industrial Zone as one of the first Chinese cities.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "Hui Garden was opened to the public in Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Hefei party secretary Sun Jinlong initiated a strategy of industry-based city building.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "The local government spent US$3.5 billion for a controlling ownership stake in BOE Technology.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Hefei invested heavily in iFlytek, a voice-recognition technology firm.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "Hefei Xinqiao International Airport started its operation.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "105 Hospital of the People's Liberation Army hosted the first human trials using CRISPR genome editing.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Metro Line 2 was opened in Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Hefei obtained a 25% stake in NIO to rescue the company from bankruptcy.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "The south part of Metro Line 5 was opened in Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "Metro Line 4 was opened in Hefei.",
+   "url": "https://en.wikipedia.org/wiki/Hefei",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

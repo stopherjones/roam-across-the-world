@@ -1,0 +1,130 @@
+{
+ "id": "sat",
+ "town": "San Antonio",
+ "source": "https://en.wikipedia.org/wiki/San_Antonio",
+ "pool": [
+  {
+   "year": 1906,
+   "text": "The Fairmount Hotel, San Antonio's second oldest hotel, was built.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1922,
+   "text": "The Valero Texas Open professional golf tournament has been held at San Antonio.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1922,
+   "text": "KTSA AM-550 became the first radio station to broadcast in South Texas.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "culture"
+  },
+  {
+   "year": 1925,
+   "text": "Kiddie Park, featuring old-fashioned amusement rides for children, was established.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "culture"
+  },
+  {
+   "year": 1926,
+   "text": "The Roman Catholic Archdiocese of San Antonio was elevated to archdiocese status.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "Chuck McKinley won the men's championship at Wimbledon as a Trinity student.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "culture"
+  },
+  {
+   "year": 1985,
+   "text": "The Fairmount Hotel was placed in its new location over four days.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "San Antonio earned the nickname Drive-By City after recording over 1,200 shootings.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "The city population nearly doubled through population growth and land annexation.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Univision-owned KMYO-FM changed its format from Hispanic-Rhythmic to Spanish Oldies.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Construction on the greenway trails began with multiple designated pathways.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "environment"
+  },
+  {
+   "year": 2008,
+   "text": "AT&T Inc. moved its headquarters to Dallas to better serve customers.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The City of San Antonio agreed to release thousands of acres of land.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "VIA Metropolitan Transit unveiled new buses powered by compressed natural gas technology.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "VIA Metropolitan Transit unveiled new buses that use diesel-electric hybrid technology.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The city council approved a new bike sharing service for the community.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "VIA took delivery of three new electric buses powered by on-board batteries.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Suzhou, China was officially established as a friendship city with San Antonio.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "The approved municipal bike sharing service officially began its active operation.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "San Antonio was designated a UNESCO City of Creativity for Gastronomy.",
+   "url": "https://en.wikipedia.org/wiki/San_Antonio",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

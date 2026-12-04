@@ -1,0 +1,130 @@
+{
+ "id": "nag",
+ "town": "Nagpur",
+ "source": "https://en.wikipedia.org/wiki/Nagpur",
+ "pool": [
+  {
+   "year": 1702,
+   "text": "The Gond king Bakht Buland Shah founded the city.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1853,
+   "text": "The British took control after Raghoji III died without heirs.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1864,
+   "text": "The Municipal Council for Nagpur was established.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1867,
+   "text": "The Great Indian Peninsula Railway spurred development as a trade centre.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1877,
+   "text": "Empress Mills was inaugurated on the day of Queen Victoria's proclamation.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1880,
+   "text": "The tradition of taking out the Marbat processions started.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "culture"
+  },
+  {
+   "year": 1936,
+   "text": "A dedicated bench of the Bombay High Court was established.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1948,
+   "text": "The Army Postal Service centre became operational in the cantonment.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1951,
+   "text": "The Municipal Corporation came into existence in March.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "The regional office of the Reserve Bank of India opened.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1982,
+   "text": "Television broadcasting began with the launch of Doordarshan.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "The city witnessed the violent Gowari stampede during a protest.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "The city completed 300 years of establishment.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The city ranked as the fastest-growing in terms of high-income households.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "Sonegaon Airport was declared an international airport.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The city topped livability, greenery, and health care indices.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "A Green bus project featuring India's first ethanol-powered buses was established.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "environment"
+  },
+  {
+   "year": 2016,
+   "text": "A heat wave program was launched with the National Resources Defense Council.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "environment"
+  },
+  {
+   "year": 2018,
+   "text": "The city was declared open defecation free under Swachh Bharat Mission.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "The annual Orange City Literature festival was hosted.",
+   "url": "https://en.wikipedia.org/wiki/Nagpur",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

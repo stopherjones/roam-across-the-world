@@ -1,0 +1,118 @@
+{
+ "id": "xdg",
+ "town": "Dongguan",
+ "source": "https://en.wikipedia.org/wiki/Dongguan",
+ "pool": [
+  {
+   "year": 1839,
+   "text": "Large quantities of seized opium were destroyed in Humen at the outset.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1985,
+   "text": "Dongguan earned city status after its economy overshadowed the prefectural capital.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "The Guangdong Southern Tigers were established as a professional basketball club.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "A bridge featuring a main span of 888 meters was completed.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "The high tech commerce park opened in the Songshan Lake district.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "The Dongguan Science and Technology Museum opened in December.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "The city announced a planned investment for technology infrastructure improvements.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "The city hosted weightlifting events during the Asian Games at the arena.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "The Brazilian community in Dongguan numbered four thousand people.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "China Central Television aired a special on the sex industry.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Dongguan police launched a crackdown on brothels, massage parlors, and nightclubs.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "The venue has hosted the Sudirman Cup badminton tournament.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Line 2 of the Dongguan Rail Transit opened for operations.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "The G4 Expressway was opened and approached Dongguan.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "The sixteen thousand seat Dongguan Basketball Center was a tournament venue.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "The second Humen Pearl River Bridge opened for traffic.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "The Pearl River Delta built-up area had inhabitants as of the census.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "environment"
+  },
+  {
+   "year": 2025,
+   "text": "Line 1, the only other operational line, opened.",
+   "url": "https://en.wikipedia.org/wiki/Dongguan",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

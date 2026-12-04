@@ -1,0 +1,130 @@
+{
+ "id": "sub",
+ "town": "Surabaya",
+ "source": "https://en.wikipedia.org/wiki/Surabaya",
+ "pool": [
+  {
+   "year": 1045,
+   "text": "Airlangga abdicated his throne creating two Javanese kingdoms including Janggala.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1293,
+   "text": "Raden Wijaya led Majapahit to victory against the Mongol invasion.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1413,
+   "text": "Ma Huan visited Java during the fourth expedition of Zheng He.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "culture"
+  },
+  {
+   "year": 1433,
+   "text": "Ma Huan documented early treasure ship visits in his new book.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "culture"
+  },
+  {
+   "year": 1513,
+   "text": "A Muslim lord held power in Surabaya under Majapahit.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1530,
+   "text": "The lord of Surabaya submitted to the Demak Sultanate rule.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1546,
+   "text": "Surabaya became independent following the death of Sultan Trenggana.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1620,
+   "text": "A VOC article described the region as powerful and rich.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1625,
+   "text": "Sultan Agung captured the Duchy of Surabaya for Mataram.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1743,
+   "text": "The Dutch East India Company took over the weakened city.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1815,
+   "text": "Gereja Kepanjen was built as the first local church.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "culture"
+  },
+  {
+   "year": 1926,
+   "text": "Surabaya was designated capital of the East Java province.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "Japan occupied the city during the Dutch East Indies occupation.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Locals killed Brigadier Aubertin Mallaby near Jembatan Merah.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "Fremantle established a friendship agreement with the city.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The Orthodox Christian Center Surabaya opened its doors.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Bungkul Park received the Asian Townscape Award from the UN.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "environment"
+  },
+  {
+   "year": 2018,
+   "text": "Terrorist attacks bombed three churches and an apartment complex.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2018,
+   "text": "Surabaya won the Lee Kuan Yew City Prize for management.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "environment"
+  },
+  {
+   "year": 2020,
+   "text": "The first confirmed COVID-19 case in East Java occurred.",
+   "url": "https://en.wikipedia.org/wiki/Surabaya",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

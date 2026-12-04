@@ -1,0 +1,130 @@
+{
+ "id": "cgo",
+ "town": "Zhengzhou",
+ "source": "https://en.wikipedia.org/wiki/Zhengzhou",
+ "pool": [
+  {
+   "year": 1903,
+   "text": "The Beijing Hankou Railway arrived at Zhengzhou.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1904,
+   "text": "The main railway station for conventional services, Zhengzhou railway station, opened.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1909,
+   "text": "The first stage of the Longhai Railway gave Zhengzhou an east west link.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1923,
+   "text": "A workers strike began in Zhengzhou and spread along the rail line.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1938,
+   "text": "Nationalist forces breached the dikes at Huayuankou north of Zhengzhou.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1954,
+   "text": "The Henan Provincial Government relocated from Kaifeng to Zhengzhou.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "A water diversion project and pumping station provided irrigation for the surrounding countryside.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "environment"
+  },
+  {
+   "year": 1988,
+   "text": "Zhengzhou High and New Technology Industries Development Zone was established.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1990,
+   "text": "The Zhengzhou Commodity Exchange was approved by the State Council of China.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "Zhengzhou High and New Technology Industries Development Zone was approved by the state Council.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "Li Keqiang became the Communist Party Secretary of Henan province.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Zhengzhou Economic and Technological Development Zone was approved as a state level zone.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "The Zhengzhou Henan Export Processing Zone was established with approval.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "The financial center of Henan province was established by provincial and municipal governments.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Zhengzhou had a total population of over seven million.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "The operations of Zhengzhou Bus Rapid Transit commenced.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Shaolin Monastery and its famed Pagoda Forest were inscribed as a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Greater Zhengzhou was named as one of the 13 emerging megacities in China.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The export processing zone system started operation.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "Zhengzhou was officially named as the eighth National Central City by the central government.",
+   "url": "https://en.wikipedia.org/wiki/Zhengzhou",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

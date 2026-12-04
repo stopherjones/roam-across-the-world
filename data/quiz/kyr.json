@@ -1,0 +1,130 @@
+{
+ "id": "kyr",
+ "town": "Kyrenia",
+ "source": "https://en.wikipedia.org/wiki/Kyrenia",
+ "pool": [
+  {
+   "year": 1191,
+   "text": "Richard I of England conquered Cyprus and sources first mention Kyrenia Castle.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1192,
+   "text": "Richard sold the island first to the Knights Templar and then to Guy of Lusignan.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1229,
+   "text": "Forces took Kyrenia Castle from Frederick II supporters during the civil war.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1489,
+   "text": "Cyprus officially came under the rule of the Venetians.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1505,
+   "text": "A plague originating in Anatolia killed a quarter of the town population.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "environment"
+  },
+  {
+   "year": 1523,
+   "text": "Another plague originating in the Levant struck the town of Kyrenia.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "environment"
+  },
+  {
+   "year": 1540,
+   "text": "Venetians built huge round towers that occupy the corners of Kyrenia.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1571,
+   "text": "The castle and town surrendered to the invading Ottoman army.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1783,
+   "text": "The local church of Chrysopolitissa underwent a notable renovation.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "civic"
+  },
+  {
+   "year": 1878,
+   "text": "Cyprus was ceded to Great Britain as a military base following an agreement.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1932,
+   "text": "The Dome hotel was built as one of the first modern hotels.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "Cyprus officially gained its independence from Great Britain.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1965,
+   "text": "Andreas Kariolou discovered an ancient shipwreck just outside Kyrenia harbour.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "A new port named the Kyrenia Touristic Port was opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "Kyrenia became unofficially twinned with Karşıyaka in Izmir, Turkey.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Kyrenia established an unofficial twinning relationship with Mudanya in Turkey.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "The city had a total of 93 hotels operating within its boundaries.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "A local festival saw massive participation of artists and performers in Kyrenia.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Kyrenia became unofficially twinned with Bucharest Sector 4 in Romania.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "The city hosted the Golden Island International Film Festival for the first time.",
+   "url": "https://en.wikipedia.org/wiki/Kyrenia",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

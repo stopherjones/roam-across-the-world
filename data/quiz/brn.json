@@ -1,0 +1,118 @@
+{
+ "id": "brn",
+ "town": "Bern",
+ "source": "https://en.wikipedia.org/wiki/Bern",
+ "pool": [
+  {
+   "year": 1191,
+   "text": "The medieval city of Bern was founded by the Zähringer ruling family.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1218,
+   "text": "Bern was made a free imperial city after Berthold died without an heir.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "civic"
+  },
+  {
+   "year": 1353,
+   "text": "Bern joined the Swiss Confederacy, becoming one of its early cantons.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1405,
+   "text": "A major blaze destroyed original wooden buildings which were gradually replaced.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "environment"
+  },
+  {
+   "year": 1415,
+   "text": "Bern invaded and conquered Aargau and other smaller territories.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1421,
+   "text": "The Cathedral was started and later became the tallest cathedral in Switzerland.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "culture"
+  },
+  {
+   "year": 1798,
+   "text": "Bern was occupied by French troops during the French Revolutionary Wars.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1848,
+   "text": "A majority of the new Swiss Federal Assembly deputies chose Bern as the Federal City.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "civic"
+  },
+  {
+   "year": 1857,
+   "text": "The Federal Palace was built to house the national government and parliament.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "civic"
+  },
+  {
+   "year": 1894,
+   "text": "The Historical Museum was established outside the Old Town.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "culture"
+  },
+  {
+   "year": 1903,
+   "text": "Albert Einstein lived in a flat at the Kramgasse 49.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "culture"
+  },
+  {
+   "year": 1913,
+   "text": "The Rose Garden was converted into a park from a former cemetery.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "environment"
+  },
+  {
+   "year": 1937,
+   "text": "The Gewerbeschule Bern was constructed outside the historic Old Town.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "The historic old town in the centre of Bern became a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The Rose Garden was officially inaugurated on the first of August.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "environment"
+  },
+  {
+   "year": 2010,
+   "text": "Bern had an unemployment rate of three point three percent.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "The Haus der Religionen was inaugurated in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "The regular election of the City Council was held on November.",
+   "url": "https://en.wikipedia.org/wiki/Bern",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

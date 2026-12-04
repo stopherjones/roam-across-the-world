@@ -1,0 +1,100 @@
+{
+ "id": "xln",
+ "town": "Leon",
+ "source": "https://en.wikipedia.org/wiki/Leon",
+ "pool": [
+  {
+   "year": 1230,
+   "text": "First dissolution of the Kingdom of León after centuries of independence",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1296,
+   "text": "Re‑establishment of the Kingdom of León as an independent state",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1301,
+   "text": "Final end of the Kingdom of León’s independent existence",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1582,
+   "text": "Creation of the Spanish territory New Kingdom of León in Mexico",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "civic"
+  },
+  {
+   "year": 1821,
+   "text": "Dissolution of the New Kingdom of León following Mexican independence",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "civic"
+  },
+  {
+   "year": 1864,
+   "text": "Founding of French stereoscopic view and postcard maker Léon & Lévy",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1912,
+   "text": "Launch of Greek destroyer named Leon during early 20th‑century naval expansion",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1962,
+   "text": "Birth of African‑American actor and singer Leon Robinson",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "Birth of Puerto Rican professional wrestler known as El León",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "Birth of Japanese professional wrestler Leon",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "Birth of Swedish singer Léon, later releasing a self‑titled album",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "Release of thriller film Léon: The Professional directed by Luc Besson",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "German singer Leon represents Germany in the Eurovision Song Contest",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "Swedish singer‑songwriter Léon releases debut album titled Léon",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "American singer Leon Bridges issues new album named Leon",
+   "url": "https://en.wikipedia.org/wiki/Leon",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

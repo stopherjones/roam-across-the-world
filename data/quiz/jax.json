@@ -1,0 +1,130 @@
+{
+ "id": "jax",
+ "town": "Jacksonville",
+ "source": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+ "pool": [
+  {
+   "year": 1866,
+   "text": "Edward Waters University, the oldest college in Jacksonville, was established.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "civic"
+  },
+  {
+   "year": 1873,
+   "text": "Harriet Beecher Stowe published Palmetto Leaves after writing Uncle Tom's Cabin.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 1899,
+   "text": "The poem Lift Ev'ry Voice and Sing became the first success for its writer.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 1901,
+   "text": "Downtown Jacksonville was ravaged by a fire that started from a wood burning cook stove.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "civic"
+  },
+  {
+   "year": 1933,
+   "text": "The annual college football game between the Florida Gators and Georgia Bulldogs began.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "Jacksonville University was founded as a private institution.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "civic"
+  },
+  {
+   "year": 1960,
+   "text": "A white mob attacked civil rights demonstrators in Hemming Park using clubs.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1963,
+   "text": "The Hotel Roosevelt fire killed twenty-two people, creating the highest one-day death toll.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "The city and county governments merged to create the Consolidated City of Jacksonville.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "Jacksonville and Duval County consolidated their governments.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1978,
+   "text": "The first pride parade was held in Jacksonville.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "The toll booths were removed from bridges in Jacksonville.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1990,
+   "text": "The Avenues Mall opened on the Southside at the intersection.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "The Catherine Street Fire Station building was relocated to Metropolitan Park.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "environment"
+  },
+  {
+   "year": 1993,
+   "text": "The city issued a bond to fund urban renewal and revamp downtown neighborhoods.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "Jacksonville was awarded its National Football League franchise, the Jacksonville Jaguars.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "The nu metal band Limp Bizkit formed to achieve national success.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "John Delaney was elected as mayor of the city of Jacksonville.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1999,
+   "text": "The LaVilla Museum opened with a permanent display of African-American history.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "Voters approved the Better Jacksonville Plan, which authorized a half-penny sales tax.",
+   "url": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "mkz",
+ "town": "Malacca",
+ "source": "https://en.wikipedia.org/wiki/Malacca",
+ "pool": [
+  {
+   "year": 1403,
+   "text": "First official Chinese trade envoy led by Admiral Yin Qing arrived",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1405,
+   "text": "Ming court dispatched Admiral Zheng He with stone tablet enfeoffing Western Mountain",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1511,
+   "text": "Portuguese conquered Malacca city under Afonso de Albuquerque",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1511,
+   "text": "Afonso de Albuquerque sailed from Goa to Malacca with 1,200 men",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1545,
+   "text": "Jesuit missionary Francis Xavier visited Malacca",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "culture"
+  },
+  {
+   "year": 1641,
+   "text": "Dutch forces captured Malacca after a protracted siege",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1824,
+   "text": "Malacca transferred to British under Anglo‑Dutch Treaty",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1942,
+   "text": "Malacca placed under Japanese military administration",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "Malacca became part of the Malayan Union after Straits Settlements dissolved",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Chief Minister Tunku Abdul Rahman announced upcoming independence at Padang Pahlawan",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "Malacca became a constituent state of Malaysia",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  },
+  {
+   "year": 1989,
+   "text": "Malacca City declared a historical city",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "Malacca City granted official city status",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Port of Kuala Sungai Linggi gazetted as LIFT‑HUB covering 154 km²",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Historic core of Malacca City inscribed as UNESCO World Heritage Site",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Malacca City listed as UNESCO World Heritage Site alongside George Town",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Malacca attracted over 500,000 medical tourism visitors",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Melaka Monorail suspended operations due to maintenance and contract issues",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Mohd Ali Rustam began serving as Governor of Malacca",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  },
+  {
+   "year": 2023,
+   "text": "Ab Rauf Yusoh appointed Chief Minister of Malacca",
+   "url": "https://en.wikipedia.org/wiki/Malacca",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

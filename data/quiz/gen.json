@@ -1,0 +1,130 @@
+{
+ "id": "gen",
+ "town": "Genoa",
+ "source": "https://en.wikipedia.org/wiki/Genoa",
+ "pool": [
+  {
+   "year": 1404,
+   "text": "Leon Battista Alberti, humanist author, architect, poet and philosopher, was born in Genoa",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "culture"
+  },
+  {
+   "year": 1407,
+   "text": "The Bank of Saint George, the oldest state deposit bank, was founded in Genoa",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1483,
+   "text": "The Monte di Pietà of Genoa, one of the earliest banks, was established",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1566,
+   "text": "Genoa lost the island of Chios to the Ottoman Empire, a severe blow to trade",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1625,
+   "text": "A French‑Savoian army briefly laid siege to Genoa in May",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1684,
+   "text": "French forces bombarded Genoa for supporting Spain during the War of the Reunions",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1742,
+   "text": "Genoa lost its last Mediterranean colony, the fortress of Tabarka, to the Bey of Tunis",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1745,
+   "text": "Genoa declared war on the Kingdom of Sardinia on 26 June",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1768,
+   "text": "The Republic of Genoa ceded Corsica to France under the Treaty of Versailles",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1797,
+   "text": "The Ligurian Republic was proclaimed after the fall of the Genoese Republic",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1967,
+   "text": "Germano Celant coined the term Arte Povera in Genoa",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "culture"
+  },
+  {
+   "year": 1967,
+   "text": "The Ponte Morandi viaduct, designed by Riccardo Morandi, was built",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "environment"
+  },
+  {
+   "year": 1970,
+   "text": "A serious flood caused the Bisagno stream to overflow in Genoa",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "environment"
+  },
+  {
+   "year": 1992,
+   "text": "Genoa celebrated the Columbian Expo marking Columbus's 500th anniversary",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The European Union designated Genoa as a European Capital of Culture",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Old port passenger terminals handled 3.2 million cruise and ferry passengers",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Airport served 1,202,168 passengers, adding international destinations and charter flights",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "Metro line extended to Brignole Station in December",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "The Ponte Morandi bridge collapsed during a torrential downpour, killing 43 people",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "environment"
+  },
+  {
+   "year": 2020,
+   "text": "The Genoa‑Saint George Bridge was inaugurated, replacing the collapsed Morandi viaduct",
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

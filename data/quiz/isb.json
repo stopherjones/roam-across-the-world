@@ -1,0 +1,130 @@
+{
+ "id": "isb",
+ "town": "Rawalpindi",
+ "source": "https://en.wikipedia.org/wiki/Rawalpindi",
+ "pool": [
+  {
+   "year": 1493,
+   "text": "A Gakhar chief founded Rawalpindi, and it remained a small town.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1827,
+   "text": "The Mujahideen victory at Akora Khattak occurred before later events.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1839,
+   "text": "Jews arrived in Rawalpindi from Persia to flee anti-Jewish laws.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "civic"
+  },
+  {
+   "year": 1867,
+   "text": "Rawalpindi was granted municipal status during the British era.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "civic"
+  },
+  {
+   "year": 1883,
+   "text": "A large market was opened in central Rawalpindi by Sardar Sujan Singh.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1897,
+   "text": "A structure was built in the Kabarri Bazaar in Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "Communal riots erupted between Sikh and Muslim communities in Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1926,
+   "text": "Rawalpindi Golf Course was completed by Rawalpindi Golf Club.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "culture"
+  },
+  {
+   "year": 1947,
+   "text": "Members of Hindu and Sikh communities took a procession against a ministry.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1951,
+   "text": "The Rawalpindi conspiracy took place involving leftist army officers.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "Field Marshal Ayub Khan launched his coup d'etat from Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1959,
+   "text": "The city became the interim capital of the country under Ayub Khan.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "civic"
+  },
+  {
+   "year": 1961,
+   "text": "The construction of Pakistan's new capital city led to greater investment.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1973,
+   "text": "Kalyan Das Temple has been used as a school for the blind.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "Zia ul Haq hanged deposed Prime Minister Zulfikar Ali Bhutto in Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1980,
+   "text": "Shia protestors marched to Rawalpindi to protest an Islamization programme.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1987,
+   "text": "A spate of bombings took place in the city killing five people.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "Rawalpindi's Ojhri Camp ammunition depot exploded and killed many.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "The park was opened to the public in Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "environment"
+  },
+  {
+   "year": 1992,
+   "text": "Riots erupted as mobs attacked Hindu temples in Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Rawalpindi",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

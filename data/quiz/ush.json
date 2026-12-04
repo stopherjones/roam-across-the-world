@@ -1,0 +1,124 @@
+{
+ "id": "ush",
+ "town": "Ushuaia",
+ "source": "https://en.wikipedia.org/wiki/Ushuaia",
+ "pool": [
+  {
+   "year": 1833,
+   "text": "The British ship HMS Beagle first reached the channel during its maiden survey voyage.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "environment"
+  },
+  {
+   "year": 1869,
+   "text": "British missionary Waite Hockin Stirling became the first European to live in Ushuaia.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "culture"
+  },
+  {
+   "year": 1870,
+   "text": "More British missionaries arrived to establish a small settlement in the territory.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 1884,
+   "text": "Commodore Augusto Lasserre established the sub-division of Ushuaia as part of the expedition.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1885,
+   "text": "Governor Don Feliz M Paz named Ushuaia as the capital of the territory.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 1893,
+   "text": "The first census was held in Ushuaia, recording a total population of residents.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 1896,
+   "text": "The prison received its first inmates, mainly re-offenders and dangerous prisoners from Buenos Aires.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1904,
+   "text": "The Federal Government of Argentina recognized Ushuaia as the capital.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "President Juan Domingo Perón closed the local prison by executive order.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "The naval base at Ushuaia was active during the conflict.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1996,
+   "text": "A memorial was erected at the Port of Ushuaia for the cruiser ARA General Belgrano.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 1999,
+   "text": "Cerro Castor opened as the southernmost full-fledged ski resort in the world.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Ushuaia began hosting the Biennial of Contemporary Art at the End of the World.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The city opened an outdoor short track and ice hockey Olympic-size ice rink.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Cerro Castor hosted the FIS Freestyle Slopestyle World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "BBC car program Top Gear visited Ushuaia at the conclusion of their special.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "The city hosted the first ice hockey Patagonian Championship with regional teams.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "The summit of Cerro Alarkén served as the finishing line for the BBC program.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "The port of Ushuaia was depicted on a postage stamp released by Correo Argentino.",
+   "url": "https://en.wikipedia.org/wiki/Ushuaia",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "kya",
+ "town": "Konya",
+ "source": "https://en.wikipedia.org/wiki/Konya",
+ "pool": [
+  {
+   "year": 1069,
+   "text": "The Seljuk commander Afshin attacked Iconium but was defeated by Manuel Komnenos.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1071,
+   "text": "Following the Seljuk victory at Manzikert, Roussel de Bailleul revolted at Iconium.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1084,
+   "text": "The city of Iconium was conquered by the Seljuks.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1097,
+   "text": "Iconium was briefly occupied by the army of the First Crusade.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1190,
+   "text": "Frederick Barbarossa occupied Iconium following the Battle of Iconium.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1243,
+   "text": "Iconium served as the second capital of the Seljuk Sultanate of Rum until this year.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1273,
+   "text": "Rumi's followers established the Mevlevi Sufi order of Islam known as Whirling Dervishes.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "culture"
+  },
+  {
+   "year": 1307,
+   "text": "Following the fall of the Anatolian Seljuk Sultanate, Konya became the capital of the Eshrefids.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1322,
+   "text": "The city was captured by the neighbouring Beylik of Karamanoğlu.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1420,
+   "text": "The Beylik of Karamanoğlu fell to the Ottoman Empire.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1453,
+   "text": "Konya was made the provincial capital of the Karaman Eyalet.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 1483,
+   "text": "Konya became the administrative capital of the Karaman Eyalet.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 1830,
+   "text": "The first local administration in Konya was founded.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 1837,
+   "text": "The British traveller William Hamilton visited and found a scene of destruction and decay.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "environment"
+  },
+  {
+   "year": 1989,
+   "text": "The municipality officially became a Metropolitan Municipality.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "A new urban infrastructure project was opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "The infrastructure opened earlier was expanded.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Exports from Konya reached 130 different countries.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Further expansions were made to the local municipal infrastructure.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Construction work officially began on building a Konya Metro.",
+   "url": "https://en.wikipedia.org/wiki/Konya",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

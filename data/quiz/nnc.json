@@ -1,0 +1,94 @@
+{
+ "id": "nnc",
+ "town": "Nancy",
+ "source": "https://en.wikipedia.org/wiki/Nancy",
+ "pool": [
+  {
+   "year": 1774,
+   "text": "British East India Company ship named Nancy entered service",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1775,
+   "text": "American brig Nancy destroyed during Battle of Turtle Gut Inlet",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1794,
+   "text": "British merchant ship Nancy captured by French forces",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1805,
+   "text": "Sloop Nancy wrecked near Jervis Bay",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "environment"
+  },
+  {
+   "year": 1805,
+   "text": "British East India Company ship Nancy captured and destroyed by French",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1908,
+   "text": "British 0‑6‑0T locomotive named Nancy built",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1922,
+   "text": "Film \"Nancy\" released, based on Oliver Twist starring Ivan Berlyn and Sybil Thorndike",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "American comic strip \"Nancy\" debuted with its title character",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "culture"
+  },
+  {
+   "year": 1953,
+   "text": "Experimental nuclear explosion \"Upshot‑Knothole Nancy\" conducted",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1969,
+   "text": "Nancy Sinatra released self‑titled album \"Nancy\"",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "culture"
+  },
+  {
+   "year": 1969,
+   "text": "Nancy Wilson issued her album \"Nancy\"",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "LGBTQ+ podcast titled \"Nancy\" launched",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "American film \"Nancy\" premiered",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "culture"
+  },
+  {
+   "year": 2026,
+   "text": "Nancy Grace Roman Space Telescope launched into orbit",
+   "url": "https://en.wikipedia.org/wiki/Nancy",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

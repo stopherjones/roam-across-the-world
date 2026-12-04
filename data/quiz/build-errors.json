@@ -1,4 +1,18 @@
 {
+ "Aktau": {
+  "town": "Aktau",
+  "country": "",
+  "failedAt": "2026-12-04T09:38:09.779Z",
+  "stage": "event extraction and verification",
+  "error": "Unexpected end of JSON input",
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 1,
+   "promptTokens": 804,
+   "completionTokens": 0
+  }
+ },
  "abz": {
   "town": "Aberdeen",
   "country": "United Kingdom",
@@ -11,6 +25,28 @@
    "calls": 1,
    "promptTokens": 3740,
    "completionTokens": 2517
+  }
+ },
+ "agp": {
+  "town": "Malaga",
+  "country": "Spain",
+  "failedAt": "2026-12-04T09:06:26.056Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 22,
+  "rejectedByStage": {
+   "code check": 22
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 1,
+   "promptTokens": 1984,
+   "completionTokens": 1912
   }
  },
  "akt": {
@@ -125,12 +161,34 @@
    "completionTokens": 0
   }
  },
- "avi": {
-  "town": "Avignon",
-  "country": "France",
-  "failedAt": "2026-12-02T12:11:51.143Z",
+ "aus": {
+  "town": "Austin",
+  "country": "United States",
+  "failedAt": "2026-12-04T09:21:42.093Z",
+  "stage": "event pool",
+  "error": "Only 4 usable events; at least 10 are required.",
+  "poolSize": 4,
+  "minimumPool": 10,
+  "rejected": 1,
+  "rejectedByStage": {
+   "code check": 1
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 2,
+   "promptTokens": 670,
+   "completionTokens": 511
+  }
+ },
+ "avignon": {
+  "town": "avignon",
+  "country": "",
+  "failedAt": "2026-12-04T09:47:31.996Z",
   "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
@@ -153,26 +211,38 @@
    "completionTokens": 0
   }
  },
+ "axum": {
+  "town": "axum",
+  "country": "",
+  "failedAt": "2026-12-04T09:47:53.806Z",
+  "stage": "event extraction and verification",
+  "error": "Unexpected token '豊', \"[\n  豊富なJSON構造...\n]\" is not valid JSON",
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 1,
+   "promptTokens": 1290,
+   "completionTokens": 9
+  }
+ },
  "bda": {
   "town": "Hamilton, Bermuda",
   "country": "Bermuda",
-  "failedAt": "2026-11-25T09:15:08.240Z",
+  "failedAt": "2026-12-04T09:34:52.670Z",
   "stage": "event pool",
-  "error": "Only 8 usable events; at least 10 are required.",
-  "poolSize": 8,
+  "error": "Only 9 usable events; at least 10 are required.",
+  "poolSize": 9,
   "minimumPool": 10,
-  "rejected": 1,
-  "rejectedByStage": {
-   "code check": 1
-  },
+  "rejected": 0,
+  "rejectedByStage": {},
   "chunksRead": 1,
   "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
    "calls": 2,
-   "promptTokens": 1248,
-   "completionTokens": 1221
+   "promptTokens": 1300,
+   "completionTokens": 1285
   }
  },
  "bei": {
@@ -237,20 +307,6 @@
    "calls": 2,
    "promptTokens": 1243,
    "completionTokens": 1024
-  }
- },
- "brg": {
-  "town": "Bruges",
-  "country": "Belgium",
-  "failedAt": "2026-12-02T12:16:32.007Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
   }
  },
  "bst": {
@@ -321,20 +377,6 @@
    "completionTokens": 867
   }
  },
- "ceb": {
-  "town": "Cebu",
-  "country": "Philippines",
-  "failedAt": "2026-11-25T09:30:14.655Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "cln": {
   "town": "Colon",
   "country": "Panama",
@@ -397,20 +439,6 @@
    "completionTokens": 1048
   }
  },
- "cstr": {
-  "town": "Castries",
-  "country": "Saint Lucia",
-  "failedAt": "2026-12-02T12:06:18.781Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "czl": {
   "town": "Constantine",
   "country": "Algeria",
@@ -448,34 +476,6 @@
    "completionTokens": 1037
   }
  },
- "dbv": {
-  "town": "Dubrovnik",
-  "country": "Croatia",
-  "failedAt": "2026-12-02T12:27:34.467Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "del": {
-  "town": "Delhi",
-  "country": "India",
-  "failedAt": "2026-11-26T07:30:22.852Z",
-  "stage": "event extraction and verification",
-  "error": "Unexpected token '(', \"[\n  (\n    {\n  \"... is not valid JSON",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 2,
-   "promptTokens": 4473,
-   "completionTokens": 3350
-  }
- },
  "dir": {
   "town": "Harar",
   "country": "Ethiopia",
@@ -510,20 +510,6 @@
    "completionTokens": 0
   }
  },
- "dnd": {
-  "town": "Dundee",
-  "country": "United Kingdom",
-  "failedAt": "2026-11-26T07:36:18.538Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "dod": {
   "town": "Dodoma",
   "country": "Tanzania",
@@ -541,15 +527,15 @@
  "dre": {
   "town": "Dresden",
   "country": "Germany",
-  "failedAt": "2026-12-02T12:14:54.407Z",
+  "failedAt": "2026-12-04T10:25:51.596Z",
   "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "error": "Expected double-quoted property name in JSON at position 11115 (line 232 column 24)",
   "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 6864,
+   "completionTokens": 6649
   }
  },
  "drw": {
@@ -577,7 +563,7 @@
  "dza": {
   "town": "Mayotte (Dzaoudzi)",
   "country": "Mayotte",
-  "failedAt": "2026-11-25T09:14:55.515Z",
+  "failedAt": "2026-12-04T09:34:42.323Z",
   "stage": "Wikipedia lookup",
   "error": "No Wikipedia article called Mayotte (Dzaoudzi)",
   "stats": {
@@ -588,60 +574,58 @@
    "completionTokens": 0
   }
  },
- "ein": {
-  "town": "Eindhoven",
-  "country": "Netherlands",
-  "failedAt": "2026-12-02T12:18:09.761Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "ewr": {
+  "town": "Newark",
+  "country": "United States",
+  "failedAt": "2026-12-04T09:25:59.058Z",
+  "stage": "event pool",
+  "error": "Only 1 usable events; at least 10 are required.",
+  "poolSize": 1,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 688,
+   "completionTokens": 124
   }
  },
  "fez": {
   "town": "Fez",
   "country": "Morocco",
-  "failedAt": "2026-12-02T12:19:58.595Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:33:07.653Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 1012,
+   "completionTokens": 1182
   }
  },
  "gdn": {
   "town": "Gdansk",
   "country": "Poland",
-  "failedAt": "2026-12-02T12:28:39.738Z",
+  "failedAt": "2026-12-04T10:57:57.276Z",
   "stage": "event extraction and verification",
   "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "gen": {
-  "town": "Genoa",
-  "country": "Italy",
-  "failedAt": "2026-12-02T12:15:27.114Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 1,
+   "promptTokens": 3764,
+   "completionTokens": 1954
   }
  },
  "geo": {
@@ -687,21 +671,23 @@
  "gur": {
   "town": "Guiria",
   "country": "Venezuela",
-  "failedAt": "2026-11-25T09:14:51.590Z",
+  "failedAt": "2026-12-04T09:34:38.311Z",
   "stage": "event pool",
-  "error": "Only 3 usable events; at least 10 are required.",
-  "poolSize": 3,
+  "error": "Only 1 usable events; at least 10 are required.",
+  "poolSize": 1,
   "minimumPool": 10,
-  "rejected": 0,
-  "rejectedByStage": {},
+  "rejected": 2,
+  "rejectedByStage": {
+   "code check": 2
+  },
   "chunksRead": 1,
   "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
    "calls": 2,
-   "promptTokens": 680,
-   "completionTokens": 488
+   "promptTokens": 522,
+   "completionTokens": 373
   }
  },
  "hfx": {
@@ -724,46 +710,46 @@
    "completionTokens": 1
   }
  },
- "hij": {
-  "town": "Hiroshima",
-  "country": "Japan",
-  "failedAt": "2026-12-02T12:21:03.537Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "hkg": {
-  "town": "Hong Kong",
-  "country": "Hong Kong",
-  "failedAt": "2026-11-25T09:46:42.237Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+ "hlz": {
+  "town": "Hamilton",
+  "country": "New Zealand",
+  "failedAt": "2026-12-04T09:27:04.876Z",
+  "stage": "event pool",
+  "error": "Only 3 usable events; at least 10 are required.",
+  "poolSize": 3,
+  "minimumPool": 10,
+  "rejected": 2,
+  "rejectedByStage": {
+   "code check": 2
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
    "calls": 2,
-   "promptTokens": 4737,
-   "completionTokens": 4205
+   "promptTokens": 1633,
+   "completionTokens": 524
   }
  },
  "hui": {
   "town": "Hue",
   "country": "Vietnam",
-  "failedAt": "2026-12-02T12:22:41.586Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:36:29.176Z",
+  "stage": "event pool",
+  "error": "Only 1 usable events; at least 10 are required.",
+  "poolSize": 1,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 570,
+   "completionTokens": 221
   }
  },
  "jos": {
@@ -789,29 +775,21 @@
  "kgs": {
   "town": "Kingstown",
   "country": "Saint Vincent and the Grenadines",
-  "failedAt": "2026-12-02T12:06:56.778Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:12:58.073Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 1,
-   "promptTokens": 429,
-   "completionTokens": 601
-  }
- },
- "khh": {
-  "town": "Kaohsiung",
-  "country": "Taiwan",
-  "failedAt": "2026-11-25T09:48:31.060Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 963,
+   "completionTokens": 919
   }
  },
  "kmn": {
@@ -834,32 +812,18 @@
    "completionTokens": 1015
   }
  },
- "kpg": {
-  "town": "Kupang",
-  "country": "Indonesia",
-  "failedAt": "2026-11-25T09:31:40.882Z",
+ "lgw": {
+  "town": "Brighton",
+  "country": "United Kingdom",
+  "failedAt": "2026-12-04T09:21:19.708Z",
   "stage": "event extraction and verification",
   "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "kyr": {
-  "town": "Kyrenia",
-  "country": "Cyprus",
-  "failedAt": "2026-12-02T12:10:12.703Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 3,
+   "promptTokens": 7292,
+   "completionTokens": 5831
   }
  },
  "lhe": {
@@ -876,52 +840,10 @@
    "completionTokens": 1398
   }
  },
- "lhv": {
-  "town": "Le Havre",
-  "country": "France",
-  "failedAt": "2026-12-02T12:12:23.995Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "lli": {
   "town": "Lalibela",
   "country": "Ethiopia",
   "failedAt": "2026-12-02T12:31:57.861Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "lms": {
-  "town": "Limassol",
-  "country": "Cyprus",
-  "failedAt": "2026-12-02T12:09:07.634Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "lrt": {
-  "town": "Lorient",
-  "country": "France",
-  "failedAt": "2026-12-02T12:14:21.794Z",
   "stage": "event extraction and verification",
   "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
   "stats": {
@@ -1098,20 +1020,6 @@
    "completionTokens": 339
   }
  },
- "mkz": {
-  "town": "Malacca",
-  "country": "Malaysia",
-  "failedAt": "2026-12-02T12:22:09.271Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "mle": {
   "town": "Male",
   "country": "Maldives",
@@ -1130,20 +1038,6 @@
    "calls": 2,
    "promptTokens": 426,
    "completionTokens": 134
-  }
- },
- "mnl": {
-  "town": "Manila",
-  "country": "Philippines",
-  "failedAt": "2026-11-25T09:29:37.324Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 1,
-   "promptTokens": 3505,
-   "completionTokens": 2631
   }
  },
  "mor": {
@@ -1186,18 +1080,46 @@
    "completionTokens": 1152
   }
  },
- "mtp": {
-  "town": "Montpellier",
-  "country": "France",
-  "failedAt": "2026-12-02T12:11:17.860Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "nampula": {
+  "town": "nampula",
+  "country": "",
+  "failedAt": "2026-12-04T09:46:32.202Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 2,
+  "rejectedByStage": {
+   "code check": 2
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 991,
+   "completionTokens": 1137
+  }
+ },
+ "ncl": {
+  "town": "Newcastle",
+  "country": "United Kingdom",
+  "failedAt": "2026-12-04T09:18:52.865Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 1,
+   "promptTokens": 1589,
+   "completionTokens": 1
   }
  },
  "ndi": {
@@ -1220,20 +1142,6 @@
    "calls": 2,
    "promptTokens": 814,
    "completionTokens": 777
-  }
- },
- "nnc": {
-  "town": "Nancy",
-  "country": "France",
-  "failedAt": "2026-12-02T12:13:49.364Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 1,
-   "promptTokens": 882,
-   "completionTokens": 1259
   }
  },
  "noum": {
@@ -1261,7 +1169,7 @@
  "npr": {
   "town": "Napier",
   "country": "New Zealand",
-  "failedAt": "2026-11-25T09:15:17.263Z",
+  "failedAt": "2026-12-04T09:35:07.754Z",
   "stage": "event pool",
   "error": "Only 0 usable events; at least 10 are required.",
   "poolSize": 0,
@@ -1278,18 +1186,69 @@
    "completionTokens": 1
   }
  },
- "nuk": {
-  "town": "Nukus",
-  "country": "Uzbekistan",
-  "failedAt": "2026-11-25T09:16:53.959Z",
-  "stage": "event extraction and verification",
-  "error": "Unexpected token 'S', \"[\n  Soldiering\"... is not valid JSON",
+ "ntl": {
+  "town": "Newcastle",
+  "country": "Australia",
+  "failedAt": "2026-12-04T09:26:55.047Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
    "calls": 1,
-   "promptTokens": 618,
-   "completionTokens": 868
+   "promptTokens": 1589,
+   "completionTokens": 1
+  }
+ },
+ "nuk": {
+  "town": "Nukus",
+  "country": "Uzbekistan",
+  "failedAt": "2026-12-04T10:19:48.214Z",
+  "stage": "event pool",
+  "error": "Only 8 usable events; at least 10 are required.",
+  "poolSize": 8,
+  "minimumPool": 10,
+  "rejected": 2,
+  "rejectedByStage": {
+   "code check": 2
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 1273,
+   "completionTokens": 1359
+  }
+ },
+ "nyu": {
+  "town": "Bagan",
+  "country": "Myanmar",
+  "failedAt": "2026-12-04T09:03:48.588Z",
+  "stage": "event pool",
+  "error": "Only 8 usable events; at least 10 are required.",
+  "poolSize": 8,
+  "minimumPool": 10,
+  "rejected": 3,
+  "rejectedByStage": {
+   "code check": 2,
+   "verification": 1
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 2,
+   "promptTokens": 1734,
+   "completionTokens": 1364
   }
  },
  "orn": {
@@ -1304,6 +1263,28 @@
    "calls": 0,
    "promptTokens": 0,
    "completionTokens": 0
+  }
+ },
+ "pbc": {
+  "town": "Puebla",
+  "country": "Mexico",
+  "failedAt": "2026-12-04T08:58:15.332Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 13,
+  "rejectedByStage": {
+   "code check": 13
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 2,
+   "promptTokens": 3945,
+   "completionTokens": 2037
   }
  },
  "pct": {
@@ -1368,34 +1349,6 @@
    "completionTokens": 439
   }
  },
- "pfo": {
-  "town": "Paphos",
-  "country": "Cyprus",
-  "failedAt": "2026-12-02T12:09:40.114Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "pgn": {
-  "town": "Perpignan",
-  "country": "France",
-  "failedAt": "2026-12-02T12:13:13.625Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 2,
-   "promptTokens": 2697,
-   "completionTokens": 2407
-  }
- },
  "plz": {
   "town": "Gqeberha",
   "country": "South Africa",
@@ -1410,66 +1363,50 @@
    "completionTokens": 0
   }
  },
- "pme": {
-  "town": "Portland, Maine",
-  "country": "United States",
-  "failedAt": "2026-12-02T12:19:26.308Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "pmi": {
+  "town": "Palma",
+  "country": "Spain",
+  "failedAt": "2026-12-04T09:06:34.327Z",
+  "stage": "event pool",
+  "error": "Only 4 usable events; at least 10 are required.",
+  "poolSize": 4,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 1,
-   "promptTokens": 3722,
-   "completionTokens": 2576
+   "calls": 2,
+   "promptTokens": 966,
+   "completionTokens": 467
   }
  },
  "poi": {
   "town": "Potosi",
   "country": "Bolivia",
-  "failedAt": "2026-12-02T12:25:24.112Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:38:49.335Z",
+  "stage": "event pool",
+  "error": "Only 1 usable events; at least 10 are required.",
+  "poolSize": 1,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 712,
+   "completionTokens": 506
   }
  },
  "poz": {
   "town": "Poznan",
   "country": "Poland",
   "failedAt": "2026-12-02T12:29:47.647Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "ppt": {
-  "town": "Pontianak",
-  "country": "Indonesia",
-  "failedAt": "2026-11-25T09:27:37.265Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "pri": {
-  "town": "Pristina",
-  "country": "Kosovo",
-  "failedAt": "2026-12-02T12:10:45.338Z",
   "stage": "event extraction and verification",
   "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
   "stats": {
@@ -1512,6 +1449,26 @@
    "calls": 2,
    "promptTokens": 1346,
    "completionTokens": 1224
+  }
+ },
+ "ric": {
+  "town": "Richmond",
+  "country": "United States",
+  "failedAt": "2026-12-04T09:24:06.092Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 1,
+   "promptTokens": 1233,
+   "completionTokens": 1
   }
  },
  "ror": {
@@ -1557,15 +1514,41 @@
  "rsu": {
   "town": "Roseau",
   "country": "Dominica",
-  "failedAt": "2026-12-02T12:04:27.574Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:11:34.436Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 2,
+   "promptTokens": 897,
+   "completionTokens": 858
+  }
+ },
+ "saf": {
+  "town": "Santa Fe",
+  "country": "United States",
+  "failedAt": "2026-12-04T09:26:04.809Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
    "calls": 1,
-   "promptTokens": 404,
-   "completionTokens": 470
+   "promptTokens": 1002,
+   "completionTokens": 1
   }
  },
  "sbh": {
@@ -1588,32 +1571,44 @@
    "completionTokens": 0
   }
  },
- "sha": {
-  "town": "Shanghai",
-  "country": "China",
-  "failedAt": "2026-11-25T09:37:59.852Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+ "sjc": {
+  "town": "San Jose",
+  "country": "United States",
+  "failedAt": "2026-12-04T09:25:48.805Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
    "calls": 1,
-   "promptTokens": 3746,
-   "completionTokens": 2190
+   "promptTokens": 1665,
+   "completionTokens": 1
   }
  },
  "sjn": {
   "town": "St John's",
   "country": "Antigua and Barbuda",
-  "failedAt": "2026-12-02T12:03:52.389Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:11:23.579Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 1,
+   "promptTokens": 376,
+   "completionTokens": 1
   }
  },
  "sjo": {
@@ -1639,7 +1634,7 @@
  "sju": {
   "town": "San Juan",
   "country": "Puerto Rico",
-  "failedAt": "2026-11-25T09:15:12.923Z",
+  "failedAt": "2026-12-04T09:34:59.828Z",
   "stage": "event pool",
   "error": "Only 0 usable events; at least 10 are required.",
   "poolSize": 0,
@@ -1693,18 +1688,24 @@
    "completionTokens": 1497
   }
  },
- "sre": {
-  "town": "Sucre",
-  "country": "Bolivia",
-  "failedAt": "2026-12-02T12:24:51.880Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "smr": {
+  "town": "Santa Marta",
+  "country": "Colombia",
+  "failedAt": "2026-12-04T08:57:56.204Z",
+  "stage": "event pool",
+  "error": "Only 2 usable events; at least 10 are required.",
+  "poolSize": 2,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 555,
+   "completionTokens": 324
   }
  },
  "ssa": {
@@ -1767,20 +1768,6 @@
    "completionTokens": 1162
   }
  },
- "sub": {
-  "town": "Surabaya",
-  "country": "Indonesia",
-  "failedAt": "2026-11-25T09:24:25.922Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "svc": {
   "town": "Victoria",
   "country": "Seychelles",
@@ -1801,34 +1788,6 @@
    "calls": 2,
    "promptTokens": 3108,
    "completionTokens": 1020
-  }
- },
- "syx": {
-  "town": "Shenyang",
-  "country": "China",
-  "failedAt": "2026-11-25T09:45:10.498Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "szg": {
-  "town": "Salzburg",
-  "country": "Austria",
-  "failedAt": "2026-12-02T12:28:07.083Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
   }
  },
  "tam": {
@@ -1912,18 +1871,66 @@
    "completionTokens": 1292
   }
  },
- "tol": {
-  "town": "Toledo",
-  "country": "Spain",
-  "failedAt": "2026-12-02T12:15:59.473Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "tml": {
+  "town": "Tamale",
+  "country": "Ghana",
+  "failedAt": "2026-12-04T08:55:30.154Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 1284,
+   "completionTokens": 1083
+  }
+ },
+ "to": {
+  "town": "retry",
+  "country": "",
+  "failedAt": "2026-12-04T09:34:22.344Z",
+  "stage": "event pool",
+  "error": "Only 1 usable events; at least 10 are required.",
+  "poolSize": 1,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 2,
+   "promptTokens": 403,
+   "completionTokens": 130
+  }
+ },
+ "tol": {
+  "town": "Toledo",
+  "country": "Spain",
+  "failedAt": "2026-12-04T10:27:46.734Z",
+  "stage": "event pool",
+  "error": "Only 5 usable events; at least 10 are required.",
+  "poolSize": 5,
+  "minimumPool": 10,
+  "rejected": 1,
+  "rejectedByStage": {
+   "code check": 1
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
+  "stats": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 1160,
+   "completionTokens": 932
   }
  },
  "trp": {
@@ -1969,34 +1976,6 @@
    "completionTokens": 1468
   }
  },
- "ush": {
-  "town": "Ushuaia",
-  "country": "Argentina",
-  "failedAt": "2026-12-02T12:08:34.911Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "utr": {
-  "town": "Utrecht",
-  "country": "Netherlands",
-  "failedAt": "2026-12-02T12:17:37.100Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
  "vvi": {
   "town": "Santa Cruz",
   "country": "Bolivia",
@@ -2033,74 +2012,44 @@
    "completionTokens": 0
   }
  },
- "xag": {
-  "town": "Antigua Guatemala",
-  "country": "Guatemala",
-  "failedAt": "2026-12-02T12:25:56.505Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "xay": {
+  "town": "Ayutthaya",
+  "country": "Thailand",
+  "failedAt": "2026-12-04T09:03:39.364Z",
+  "stage": "event pool",
+  "error": "Only 0 usable events; at least 10 are required.",
+  "poolSize": 0,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "xgl": {
-  "town": "Galle",
-  "country": "Sri Lanka",
-  "failedAt": "2026-12-02T12:24:18.999Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "xgn": {
-  "town": "Granada",
-  "country": "Nicaragua",
-  "failedAt": "2026-12-02T12:26:29.133Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 1,
+   "promptTokens": 409,
+   "completionTokens": 1
   }
  },
  "xha": {
   "town": "Hoi An",
   "country": "Vietnam",
-  "failedAt": "2026-12-02T12:23:13.842Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "failedAt": "2026-12-04T10:36:34.464Z",
+  "stage": "event pool",
+  "error": "Only 1 usable events; at least 10 are required.",
+  "poolSize": 1,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "xkd": {
-  "town": "Kandy",
-  "country": "Sri Lanka",
-  "failedAt": "2026-12-02T12:23:46.318Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "calls": 2,
+   "promptTokens": 555,
+   "completionTokens": 396
   }
  },
  "xkl": {
@@ -2117,46 +2066,46 @@
    "completionTokens": 0
   }
  },
- "xky": {
-  "town": "Kyoto",
-  "country": "Japan",
-  "failedAt": "2026-12-02T12:20:31.015Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
-  "stats": {
-   "provider": "gemini",
-   "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
-  }
- },
- "xln": {
+ "xlm": {
   "town": "Leon",
-  "country": "Nicaragua",
-  "failedAt": "2026-12-02T12:27:01.726Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+  "country": "Mexico",
+  "failedAt": "2026-12-04T08:59:02.277Z",
+  "stage": "event pool",
+  "error": "Only 7 usable events; at least 10 are required.",
+  "poolSize": 7,
+  "minimumPool": 10,
+  "rejected": 1,
+  "rejectedByStage": {
+   "code check": 1
+  },
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 1560,
+   "completionTokens": 889
   }
  },
- "xnr": {
-  "town": "Nara",
-  "country": "Japan",
-  "failedAt": "2026-12-02T12:21:36.020Z",
-  "stage": "event extraction and verification",
-  "error": "gemini call failed: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
+ "xnz": {
+  "town": "Nizwa",
+  "country": "Oman",
+  "failedAt": "2026-12-04T08:59:17.266Z",
+  "stage": "event pool",
+  "error": "Only 6 usable events; at least 10 are required.",
+  "poolSize": 6,
+  "minimumPool": 10,
+  "rejected": 0,
+  "rejectedByStage": {},
+  "chunksRead": 1,
+  "chunksAvailable": 1,
   "stats": {
    "provider": "gemini",
    "model": "gemini-3.5-flash-lite",
-   "calls": 0,
-   "promptTokens": 0,
-   "completionTokens": 0
+   "calls": 2,
+   "promptTokens": 917,
+   "completionTokens": 828
   }
  },
  "yae": {

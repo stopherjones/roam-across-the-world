@@ -1,0 +1,130 @@
+{
+ "id": "Algeciras",
+ "town": "Algeciras",
+ "source": "https://en.wikipedia.org/wiki/Algeciras",
+ "pool": [
+  {
+   "year": 1035,
+   "text": "Algeciras enjoyed a brief period of independence operating as a taifa state.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1055,
+   "text": "Emir Al-Mutadid of Seville drove the Berbers from Algeciras and claimed it.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1275,
+   "text": "The Emirate of Granada ceded Algeciras to the Marinids.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1278,
+   "text": "Castilian forces under Alfonso X and his son Sancho besieged Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1295,
+   "text": "Abu Yaqub Yusuf an-Nasr returned Algeciras to the Emirate of Granada.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1309,
+   "text": "Ferdinand IV of Castile launched the first Siege of Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1344,
+   "text": "Algeciras surrendered to the Crown of Castile after several years of siege.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1369,
+   "text": "Nasrids from Granada seized Algeciras during the Castilian Civil War.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1690,
+   "text": "Capilla de Nuestra Señora de Europa was established in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "culture"
+  },
+  {
+   "year": 1705,
+   "text": "Algeciras was described as a heap of stones and scattered hovels.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "civic"
+  },
+  {
+   "year": 1736,
+   "text": "Iglesia de Nuestra Señora de la Palma was built in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "culture"
+  },
+  {
+   "year": 1748,
+   "text": "Hospital de La Caridad was established in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "civic"
+  },
+  {
+   "year": 1752,
+   "text": "Capilla de la Caridad was established in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "culture"
+  },
+  {
+   "year": 1756,
+   "text": "Casa Consistorial was established in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "civic"
+  },
+  {
+   "year": 1760,
+   "text": "Charles III rebuilt Algeciras on its present rectangular plan.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "civic"
+  },
+  {
+   "year": 1774,
+   "text": "Capilla de San Servando was established in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "culture"
+  },
+  {
+   "year": 1901,
+   "text": "Hotel Reina Cristina was established in Algeciras.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1935,
+   "text": "Mercado de Abastos de Algeciras was designed by Eduardo Torroja Miret.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "Italian frogmen set up a secret base inside the Olterra.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "Operation Algeciras was conceived by the Argentinian military as a sabotage plan.",
+   "url": "https://en.wikipedia.org/wiki/Algeciras",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "stv",
+ "town": "Surat",
+ "source": "https://en.wikipedia.org/wiki/Surat",
+ "pool": [
+  {
+   "year": 1347,
+   "text": "Muhammad bin Tughluq forcefully sacked Surat, among other cities in Gujarat.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1373,
+   "text": "Firoz Shah Tughlaq constructed a defensive fort located at Surat.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1407,
+   "text": "Zafar Khan declared independence after the Delhi Sultanate control waned.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1500,
+   "text": "A wealthy Hindu merchant named Gopi built up Surat.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "civic"
+  },
+  {
+   "year": 1514,
+   "text": "Duarte Barbosa described Surat as an important seaport frequented by ships.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1520,
+   "text": "The name of the city had officially become Surat.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "Koli cultivators fought against the Indian Imperial Police at Matwad.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "Surat became part of India following the country gaining independence.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1993,
+   "text": "Surat Municipal Corporation was suspended, leaving no major elected body.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "News of a severe plague outbreak occurred in Surat.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "Surat district was split into two with the creation of Tapi district.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "Science Centre was built as a multi-facility complex by Surat Municipal Corporation.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Surat hosted India's first Microsoft DreamSpark Yatra tech event.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Surat was awarded best city by the Annual Survey of India's City-Systems.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "Government of Gujarat DST handed over STPI Surat at Bhestan-Jiav Road.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Surat was selected for an IBM Smarter Cities Challenge grant program.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "Surat ranked ninth in India with a GDP of forty billion dollars.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "The Indoor Stadium hosted TEDxSurat as one of the largest global conferences.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "Diamond demand declined by about eighteen percent in Surat.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Surat is listed as the second cleanest city of India according to survey.",
+   "url": "https://en.wikipedia.org/wiki/Surat",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

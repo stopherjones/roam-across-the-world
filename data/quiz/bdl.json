@@ -1,0 +1,130 @@
+{
+ "id": "bdl",
+ "town": "Hartford",
+ "source": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+ "pool": [
+  {
+   "year": 1764,
+   "text": "The Hartford Courant newspaper was founded.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1774,
+   "text": "Hartford Public Library was founded.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1796,
+   "text": "Old State House dates back to this year.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1817,
+   "text": "The oldest school for deaf children was founded by Thomas Hopkins Gallaudet.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1823,
+   "text": "Trinity College was founded.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1835,
+   "text": "Martha Bulloch Roosevelt, mother of president Theodore Roosevelt, was born in Hartford.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "Polish National Home opened to serve the Polish community.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1942,
+   "text": "Connecticut Opera was founded, performing at The Bushnell Center.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1960,
+   "text": "The state abolished county government.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "civic"
+  },
+  {
+   "year": 1961,
+   "text": "A Roman Catholic cathedral was built to replace its predecessor lost to fire.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1962,
+   "text": "Greater Hartford West Indian Parade was run by the celebrations committee.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "Hartford Stage was founded as a regional theatre company.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1964,
+   "text": "Unitarian Meeting House was designed as a modernist structure.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "Saint Francis Hospital & Medical Center merged with Mount Sinai Hospital.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "The Hartford Whalers moved to Raleigh, North Carolina.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "Hartford and Springfield jointly announced the Knowledge Corridor Partnership at The Big E.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "Hartford voted in favor of restoring a mayor-council system.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "The Connecticut Convention Center opened as the largest meeting space between New York and Boston.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "The 22-story Marriott Hartford Hotel-Downtown opened attached to the Convention Center.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Hartford passed an ordinance providing services to all residents regardless of their immigration.",
+   "url": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

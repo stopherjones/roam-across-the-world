@@ -1,0 +1,130 @@
+{
+ "id": "ema",
+ "town": "Nottingham",
+ "source": "https://en.wikipedia.org/wiki/Nottingham",
+ "pool": [
+  {
+   "year": 1837,
+   "text": "Nottingham's archdeaconry was placed under the control of the Diocese of Lincoln.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1844,
+   "text": "The building designed by Augustus Pugin was consecrated.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 1862,
+   "text": "Notts County, the world's oldest professional football club, was formed.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 1865,
+   "text": "The Theatre Royal on Theatre Square was built with its pillared facade.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 1884,
+   "text": "The archdeaconry was incorporated into the newly created Diocese of Southwell.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1886,
+   "text": "Raleigh Bicycle Company was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1974,
+   "text": "Severn Trent took over these services from the City of Nottingham Water Department.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1979,
+   "text": "URN was founded after starting out with a slot on BBC Radio Nottingham.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "Central Television had a studio complex producing programmes on Lenton Lane.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 1984,
+   "text": "Veggies of Nottingham was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1986,
+   "text": "Earache Records was established as a large independent record label.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The station originated with its original name of Kick FM.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "The National Ice Centre opened as the home base for ice hockey.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Raleigh's factory on Triumph Road was demolished for university campus expansion.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "Trams were reintroduced to the city when a new network opened.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "environment"
+  },
+  {
+   "year": 2005,
+   "text": "Nottingham was named one of the UK's six science cities.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "The studios became a satellite campus of the University of Nottingham.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "New Art Exchange contemporary art gallery opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Nottingham Contemporary art centre opened in the Lace Market.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Nottingham City Council announced target sectors for their economic development strategy.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

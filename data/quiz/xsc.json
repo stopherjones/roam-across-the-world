@@ -1,0 +1,130 @@
+{
+ "id": "xsc",
+ "town": "San Cristobal de las Casas",
+ "source": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+ "pool": [
+  {
+   "year": 1528,
+   "text": "Diego de Mazariegos founded the city as Villa Real de Chiapa.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1529,
+   "text": "The city went through a name change to Villa Viciosa.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1531,
+   "text": "The city name was changed to Villa de San Cristóbal de los Llanos.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1532,
+   "text": "Chiapas came under the Captaincy General of Guatemala headed by Pedro de Alvarado.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1535,
+   "text": "San Cristóbal received its coat of arms from Carlos V.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1536,
+   "text": "The city was officially declared a city and named Ciudad Real.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1537,
+   "text": "The La Merced monastery was founded by the Mercedarians from Guatemala.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "culture"
+  },
+  {
+   "year": 1547,
+   "text": "The first stone was laid by Francisco Marroqui, then Bishop of Guatemala.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "culture"
+  },
+  {
+   "year": 1551,
+   "text": "The monastery was finished.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "culture"
+  },
+  {
+   "year": 1577,
+   "text": "The city gained the rank of Alcadía Mayor giving authority.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1786,
+   "text": "The intendencia of Chiapas was created combining territory with government in San Cristóbal.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1821,
+   "text": "The city followed the declaration of independence from Spain.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1943,
+   "text": "The name returned to San Cristóbal de las Casas.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1960,
+   "text": "San Cristóbal became the center of political activism with the election of Samuel Ruiz.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "The city was declared a national historic monument.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The Zapatista Army of National Liberation came to the world's attention.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2000,
+   "text": "The former monastery was further converted into the Museum of Amber.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "The city was designated a Pueblo Mágico.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The city was recognized as the most magical of the Pueblos Mágicos by President Felipe Calderón.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Samuel Ruiz died after receiving numerous distinctions including the Simón Bolívar Prize.",
+   "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

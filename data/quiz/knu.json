@@ -1,0 +1,130 @@
+{
+ "id": "knu",
+ "town": "Kanpur",
+ "source": "https://en.wikipedia.org/wiki/Kanpur",
+ "pool": [
+  {
+   "year": 1765,
+   "text": "British victory over Shuja-ud-Daula, the Nawab of Awadh, occurred near Jajmau in May.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1778,
+   "text": "A British military camp was established in the Oudh Kingdom.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1801,
+   "text": "Official transfer of Kanpur to British control occurred through the Treaty.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1832,
+   "text": "Major infrastructure projects included the construction of the Grand Trunk Road.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1861,
+   "text": "Kanpur municipality was established on 22 November.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1864,
+   "text": "Roads connecting Kanpur to Lucknow and Kalpi were added.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1943,
+   "text": "The first development plan of the city was created by Kanpur Development Board.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "India gained independence from British garrison town control.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1959,
+   "text": "One of the first Indian Institutes of Technology was established.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "Kanpur municipality was upgraded to a municipal corporation.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "The masterplan was adopted after the establishment of Kanpur Development Authority.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "There were 11 ward committees in Kanpur municipal corporation as mandated.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "Former Prime Minister Atal Bihari Vajpayee inaugurated a site situated in Kanpur.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "The city bus service began with a fleet of 100 buses.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "City buses were brought under the control of Jawaharlal Nehru National Urban Renewal Mission.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The Indian Express reported that NHAI planned to develop a four-lane outer ring road.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Kanpur was listed in the census data as the 12th most populous city.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "Ganga Pollution Control Unit in Kanpur got about Rs 200 crores.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "environment"
+  },
+  {
+   "year": 2017,
+   "text": "A sewage treatment plant for waste from tanneries was to be replaced.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "environment"
+  },
+  {
+   "year": 2019,
+   "text": "Another STP costing worth Rs 816.25 was to be set up.",
+   "url": "https://en.wikipedia.org/wiki/Kanpur",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

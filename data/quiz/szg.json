@@ -1,0 +1,130 @@
+{
+ "id": "szg",
+ "town": "Salzburg",
+ "source": "https://en.wikipedia.org/wiki/Salzburg",
+ "pool": [
+  {
+   "year": 1077,
+   "text": "First part of Hohensalzburg Fortress built by Archbishop Gebhard.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1139,
+   "text": "Marienkirche dates from this year.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1287,
+   "text": "Oldest known city law document dates from this year.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1525,
+   "text": "City endured a three‑month siege.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1781,
+   "text": "Mozart left Salzburg for Vienna with his family.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1803,
+   "text": "Archbishopric secularised by Napoleon and transferred to Ferdinando III.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1935,
+   "text": "City expanded by absorbing adjacent municipalities, boosting population.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "civic"
+  },
+  {
+   "year": 1945,
+   "text": "American troops entered Salzburg on 5 May.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1989,
+   "text": "Salzburg appears briefly in Indiana Jones and the Last Crusade.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "SV Austria Salzburg reached the UEFA Cup final.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "Historic centre designated as a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Congress House opened, designed by Freemasons.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "\"Makartsteg\" bridge constructed by HALLE1.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Red Bull purchased the club and renamed it FC Red Bull Salzburg.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "All 35 churches rang bells to celebrate Mozart's 250th birthday.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Salzburg used as backdrop for large portions of Knight & Day.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Unipark Nonntal completed, designed by Storch Ehlers Partners.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "Population reached the 150,000‑citizen milestone.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "Featured as a mystery destination on Destination X reality series.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "culture"
+  },
+  {
+   "year": 2026,
+   "text": "Population reached 157,994 residents in the city.",
+   "url": "https://en.wikipedia.org/wiki/Salzburg",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

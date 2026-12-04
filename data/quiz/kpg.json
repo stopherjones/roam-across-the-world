@@ -1,0 +1,124 @@
+{
+ "id": "kpg",
+ "town": "Kupang",
+ "source": "https://en.wikipedia.org/wiki/Kupang",
+ "pool": [
+  {
+   "year": 1613,
+   "text": "Representatives of the Dutch East India Company first encountered Kupang after conquering Solor fort.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1653,
+   "text": "A Dutch fortification named Fort Concordia was built on the river estuary in Kupang.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1683,
+   "text": "The Amfoang group arrived and settled into the vicinity of Kupang.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "civic"
+  },
+  {
+   "year": 1749,
+   "text": "The political importance of Kupang increased greatly when the Topasses were defeated.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1752,
+   "text": "The population of Kupang consisted of 827 Christians and an unspecified number of non-Christians.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "culture"
+  },
+  {
+   "year": 1789,
+   "text": "Kupang became the final destination of William Bligh following the Mutiny on the Bounty.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1797,
+   "text": "British forces assaulted Kupang and the town suffered extensive damage.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1812,
+   "text": "Kupang finally surrendered to the British following the occupation of Java.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1825,
+   "text": "The town of Kupang was opened to foreign trade.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1866,
+   "text": "Kupang operated as a free port after this year.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1917,
+   "text": "Five small kingdoms surrounding Kupang were merged into a self-ruling territory.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "Kupang was under Japanese occupation and much of the Old Town was destroyed.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "Kupang was part of the State of East Indonesia established by Dutch authorities.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "The United States of Indonesia was replaced by the current Republic of Indonesia.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "The city of Kupang became the seat of the Diocese of Kupang.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "The diocese of Kupang was elevated to the Archdiocese of Kupang.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "The industrial sector in Kupang grew while agricultural land decreased.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "The provincial government planned to take over ownership of PT Semen Kupang.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "The city of Kupang was heavily damaged by Tropical Cyclone Seroja.",
+   "url": "https://en.wikipedia.org/wiki/Kupang",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

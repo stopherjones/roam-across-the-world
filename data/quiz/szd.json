@@ -1,0 +1,130 @@
+{
+ "id": "szd",
+ "town": "Sheffield",
+ "source": "https://en.wikipedia.org/wiki/Sheffield",
+ "pool": [
+  {
+   "year": 1296,
+   "text": "A market had been established at what is now known as Castle Square.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1297,
+   "text": "The earliest official record of cutlery production occurred with a tax return submitted.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1500,
+   "text": "Bishops' House was built as a grade II listed building museum in Sheffield.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "civic"
+  },
+  {
+   "year": 1530,
+   "text": "Cardinal Thomas Wolsey stayed at Sheffield Manor when travelling to London.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1570,
+   "text": "Mary Queen of Scots was imprisoned in Sheffield Castle and Manor.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1805,
+   "text": "Forgemasters was founded and dominates the north-east of the city.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1937,
+   "text": "George Orwell was inspired to write about the ugliest town.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "The heaviest bombing raids occurred during the Sheffield Blitz.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1962,
+   "text": "The Great Sheffield Gale devastated the city with high winds.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "environment"
+  },
+  {
+   "year": 1990,
+   "text": "The Meadowhall Centre was built on a former steelworks site.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "The city hosted the World Student Games to kick-start regeneration.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The Sheffield Supertram network opened with four lines.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1997,
+   "text": "Sheffield City Airport was opened close to the M1.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "The Millennium Gallery opened in April.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Sheffield was named the fastest-growing city for office space.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "The Tramlines music festival has been held every year.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Millennium Square and St Paul's Place were built.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "Sheffield Moor Market opened to become the main produce destination.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "The Sheffield IKEA store opened next to the retail park.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2021,
+   "text": "Forgemasters was bought outright by the UK Ministry of Defence.",
+   "url": "https://en.wikipedia.org/wiki/Sheffield",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

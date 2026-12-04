@@ -1,0 +1,130 @@
+{
+ "id": "iqt",
+ "town": "Iquitos",
+ "source": "https://en.wikipedia.org/wiki/Iquitos",
+ "pool": [
+  {
+   "year": 1757,
+   "text": "Spanish historical documents indicate that Iquitos was established as a Jesuit reduction on the Nanay River.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 1864,
+   "text": "Three steamships of the Peruvian Navy arrived in the Village of Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1897,
+   "text": "Iquitos grew so much that it was designated as the capital of the Department of Loreto.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 1900,
+   "text": "There were twenty-five different commercial houses dealing with rubber at Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1902,
+   "text": "Julio César Arana served as mayor of Iquitos between these years.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1903,
+   "text": "A census documented that there were 9,438 inhabitants in Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 1965,
+   "text": "Part of the plot of Mario Vargas Llosa's novel The Green House occurs in Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 1973,
+   "text": "Mario Vargas Llosa published the novel Captain Pantoja and the Special Service set in Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "The movie Fitzcarraldo directed by Werner Herzog was filmed near Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "Punchana was created as the northern district of Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 1999,
+   "text": "The city of Iquitos consolidated its four municipalities.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Francisco Lombardi's film based on the novel by Vargas Llosa was filmed in this city.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Madventures visited the town of Iquitos during their travels.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "A documentary tells the story of Moroccan Jews and their descendants in Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Iquitos received about 150 thousand tourists.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "The Central Government of Peru provided two de Havilland aircraft for regional operations.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Copa Airlines started international flights to Iquitos connecting Panama and the Americas.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2012,
+   "text": "Major flooding occurred in Iquitos affecting coastal areas and several towns in the metropolitan area.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "environment"
+  },
+  {
+   "year": 2012,
+   "text": "A special plaque was placed in the plaza 28 de Julio of the city.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "Fernand Weber granted the bronze commemorative plaque of the Amazon River basin in Iquitos.",
+   "url": "https://en.wikipedia.org/wiki/Iquitos",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

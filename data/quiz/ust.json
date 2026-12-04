@@ -1,0 +1,118 @@
+{
+ "id": "ust",
+ "town": "St Augustine",
+ "source": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+ "pool": [
+  {
+   "year": 1298,
+   "text": "Pope Boniface VIII recognized Augustine as a Doctor of the Church by popular acclaim.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1327,
+   "text": "Pope John XXII issued a papal bull appointing Augustinians guardians of the tomb.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1362,
+   "text": "Giovanni di Balduccio created elaborate bas-reliefs of scenes from Augustine's life.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1567,
+   "text": "Pope Pius V condemned the identification of Original Sin with concupiscence.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1687,
+   "text": "Marc-Antoine Charpentier composed a motet for two voices and continuo named Pour St Augustin mourant.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1695,
+   "text": "Workmen in the Church of San Pietro discovered a marble box containing human bones.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "civic"
+  },
+  {
+   "year": 1750,
+   "text": "Johann Adolph Hasse composed an oratorio that dramatized much of Augustine's conversion.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1785,
+   "text": "The Augustinians were expelled from Pavia, leading to the transfer of relics.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1842,
+   "text": "A portion of Augustine's right arm was secured from Pavia and returned to Annaba.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "civic"
+  },
+  {
+   "year": 1896,
+   "text": "The relics of Augustine and the shrine were once again reinstalled upon reconsecration.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "civic"
+  },
+  {
+   "year": 1929,
+   "text": "Hannah Arendt began her philosophical writing with a dissertation on Augustine's concept of love.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1966,
+   "text": "Frances Yates studied memory in Confessions using spatial and architectural metaphors.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1967,
+   "text": "Bob Dylan released a song entitled I Dreamed I Saw St.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1970,
+   "text": "Robert Markus argued that external pressure for reform was compatible with free will.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "Sting wrote a song related to Saint Augustine for his fourth solo studio album.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "A talk was given to the Robert Hugh Benson Graduate Society at Fisher House.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Matteo Urzia, Alessandro Preziosi and Franco Nero portrayed Augustine in a TV miniseries.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  },
+  {
+   "year": 2016,
+   "text": "The band The Chairman Dances released a response song to Bob Dylan.",
+   "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

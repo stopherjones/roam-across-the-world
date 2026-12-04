@@ -1,0 +1,82 @@
+{
+ "id": "kad",
+ "town": "Kaduna",
+ "source": "https://en.wikipedia.org/wiki/Kaduna",
+ "pool": [
+  {
+   "year": 1900,
+   "text": "British colonists founded the city of Kaduna in nineteen hundred.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1917,
+   "text": "Kaduna became the capital of Nigeria's former Northern Region.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1967,
+   "text": "Kaduna stopped serving as the capital of the former Northern Region.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "The Mohammed Administration introduced the Local Government Area system delegating responsibilities.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "civic"
+  },
+  {
+   "year": 1976,
+   "text": "The General Murtala Mohammed administration created seven new states in Nigeria.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1982,
+   "text": "The airport commenced operations in nineteen eighty two.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "The number of states in the country increased from twenty-one to thirty.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "civic"
+  },
+  {
+   "year": 1998,
+   "text": "The number of LGAs in Kaduna State increased to twenty-three.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Rapid urbanisation created an increasingly large population in the city.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "environment"
+  },
+  {
+   "year": 2006,
+   "text": "The population of Kaduna was estimated at 760,084 during the census.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "A World Bank survey stated that Kaduna has high unemployment.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2024,
+   "text": "The city has an estimated population of 1.2 million people.",
+   "url": "https://en.wikipedia.org/wiki/Kaduna",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

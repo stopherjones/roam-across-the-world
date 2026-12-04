@@ -1,0 +1,94 @@
+{
+ "id": "vtz",
+ "town": "Visakhapatnam",
+ "source": "https://en.wikipedia.org/wiki/Visakhapatnam",
+ "pool": [
+  {
+   "year": 1068,
+   "text": "A reference to a Vizagapatnam merchant is available in the inscriptions of Bheemeswara temple.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1794,
+   "text": "The Battle of Padmanabham occurred between the Zamindari of Vizianagaram and the East India Company.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1804,
+   "text": "Control of the city passed to the East India Company in this year.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1804,
+   "text": "The Battle of Visakhapatnam was fought between the French and British forces near the harbour.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1858,
+   "text": "The Vizag Municipality was set up to fulfill the basic infrastructural needs of people.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "Visakhapatnam remained under British colonial rule until Indian independence.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "The Vizag Municipality was converted into a municipal corporation in Visakhapatnam.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Greater Visakhapatnam Municipal Corporation came into existence after the release of a government order.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Waste generated from all wards has been disposed of at the dumpsite in Kapuluppada.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "Visakhapatnam topped seafood exports in terms of value among other ports during the financial year.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "The Planning wing of VMRDA started preparing a perspective plan for Visakhapatnam.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Visakhapatnam ranked as the ninth cleanest city in India according to Swachh Survekshan rankings.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "The city suffered an industrial accident when a polymer plant leaked toxic styrene gas.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2025,
+   "text": "Google plans to invest six billion dollars to build a data centre campus.",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

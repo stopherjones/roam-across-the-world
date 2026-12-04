@@ -1,0 +1,130 @@
+{
+ "id": "utr",
+ "town": "Utrecht",
+ "source": "https://en.wikipedia.org/wiki/Utrecht",
+ "pool": [
+  {
+   "year": 1122,
+   "text": "Utrecht granted city rights by Henry V on 2 June.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "civic"
+  },
+  {
+   "year": 1522,
+   "text": "Utrecht-born Adriaan Florenszoon Boeyens elected pope, last non‑Italian before John Paul II.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1528,
+   "text": "Bishop lost secular power over Neder‑ and Oversticht to Charles V.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1559,
+   "text": "Bishopric of Utrecht raised to archbishopric to become northern ecclesiastical centre.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1579,
+   "text": "Union of Utrecht signed, laying foundations for the Dutch Republic.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1580,
+   "text": "New Protestant state abolished all bishoprics, including Utrecht's archbishopric.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1939,
+   "text": "Utrecht Maliebaan station closed, later converted into Dutch Railway Museum.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "civic"
+  },
+  {
+   "year": 1941,
+   "text": "City theatre designed by Dudok completed, becoming main performance venue.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "culture"
+  },
+  {
+   "year": 1945,
+   "text": "German forces surrendered Utrecht; British and Canadian troops entered on 7 May.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1979,
+   "text": "Herman Hertzberger designed the Vredenburg music hall.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "Sneltram light‑rail system began operations, now run by Qbuzz.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "ProRail headquarters inaugurated in the Inkwell, featuring UFO art programme.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2002,
+   "text": "Utrecht universities launched Europe's first video‑game development courses.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "Port handled four million tons of cargo, mainly sand and fertiliser.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "Utrechtse Kabouter gnome picture became common street sight.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Two new buildings constructed around Nieuw Galgenwaard stadium.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "Dutch Game Garden incubator programme started, supporting local game studios.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Rabobank‑tower completed, becoming the city's second‑tallest building.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "TivoliVredenburg opened, merging original Vredenburg and Tivoli concert halls.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Dutch Game Garden programme created 200 jobs by this year.",
+   "url": "https://en.wikipedia.org/wiki/Utrecht",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

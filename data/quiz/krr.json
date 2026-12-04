@@ -1,0 +1,112 @@
+{
+ "id": "krr",
+ "town": "Krasnodar",
+ "source": "https://en.wikipedia.org/wiki/Krasnodar",
+ "pool": [
+  {
+   "year": 1793,
+   "text": "The city originated in Krasnodar as a fortress built by the Cossacks.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1841,
+   "text": "The coat of arms of Yekaterinodar was introduced by the Cossack yesaul Ivan Chernik.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "civic"
+  },
+  {
+   "year": 1867,
+   "text": "Yekaterinodar gained official town status and city status was granted.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "civic"
+  },
+  {
+   "year": 1888,
+   "text": "About forty five thousand people lived in Yekaterinodar, a vital trade center.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1897,
+   "text": "An obelisk commemorating the Kuban Cossacks history was erected in Yekaterinodar.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "culture"
+  },
+  {
+   "year": 1900,
+   "text": "The Pushkin Krasnodar Regional Universal Scientific Library was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "culture"
+  },
+  {
+   "year": 1920,
+   "text": "Yekaterinodar was renamed Krasnodar as a result of the October Revolution.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "civic"
+  },
+  {
+   "year": 1928,
+   "text": "A steel lattice hyperboloid tower was built in Krasnodar by Vladimir Shukhov.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "Krasnodar lost over fourteen percent of its population during the Soviet famine.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1942,
+   "text": "Units of the German Army occupied Krasnodar as part of Operation Edelweiss.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "The Soviets began trials in Krasnodar for collusion with Nazis and war crimes.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1971,
+   "text": "A bombing occurred on a bus in Krasnodar by Peter Volynsky.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2010,
+   "text": "Retail trade turnover in Krasnodar reached two hundred ninety billion rubles.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "A fountain was officially inaugurated in Krasnodar during the City Day celebration.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Forbes named Krasnodar the best city for business in Russia.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The Hilton Garden Inn opened as the first world class hotel in Krasnodar.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "A park was built at the expense of entrepreneur Sergey Galitsky in Krasnodar.",
+   "url": "https://en.wikipedia.org/wiki/Krasnodar",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

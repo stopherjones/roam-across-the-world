@@ -1,0 +1,130 @@
+{
+ "id": "trv",
+ "town": "Thiruvananthapuram",
+ "source": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+ "pool": [
+  {
+   "year": 1729,
+   "text": "Marthanda Varma founded the princely state of Thiruvithamkoor inside Thiruvananthapuram.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1755,
+   "text": "Travancore defeated the powerful Zamorin of Calicut in the battle of Purakkad.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1829,
+   "text": "The State Central Library was established as one of the oldest public libraries in India.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "culture"
+  },
+  {
+   "year": 1864,
+   "text": "H.H. The Maharaja's College for Women was established as a higher education institution.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "culture"
+  },
+  {
+   "year": 1904,
+   "text": "The Sree Moolam Popular Assembly was established as the first democratically elected legislative council.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 1920,
+   "text": "The Thiruvananthapuram Municipality came into existence as the first municipality in the Travancore region.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 1926,
+   "text": "Travancore National Pictures was established as the first film studio in Kerala.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "The Wellington Water Works was commissioned as one of the oldest city water supply schemes.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "The airport started operations in Thiruvananthapuram as the first airport in Kerala.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1936,
+   "text": "The Temple Entry Proclamation was promulgated as an act underlining social emancipation.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 1937,
+   "text": "The University of Travancore was established and later became Kerala University.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "culture"
+  },
+  {
+   "year": 1938,
+   "text": "A meeting of the Indian National Congress was presided by Dr Pattabhi Sitaramaiah.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1940,
+   "text": "Kethel Chicken Fry originated, known for serving deep-fried chicken with small chapatis.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1940,
+   "text": "The municipality was converted into a corporation during Chitra Thirunal Bala Rama Varma's period.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "Travancore chose to join the Indian union with the end of British rule.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "The first popularly elected ministry headed by Pattom Thanu Pillai was installed in office.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "Thiruvananthapuram became the capital of Thiru-Kochi after integrating Travancore with Kochi.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1951,
+   "text": "The Government Medical College was founded as a premier medical school in Kerala.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Thiruvananthapuram became the capital when the new Indian state of Kerala was formed.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Thiruvananthapuram became the first Indian city to win the UN global sustainability award.",
+   "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

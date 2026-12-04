@@ -1,0 +1,100 @@
+{
+ "id": "vog",
+ "town": "Volgograd",
+ "source": "https://en.wikipedia.org/wiki/Volgograd",
+ "pool": [
+  {
+   "year": 1589,
+   "text": "The historic Russian city of Volgograd was founded as the fortress of Tsaritsyn.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1872,
+   "text": "Entertainment options expanded for residents when the first local theatre opened its doors.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 1907,
+   "text": "Cultural offerings in the developing city grew when the first cinema was established.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 1913,
+   "text": "Public transit and infrastructure advanced as the city got its first electric tram-line.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1925,
+   "text": "The administrative center was renamed Stalingrad to honor Joseph Stalin and his wartime defense.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "civic"
+  },
+  {
+   "year": 1926,
+   "text": "Educational opportunities for the local community decreased when the only Jewish school closed.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 1930,
+   "text": "Higher education advanced in the region when the first higher education institute opened.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 1943,
+   "text": "Major military hostilities concluded when Field Marshal Friedrich Paulus surrendered during the fierce conflict.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "The Soviet Union officially awarded the settlement the title Hero City for incredible wartime resistance.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "civic"
+  },
+  {
+   "year": 1954,
+   "text": "Scientific education expanded when the second purpose-built planetarium in the Soviet Union officially opened.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "De-Stalinization efforts led Nikita Khrushchev's administration to rename the urban area to Volgograd.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "civic"
+  },
+  {
+   "year": 2003,
+   "text": "Chabad-Lubavitch emissaries successfully campaigned to return the historic synagogue building back to the Jewish community.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Roman Grebennikov representing the Communist Party secured election as mayor with a clear plurality.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "International sports arrived as the location served as a host city for the World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "A Presidential decree resulted in the local airport being officially renamed as Stalingrad International Airport.",
+   "url": "https://en.wikipedia.org/wiki/Volgograd",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

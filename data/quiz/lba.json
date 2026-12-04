@@ -1,0 +1,130 @@
+{
+ "id": "lba",
+ "town": "Leeds",
+ "source": "https://en.wikipedia.org/wiki/Leeds",
+ "pool": [
+  {
+   "year": 1207,
+   "text": "Maurice Paynel granted a charter to a small area of the manor.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1626,
+   "text": "The inhabitants petitioned Charles I for a charter of incorporation.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1699,
+   "text": "The creation of the Aire and Calder Navigation accelerated textile growth.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1767,
+   "text": "The city saw the invention of soda water.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1791,
+   "text": "Salem Chapel dates back to this year as a non-conformist chapel.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 1816,
+   "text": "The Leeds and Liverpool Canal was created to accelerate growth.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "The green belt was first adopted in the borough.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "environment"
+  },
+  {
+   "year": 1963,
+   "text": "The Leeds International Pianoforte Competition was established by founders in the city.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "Phoenix Dance Theatre was formed in the Harehills area of Leeds.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The centre opened with over 100 high street stores anchored by brands.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "The Chapel Allerton Arts Festival started as a music and arts event.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Mandela Gardens were opened by Nelson Mandela in the city.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "The Garforth Arts Festival became a fortnight-long annual event in Garforth.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Leeds Pride began as an annual LGBT+ festival supported by the council.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Leeds City Museum opened at Millennium Square.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Leeds was the first city outside London to host the Eurogamer Expo.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The Leeds Festival Fringe was created as a week-long music festival.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "A planning application for five wind turbines at Hook Moor was approved.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "environment"
+  },
+  {
+   "year": 2012,
+   "text": "Leeds City Region Enterprise Zone was launched to promote development.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Leeds City Council agreed a Devolution Deal with the UK Government.",
+   "url": "https://en.wikipedia.org/wiki/Leeds",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

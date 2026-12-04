@@ -1,0 +1,130 @@
+{
+ "id": "xbh",
+ "town": "Bhaktapur",
+ "source": "https://en.wikipedia.org/wiki/Bhaktapur",
+ "pool": [
+  {
+   "year": 1004,
+   "text": "Khwopa as the name for the city, appeared for the first time in a manuscript.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 1168,
+   "text": "Naḥ pukhu was believed to have built in a single night by a wizard.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "civic"
+  },
+  {
+   "year": 1349,
+   "text": "Shamsuddin Ilyas Shah, the Sultan of Bengal and his armies plundered the Nepal Valley.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1379,
+   "text": "Jayasthiti Malla repaired a damaged Rajkulo of Bhaktapur and built a new one.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "civic"
+  },
+  {
+   "year": 1428,
+   "text": "Yakshya Malla was the last king of a unified Nepal Mandala who ruled from Bhaktapur.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1548,
+   "text": "The Dattatraya Temple was subsequently repaired and renovated by King Vishwa Malla.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 1567,
+   "text": "She was the first ruler of Bhaktapur to take Diksha from Taleju along with her sons.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1629,
+   "text": "Nhu pukhu built by Jagajjyoti Malla was popularly called Rani Pukhu.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "civic"
+  },
+  {
+   "year": 1672,
+   "text": "Jagat Prakasha Malla died because of smallpox after which the reign of Jitamitra Malla began.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1677,
+   "text": "The most famous Rajkulo of Bhaktapur was commissioned by Jitamitra Malla.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "civic"
+  },
+  {
+   "year": 1696,
+   "text": "His son, Bhupatindra Malla, who succeeded him is likely the most popular ruler from Bhaktapur.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1702,
+   "text": "The Nyatapola, a five roofed pagoda completed is the most famous structure of Bhaktapur.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 1750,
+   "text": "The Peacock window is the most popular traditional window from Bhaktapur.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 1934,
+   "text": "When the 8.0 magnitude earthquake struck, Bhaktapur was one of the most affected towns.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "environment"
+  },
+  {
+   "year": 1974,
+   "text": "Pier Paolo Pasolini used Bhaktapur as locations for his film Il fiore delle Mille e una notte.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 1979,
+   "text": "UNESCO inscribed Bhaktapur as a World Heritage Site due to its well preserved medieval nature.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "Chyasilin Mandap has been rebuilt using contemporary earthquake proof technology.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "Portions of the Hollywood film Little Buddha starring Keanu Reeves were filmed in Bhaktapur Durbar Square.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Bhaktapur is one of the most visited tourist destination with the city attracting tourists.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Bhaktapur suffered heavy damage in the April earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Bhaktapur",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "mke",
+ "town": "Milwaukee",
+ "source": "https://en.wikipedia.org/wiki/Milwaukee",
+ "pool": [
+  {
+   "year": 1785,
+   "text": "Alexis Laframboise settled a trading post and became the first resident of European descent.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1818,
+   "text": "Solomon Juneau became the first of the three founders to arrive in the area.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 1834,
+   "text": "Solomon Juneau built a log house in Juneautown after claiming land.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 1835,
+   "text": "The first election was held in Milwaukee on September 17, casting thirty-nine votes.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 1843,
+   "text": "George Burnham and his brother Jonathan opened a brickyard near 16th Street.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1845,
+   "text": "Intense town battles culminated in the violent Milwaukee Bridge War.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "Hal Leonard Corporation was founded as a major music print publisher.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1968,
+   "text": "Summerfest was founded featuring numerous live musical acts across stages.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "culture"
+  },
+  {
+   "year": 1973,
+   "text": "Bank Center in downtown Milwaukee was completed at a height of 601 feet.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1990,
+   "text": "Milwaukee became the first city offering a school voucher program.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "A massive outbreak of Cryptosporidium protozoan contaminated the city water supply.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "environment"
+  },
+  {
+   "year": 1999,
+   "text": "Summerfest was listed in the Guinness Book of World Records.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The Hmong American Peace Academy K-12 school system opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The Milwaukee Police Department Gang Unit was reactivated under new leadership.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "The National Trust for Historic Preservation named Milwaukee a Dozen Distinctive Destination.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Thousands of charges were brought against suspects through the Gang Unit.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "Milwaukee obtained bronze-level status from the League of American Bicyclists.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "The historic downtown station was renovated to create Milwaukee Intermodal Station.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The Harley-Davidson Museum opened to pay tribute to famous motorcycles.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Barack Obama won Milwaukee with a large percentage of the total vote.",
+   "url": "https://en.wikipedia.org/wiki/Milwaukee",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

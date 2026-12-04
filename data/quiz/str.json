@@ -1,0 +1,130 @@
+{
+ "id": "str",
+ "town": "Stuttgart",
+ "source": "https://en.wikipedia.org/wiki/Stuttgart",
+ "pool": [
+  {
+   "year": 1920,
+   "text": "Stuttgart temporarily became the seat of the German National Government during the putsch.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1933,
+   "text": "The Hotel Silber was occupied by the Gestapo to detain political prisoners.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1935,
+   "text": "The Max-Eyth-See was created by reclaiming land to become a nature reserve.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "environment"
+  },
+  {
+   "year": 1936,
+   "text": "The Nazi regime bestowed the honorary moniker City of the Abroad Germans upon Stuttgart.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "civic"
+  },
+  {
+   "year": 1940,
+   "text": "Day-time air raids caused damage, including the bombing of the Daimler AG plant.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1944,
+   "text": "The Royal Air Force dropped thousands of bombs and levelled the city centre.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "The ground advance into Germany reached Stuttgart in April.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "An early concept of the Marshall Plan was presented during a speech by James F.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1949,
+   "text": "Bonn won the bid to become the capital when the Federal Republic was founded.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "South Baden and Württemberg-Hohenzollern merged to form Baden-Württemberg with Stuttgart as capital.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "civic"
+  },
+  {
+   "year": 1958,
+   "text": "The Eichenhain park in Sillenbuch was declared a protected nature reserve.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "environment"
+  },
+  {
+   "year": 1961,
+   "text": "Klett initiated a city partnership with the French city of Strasbourg.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "culture"
+  },
+  {
+   "year": 1962,
+   "text": "The population of Stuttgart reached its then peak of 640,000 residents.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "civic"
+  },
+  {
+   "year": 1965,
+   "text": "Queen Elizabeth II of the United Kingdom made a state visit to Stuttgart.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "Red Army Faction terrorists were incarcerated at Stammheim Prison during their trial.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1978,
+   "text": "The Stuttgart S-Bahn officially opened with a scheduled three routes.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "Ten European heads of state met in Stuttgart for a major summit.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The European Athletics Championships of that year were held in the Neckarstadion.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "Mikhail Gorbachev visited Stuttgart and was hosted at the New Palace.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "VII Corps was deployed directly from Germany to Saudi Arabia for operations.",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

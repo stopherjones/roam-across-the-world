@@ -1,0 +1,88 @@
+{
+ "id": "cmh",
+ "town": "Columbus",
+ "source": "https://en.wikipedia.org/wiki/Columbus",
+ "pool": [
+  {
+   "year": 1824,
+   "text": "A disposable ship was built to transport lumber from North America to Britain.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1855,
+   "text": "An opera named Columbus was composed by František Škroup in this year.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1870,
+   "text": "A large scale cantata by Heinrich von Herzogenberg was composed.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1884,
+   "text": "A passenger steamer sailing from Boston to Savannah sank off Martha's Vineyard.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1924,
+   "text": "A transatlantic ocean liner operated for the North German Lloyd steamship line.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1941,
+   "text": "Rafael Sabatini published a novel about Christopher Columbus in this year.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1943,
+   "text": "A German-language opera by Egk named Columbus premiered or was created.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "Long-time drummer Scott Columbus for the heavy metal band Manowar was born.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "American filmmaker Chris Columbus was born in this specified year.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "American choreographer and actor Columbus Short was born in this year.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "An orchestral composition for orchestra by Leonardo Balada was created.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "An Indian comedy film titled Columbus released with a specific subtitle.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "An American drama film set amidst Indiana architecture released in this year.",
+   "url": "https://en.wikipedia.org/wiki/Columbus",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

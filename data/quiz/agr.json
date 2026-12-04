@@ -1,0 +1,130 @@
+{
+ "id": "agr",
+ "town": "Agra",
+ "source": "https://en.wikipedia.org/wiki/Agra",
+ "pool": [
+  {
+   "year": 1495,
+   "text": "The sultan built a red sandstone Baradari in the village of Sikandra.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1504,
+   "text": "Sultan Sikandar Lodi reestablished and rebuilt Agra as his government seat.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1526,
+   "text": "Mughal Emperor Babur defeated Ibrahim Lodi in the First Battle of Panipat.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1528,
+   "text": "The Mughal emperor Babur built the Aram Bagh on the Yamuna bank.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1558,
+   "text": "Akbar founded the modern city of Agra on the Yamuna riverbank.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1565,
+   "text": "Akbar commissioned the construction of the Agra Fort, taking eight years.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1613,
+   "text": "Jahangir completed the construction of Sikandra, which began during Akbar's reign.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1632,
+   "text": "Shah Jahan commenced the construction of the Taj Mahal monument in Agra.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1648,
+   "text": "Jahanara Begum built the large Jama Masjid mosque in Agra.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1658,
+   "text": "Aurangzeb had Shah Jahan confined as a prisoner inside the Agra Fort.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1688,
+   "text": "The Jats under Rajaram Jat inflicted damage to the minarets of Sikandra.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1927,
+   "text": "Agra University was established to cater to colleges across northern India.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "civic"
+  },
+  {
+   "year": 1983,
+   "text": "The Taj Mahal and Agra Fort received UNESCO World Heritage Sites status.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "Taj Mahotsav started as a cultural festival and craft fair in Agra.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The Supreme Court of India ruling created the Taj Trapezium Zone.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "environment"
+  },
+  {
+   "year": 2010,
+   "text": "Torrent Power took over power distribution control in Agra from state utilities.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "Prime Minister Narendra Modi laid the foundation stone of Agra Metro.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "Industrial activity in Agra was affected by restrictions from the pandemic.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2024,
+   "text": "The Priority Corridor of Agra Metro began operations on a six-kilometer stretch.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "civic"
+  },
+  {
+   "year": 2026,
+   "text": "The Noida International Airport is scheduled to be inaugurated near Agra.",
+   "url": "https://en.wikipedia.org/wiki/Agra",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

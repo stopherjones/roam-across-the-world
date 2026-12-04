@@ -1,0 +1,130 @@
+{
+ "id": "idr",
+ "town": "Indore",
+ "source": "https://en.wikipedia.org/wiki/Indore",
+ "pool": [
+  {
+   "year": 1715,
+   "text": "The Marathas invaded the region and demanded taxes from local administrators.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1720,
+   "text": "Headquarters of the local pargana were transferred to Indore due to growth.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 1724,
+   "text": "Marathas under the Peshwa launched a fresh attack on Mughals in Malwa.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1728,
+   "text": "Marathas defeated the Mughals decisively in the important battle of Amjhera.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1730,
+   "text": "Malhar Rao Holkar was appointed as the Maratha chief of Malwa region.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1766,
+   "text": "Ahilyabai Holkar moved the regional headquarters to the city of Indore.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 1767,
+   "text": "Ahilyabai Holkar moved the state capital to the city of Maheshwar.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 1818,
+   "text": "The Holkars were defeated by the British forces in the Battle of Mahidpur.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1870,
+   "text": "The first municipal administration body was formally constituted in Indore.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 1912,
+   "text": "British planner Patrick Geddes incorporated environmental layout designs.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "environment"
+  },
+  {
+   "year": 1930,
+   "text": "Manik Bagh palace was built for the ruling royal family.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "culture"
+  },
+  {
+   "year": 1956,
+   "text": "Indore became part of the newly formed state of Madhya Pradesh.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 1981,
+   "text": "Gomatgiri was established to offer a tranquil spiritual retreat.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "Doordarshan Kendra Indore started its studio and transmission broadcasts.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Webgility established its corporate presence in Indore before expanding further.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The city switched to complete digitalisation of cable television networks.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Several surrounding villages were added into the fold of the municipality.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "Additional villages were integrated into the municipal corporation limits.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "Central government sanctioned funds to completely overhaul city water facilities.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "Indore Cable Car was announced as another public transport option.",
+   "url": "https://en.wikipedia.org/wiki/Indore",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "xgt",
+ "town": "Ghent",
+ "source": "https://en.wikipedia.org/wiki/Ghent",
+ "pool": [
+  {
+   "year": 1300,
+   "text": "Ghent became one of the largest and richest cities with fifty thousand people.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 1453,
+   "text": "Ghent suffered a terrible defeat at the Battle of Gavere against Philip the Good.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1500,
+   "text": "Juana of Castile gave birth to Charles V in Ghent.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "culture"
+  },
+  {
+   "year": 1745,
+   "text": "French forces captured the city during the War of the Austrian Succession.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1800,
+   "text": "Lieven Bauwens introduced the first mechanical weaving machine on the European continent.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1815,
+   "text": "Peace treaties were arrived at by the Congress of Vienna.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1816,
+   "text": "Ghent established its own university.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "culture"
+  },
+  {
+   "year": 1912,
+   "text": "The Sint-Pieters railway station was completed as a preparation for festivities.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 1913,
+   "text": "A world exhibition took place in Ghent.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "The city was liberated by the British Armoured Division and local fighters.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2008,
+   "text": "The Festival of Flanders had its fiftieth celebration.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Plans to renovate the railway station included ten thousand bicycle parking spots.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "The city began doing on-street surveys of bicycles and adding parking racks.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "The city changed traffic circulation patterns to favour cycling.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Attendance at the Ghent Light Festival peaked at 835,000.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "Several sections of underground parking facilities have been built with adjusted targets.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "Ghent decided to end its twinning with all cities except Kanazawa.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Ghent has been chosen as the European Youth Capital by the European Youth Forum.",
+   "url": "https://en.wikipedia.org/wiki/Ghent",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

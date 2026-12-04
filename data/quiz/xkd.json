@@ -1,0 +1,130 @@
+{
+ "id": "xkd",
+ "town": "Kandy",
+ "source": "https://en.wikipedia.org/wiki/Kandy",
+ "pool": [
+  {
+   "year": 1357,
+   "text": "Parakramabahu III established Kandy, originally named Senkadagalapura, initiating its history",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "culture"
+  },
+  {
+   "year": 1469,
+   "text": "Kandy became the last capital of the Sinhalese monarchy, marking royal authority",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1473,
+   "text": "Sena Sammatha Wickramabahu ascended as the first king of the Kingdom of Kandy",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1511,
+   "text": "Jayaweera Astana succeeded his father, continuing the royal lineage of Kandy",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1592,
+   "text": "Kandy became capital of the last independent kingdom after Portuguese coastal conquests",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1761,
+   "text": "King Kirti Sri Rajasinha launched an ambitious offensive, overrunning most of the coast",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1763,
+   "text": "Dutch retaliatory force returned to the island, prompting Kandy's king to withdraw inland",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1765,
+   "text": "Dutch adapted their troops with machetes and jungle‑suitable uniforms for new campaign",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1938,
+   "text": "Uda Wasala Watta upgraded to sanctuary status, enhancing wildlife protection",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "environment"
+  },
+  {
+   "year": 1939,
+   "text": "Mayor elected for first time, ending Government Agent's presiding over council",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "civic"
+  },
+  {
+   "year": 1944,
+   "text": "South East Asia Command of the Allies relocated to Kandy during World War II",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "civic"
+  },
+  {
+   "year": 1978,
+   "text": "Amendments made mayor executive head and commissioner administrative head of council",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "civic"
+  },
+  {
+   "year": 1984,
+   "text": "Much of Indiana Jones and the Temple of Doom filmed in Kandy, boosting its cinematic fame",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "Kandy declared a World Heritage Site by UNESCO, recognizing its cultural significance",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Kandy City Centre shopping complex opened on Dalada Veediya, enhancing commercial activity",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Cabinet approved feasibility study for domestic airport to boost regional air connectivity",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2025,
+   "text": "Local government election resulted in Kandy Municipal Council comprising 46 members",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "Major floods caused temporary suspension and damage to railway sections serving Kandy",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "environment"
+  },
+  {
+   "year": 2026,
+   "text": "Domestic airport project remains at proposal stage, no construction started yet",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2026,
+   "text": "Railway sections under construction, some still incomplete, affecting Kandy connectivity",
+   "url": "https://en.wikipedia.org/wiki/Kandy",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "xgy",
+ "town": "Gyeongju",
+ "source": "https://en.wikipedia.org/wiki/Gyeongju",
+ "pool": [
+  {
+   "year": 1012,
+   "text": "The title of capital was removed due to political rivalries at that time.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1601,
+   "text": "The city ceased to be the provincial capital.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1915,
+   "text": "A museum, the forerunner of Gyeongju National Museum, was inaugurated to exhibit excavated artifacts.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "The downtown area was designated Gyeongju-eup in recognition of its increasingly urban nature.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "civic"
+  },
+  {
+   "year": 1939,
+   "text": "Gyeongju bread or Hwangnam bread, a red-bean pastry, was first baked.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1955,
+   "text": "Gyeongju-eup became Gyeongju-si, known as Gyeongju City.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "civic"
+  },
+  {
+   "year": 1962,
+   "text": "The Silla cultural festival has been held every year in October to celebrate history.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "culture"
+  },
+  {
+   "year": 1976,
+   "text": "The owner, Korea Hydro & Nuclear Power began to build the Wolseong 1.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1983,
+   "text": "The power plant has been providing commercial service and operating with PHWRs.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1989,
+   "text": "The Gyeongju Sinmun was founded and provides news and critics concerning Gyeongju.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "The present City Council was formed from the merger of old councils.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "The city of Gyeongju was united with nearby rural Gyeongju County.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Digital Gyeongju Sinmun opened to provide live local news out of limits.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Gyeongju Sinmun started to present Gyeongju Citizen Awards to people who try to develop industry.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Angang Sewage Disposal Plant began operating to prevent the pollution of the Hyeongsan River.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "environment"
+  },
+  {
+   "year": 2009,
+   "text": "The city had managed its own recycling service, but privatized it.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "civic"
+  },
+  {
+   "year": 2018,
+   "text": "Joo Nak-young was elected in the local elections as the mayor.",
+   "url": "https://en.wikipedia.org/wiki/Gyeongju",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

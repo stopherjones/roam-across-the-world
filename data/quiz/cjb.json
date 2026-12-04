@@ -1,0 +1,130 @@
+{
+ "id": "cjb",
+ "town": "Coimbatore",
+ "source": "https://en.wikipedia.org/wiki/Coimbatore",
+ "pool": [
+  {
+   "year": 1799,
+   "text": "The British East India Company annexed Coimbatore to the Madras Presidency after a defeat.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1801,
+   "text": "The Coimbatore region played a prominent role during the Second Poligar War operations.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1804,
+   "text": "Coimbatore was established as the capital of the newly formed Coimbatore district.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "civic"
+  },
+  {
+   "year": 1861,
+   "text": "Train service started upon the construction of the Podanur to Madras line connecting Kerala.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1866,
+   "text": "Coimbatore was accorded municipality status with Robert Stanes serving as its chairman.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "civic"
+  },
+  {
+   "year": 1909,
+   "text": "The first health care centre located in the city was officially started.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "culture"
+  },
+  {
+   "year": 1933,
+   "text": "The Southern India Mills Association was founded to cater to textile mill interests.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1937,
+   "text": "Naidu successfully developed India's very first indigenous motor within the city.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1960,
+   "text": "The Coimbatore flying club and aviation training academy was successfully established.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "India's first indigenously developed diesel engine for cars was manufactured here.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1981,
+   "text": "The Coimbatore Municipal Corporation was established and constituted to govern the city.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "Television relay started in the city originating from Delhi Doordarshan broadcasts.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "The airport underwent modernization and runway expansion to handle larger jet aircraft.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "Cellular telephony was first introduced allowing mobile telephone services to become available.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "The radical Islamist group Al Ummah bombed multiple places across the city.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1999,
+   "text": "A large trade fair ground was built and is owned by CODISSIA.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2000,
+   "text": "The first section of the bypass on National Highway 544 opened for traffic.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Doordarshan officially opened its dedicated television studio facility in the city.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "TIDEL Park Coimbatore in ELCOT SEZ became the first special economic zone set up.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The World Classical Tamil Conference was successfully held within the city limits.",
+   "url": "https://en.wikipedia.org/wiki/Coimbatore",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

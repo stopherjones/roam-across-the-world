@@ -1,0 +1,130 @@
+{
+ "id": "pri",
+ "town": "Pristina",
+ "source": "https://en.wikipedia.org/wiki/Pristina",
+ "pool": [
+  {
+   "year": 1315,
+   "text": "The nearby Gračanica monastery was founded by Serbian King Stefan Milutin.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "culture"
+  },
+  {
+   "year": 1409,
+   "text": "Pristina was the scene of heavy fighting during a bitter feud.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1455,
+   "text": "Pristina had a small population of 300 households at the beginning of the Ottoman era.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "civic"
+  },
+  {
+   "year": 1885,
+   "text": "Key buildings like today's Kosovo Museum were completed in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "culture"
+  },
+  {
+   "year": 1901,
+   "text": "Albanians pillaged and partially burned Pristina in May.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1912,
+   "text": "Serb forces took Pristina on 22 October.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Yugoslav authorities began constructing a modern Pristina with new buildings.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "The National Theatre was founded in the city centre near the government building.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "culture"
+  },
+  {
+   "year": 1948,
+   "text": "Pristina was chosen as the capital of the province SAP Kosovo.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "civic"
+  },
+  {
+   "year": 1955,
+   "text": "An artifact known as the Goddess on the Throne was found during excavations.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "A harshly repressive regime was imposed throughout Kosovo by the Yugoslav government.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1999,
+   "text": "The first NATO troops entered the city including Norwegian special forces.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2004,
+   "text": "Violence reached its pinnacle when extremists attacked residences of remaining Serbs.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "The Journalism Faculty within the Faculty of Philology was established at University of Pristina.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "Pristina continued to serve as capital after its independence from Serbia.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "The Chopin Piano Fest Pristina was established on Frédéric Chopin's anniversary.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Tourism in Pristina attracted around 100,000 foreign visitors.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "Pristina International Airport's new terminal opened for operations for air travel.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "The R6 motorway was completed connecting Pristina to North Macedonia's capital.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2024,
+   "text": "Pristina became home to 227,466 residents according to the census.",
+   "url": "https://en.wikipedia.org/wiki/Pristina",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

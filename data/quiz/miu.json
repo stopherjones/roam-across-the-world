@@ -1,0 +1,130 @@
+{
+ "id": "miu",
+ "town": "Maiduguri",
+ "source": "https://en.wikipedia.org/wiki/Maiduguri",
+ "pool": [
+  {
+   "year": 1907,
+   "text": "Maiduguri was founded as a military outpost by the British Empire during the colonial period.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1907,
+   "text": "Yerwa was founded by Abubakar Garbai of Borno as the capital of the Bornu Kingdom.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1908,
+   "text": "Old Maiduguri was selected by the British as their military headquarters, replacing Mafoni.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1957,
+   "text": "Yerwa became the designated name for the urban centre while Maiduguri was applied elsewhere.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "civic"
+  },
+  {
+   "year": 1964,
+   "text": "The railway was extended here which led to its rise as a major commercial center.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1982,
+   "text": "Members of religious sects led intercommunal violence in Maiduguri.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2001,
+   "text": "Religious sects led intercommunal violence in Maiduguri.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2002,
+   "text": "Mohammed Yusuf founded the Islamist jihadist group Boko Haram in Maiduguri.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "Riots related to the Muhammad cartoons left at least 15 people dead.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2009,
+   "text": "A property markets survey positioned Maiduguri as the third most expensive for buying and renting.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "Maiduguri was the worst-hit location of major religious violence committed by Boko Haram.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2013,
+   "text": "President Goodluck Jonathan declared a state of emergency in northeast Nigeria due to militant activity.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2013,
+   "text": "Boko Haram militants attacked a school as students were taking an exam, killing nine.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2014,
+   "text": "Boko Haram bombed Maiduguri in January, in July and in November.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2014,
+   "text": "Reports suggested that 600 people were killed in an attack, though mostly detainees.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "A bomb attack was executed at the Monday Market in Maiduguri, killing 19 people.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "The Nigerian Army claimed to have successfully repelled another attack on Maiduguri.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "Five suicide bomb blasts left 54 dead and 143 wounded.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2015,
+   "text": "Boko Haram launched another attack on the city, killing thirteen people.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2016,
+   "text": "Amnesty International released a report on the Giwa barracks detention centre.",
+   "url": "https://en.wikipedia.org/wiki/Maiduguri",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

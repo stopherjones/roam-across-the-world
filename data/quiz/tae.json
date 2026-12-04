@@ -1,0 +1,118 @@
+{
+ "id": "tae",
+ "town": "Daegu",
+ "source": "https://en.wikipedia.org/wiki/Daegu",
+ "pool": [
+  {
+   "year": 1895,
+   "text": "Daegu became the site of one of the country's first modern post offices.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "civic"
+  },
+  {
+   "year": 1896,
+   "text": "The city has been transformed as the capital of Gyeongsangbuk-do since Gyeongsang-do was divided.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1898,
+   "text": "A branch of the Independence Club was established in the town, starting independence movements.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "civic"
+  },
+  {
+   "year": 1905,
+   "text": "The old fortress wall was destroyed.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "environment"
+  },
+  {
+   "year": 1907,
+   "text": "Local citizens led by Seo Sang-don organized the National Debt Repayment Movement.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "The Daegu October Incident took place, representing a serious social disorder.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "A unit in Daegu joined the mutiny which had begun in Yeosu.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "The city was the site of major demonstrations prior to the presidential election.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "civic"
+  },
+  {
+   "year": 1982,
+   "text": "The Samsung Lions were founded as a professional baseball team.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The Daegu gas explosions killed 101 people and injured 202.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "environment"
+  },
+  {
+   "year": 2002,
+   "text": "Daegu Football Club was founded as a community club at the end of the year.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "The Daegu subway fire occurred when an arsonist set fire to a train.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "environment"
+  },
+  {
+   "year": 2006,
+   "text": "The city accounted for as much as 94 percent of Korea's trade surplus.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Daegu and neighboring cities were designated for the Daegu-Gyeongbuk Free Economic Zone.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Daegu was the epicenter of the COVID-19 pandemic in South Korea.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2021,
+   "text": "Daegu had a regional GDP of $44,144 million.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2023,
+   "text": "The Gunwi County of North Gyeongsang Province was integrated into Daegu.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "The Daegyeong Line railway connecting Daegu and major Gyeongsangbuk-do cities was opened.",
+   "url": "https://en.wikipedia.org/wiki/Daegu",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

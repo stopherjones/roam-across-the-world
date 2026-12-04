@@ -1,0 +1,88 @@
+{
+ "id": "xgl",
+ "town": "Galle",
+ "source": "https://en.wikipedia.org/wiki/Galle",
+ "pool": [
+  {
+   "year": 1342,
+   "text": "Moroccan traveller Ibn Battuta visited Galle, calling it Qali.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "culture"
+  },
+  {
+   "year": 1411,
+   "text": "Galle Trilingual Inscription erected to mark Zheng He's second Ceylon visit.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "culture"
+  },
+  {
+   "year": 1502,
+   "text": "Portuguese fleet under Lourenço de Almeida blown off course near Galle.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1649,
+   "text": "Dutch began extensive fortification of Galle city.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1663,
+   "text": "Dutch constructed the present Galle Fort.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1796,
+   "text": "British took over Galle from Dutch, preserving fort as district centre.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1865,
+   "text": "Galle Municipal Council established under Municipalities Ordinance.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "civic"
+  },
+  {
+   "year": 1939,
+   "text": "Wijeyananda Dahanayake appointed first mayor of Galle.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Advanced Technological Institute in Labuduwa, Galle started offering IT and agriculture diplomas.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "Galle devastated by massive tsunami triggered by Indian Ocean earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "Test cricket matches resumed on rebuilt ground in Galle.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Methsiri De Silva began service as last appointed mayor of Galle.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "National Institute of Business Management opened in Galle for IT and business studies.",
+   "url": "https://en.wikipedia.org/wiki/Galle",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

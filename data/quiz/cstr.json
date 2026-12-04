@@ -1,0 +1,88 @@
+{
+ "id": "cstr",
+ "town": "Castries",
+ "source": "https://en.wikipedia.org/wiki/Castries",
+ "pool": [
+  {
+   "year": 1650,
+   "text": "A group of forty Frenchmen founded a fort on the site led by de Rousselan.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1650,
+   "text": "The French gave the city the original name Carénage at the founding time.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "culture"
+  },
+  {
+   "year": 1756,
+   "text": "The city adopted the name Castries in honor of the French marquis.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "civic"
+  },
+  {
+   "year": 1769,
+   "text": "Governor moved the capital to the south side of the harbor.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "civic"
+  },
+  {
+   "year": 1785,
+   "text": "The village of Carénage was renamed Castries after a French minister.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "civic"
+  },
+  {
+   "year": 1805,
+   "text": "A major fire occurred and the city was rebuilt following it.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "environment"
+  },
+  {
+   "year": 1813,
+   "text": "Another major fire struck the city and necessitated rebuilding efforts.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "environment"
+  },
+  {
+   "year": 1841,
+   "text": "The first steamship arrived in the area named the RMS Solway.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1942,
+   "text": "A German submarine sailed into the harbor at night and sank ships.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "A notable major fire destroyed parts of the city requiring reconstruction.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "environment"
+  },
+  {
+   "year": 1979,
+   "text": "Arthur Lewis born here won the Nobel Memorial Prize in Economics.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "culture"
+  },
+  {
+   "year": 1992,
+   "text": "Derek Walcott born in Castries won the Nobel Prize for Literature.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "culture"
+  },
+  {
+   "year": 2021,
+   "text": "Geraldine Lendor-Gabriel took office as the mayor of the city.",
+   "url": "https://en.wikipedia.org/wiki/Castries",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

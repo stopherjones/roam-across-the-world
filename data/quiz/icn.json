@@ -1,0 +1,130 @@
+{
+ "id": "icn",
+ "town": "Incheon",
+ "source": "https://en.wikipedia.org/wiki/Incheon",
+ "pool": [
+  {
+   "year": 1413,
+   "text": "The current name was turned to Incheon.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 1888,
+   "text": "Jayu Park was established as the first Western-style park.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "culture"
+  },
+  {
+   "year": 1914,
+   "text": "The Japanese colonial government merged outer parts of old Incheon with Bupyeong County.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "North Korean troops occupied Incheon during the Korean War.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "Incheon was recaptured following a decisive UN victory.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1981,
+   "text": "Incheon was granted Directly Governed City status and separated from the province.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 1987,
+   "text": "Incheon was the site of several pro-democracy protests.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 1989,
+   "text": "Neighboring islands and Gyeyang township of Gimpo County were ceded to Incheon.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "Development of Songdo International City began on reclaimed land.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "The city was designated as South Korea's first free economic zone.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "Incheon first hosted the Incheon Women Artists' Biennale.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "The Incheon-Gimpo section was opened.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "The city hosted a meeting of the G20 Finance Ministers.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "Incheon hosted the third Global Model United Nations Conference.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "KTX service was introduced on the AREX line.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "A centre was recognised by the American World Record Academy.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2015,
+   "text": "Incheon was designated as the World Book Capital by UNESCO.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "It was the world's 22nd busiest airport by passenger traffic.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Incheon Subway Line 2 opened and runs from Geomdan Oryu station to Unyeon station.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "The opening of Terminal 2 spurred additional traffic.",
+   "url": "https://en.wikipedia.org/wiki/Incheon",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "pfo",
+ "town": "Paphos",
+ "source": "https://en.wikipedia.org/wiki/Paphos",
+ "pool": [
+  {
+   "year": 1570,
+   "text": "The fortifications of Paphos were dismantled by the Venetians to prevent Ottoman capture.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "Rapid economic activity and tourism development transformed Kato Paphos after the invasion.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1980,
+   "text": "Ancient Paphos ruins achieved World Heritage Site status under specific UNESCO criteria.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "Paphos International Airport began serving regional air traffic near the city of Timi.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1991,
+   "text": "St George Private Hospital was constructed as one of the private clinics in Paphos.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "civic"
+  },
+  {
+   "year": 1998,
+   "text": "The cargo vessel M/V Demetrios II ran aground off the coast of Paphos.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1998,
+   "text": "Aphrodite's festival commenced annual cultural performances at the Paphos castle square.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Paphos finally gained a proper motorway link connecting the regional transportation network.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "A new passenger terminal opened adjacent to the old facility at Paphos airport.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2009,
+   "text": "Open Studios Cyprus launched its opening art exhibition event in the local area.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Neapolis University officially welcomed its first cohort of students in Paphos.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The EDRO III cargo ship ran aground off the coastal waters of Cyprus.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "Marios Joannou Elia took charge as the artistic director for the Pafos project.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "The registered population of Paphos reached a total count of about 35961.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Paphos officially maintained three consular offices operating within the municipal area.",
+   "url": "https://en.wikipedia.org/wiki/Paphos",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

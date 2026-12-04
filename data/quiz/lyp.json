@@ -1,0 +1,130 @@
+{
+ "id": "lyp",
+ "town": "Faisalabad",
+ "source": "https://en.wikipedia.org/wiki/Faisalabad",
+ "pool": [
+  {
+   "year": 1849,
+   "text": "The entire Punjab region became administered as Punjab province after the Second Anglo-Sikh War concludes.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1880,
+   "text": "The city was settled or established during the colonisation of the lower Chenab Valley.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 1890,
+   "text": "The city was founded and named after the British lieutenant governor Sir James Broadwood Lyall.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 1895,
+   "text": "Construction of the rail link between Wazirabad and Lyallpur was successfully completed.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1896,
+   "text": "The newly constructed town with its growing agricultural surplus was added to the British rail network.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1898,
+   "text": "The location became headquarters of the lower Chenab Colony and was incorporated as a municipality.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 1947,
+   "text": "India and Pakistan achieved independence following three decades of nationalist struggles.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "The Faisalabad Development Authority was established under The Punjab Development of Cities Act.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 1979,
+   "text": "Pakistani authorities changed the name of the city from Lyallpur to Faisalabad.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 1982,
+   "text": "The Government of Punjab established the Faisalabad Arts Council as a division.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "culture"
+  },
+  {
+   "year": 1986,
+   "text": "The research library based at the Wildlife Research Center in Gatwala was opened.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "culture"
+  },
+  {
+   "year": 1998,
+   "text": "Faisalabad progressed to a higher literacy rate with most improvement at the primary school level.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "Faisalabad was restructured into city district status through a devolution promulgated by an ordinance.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Faisalabad was reorganised as a city district composed of eight Tehsil municipal administrations.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "The Faisalabad Arts Council building was officially completed.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "culture"
+  },
+  {
+   "year": 2008,
+   "text": "The Government of Pakistan lifted a forty-year ban on Bollywood films.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "The historical library underwent a major renovation costing 40 million rupees.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Textile mills employed 20% of the nation workforce and generated massive export products.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "The total GDP of Faisalabad was estimated at an impressive $43 billion.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "The city successfully held its very first literary festival to encourage local arts.",
+   "url": "https://en.wikipedia.org/wiki/Faisalabad",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

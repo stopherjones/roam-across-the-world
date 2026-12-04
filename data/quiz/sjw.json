@@ -1,0 +1,130 @@
+{
+ "id": "sjw",
+ "town": "Shijiazhuang",
+ "source": "https://en.wikipedia.org/wiki/Shijiazhuang",
+ "pool": [
+  {
+   "year": 1535,
+   "text": "The name Shijiazhuang was first mentioned on a stele of a local temple.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "culture"
+  },
+  {
+   "year": 1905,
+   "text": "The Beijing Wuhan railway reached the area, stimulating trade and local cash crops.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1907,
+   "text": "The word Shijiazhuang was used after the construction of the Zhengtai Railway station.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "civic"
+  },
+  {
+   "year": 1935,
+   "text": "Shijiazhuang far outstripped Zhengding as an economic center by this specific year.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1941,
+   "text": "The Shide railway line was constructed between Shijiazhuang and Dezhou in Shandong.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1947,
+   "text": "The city was captured by Communist forces on November twelfth in this year.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "The Chinese Communist Party reverted the city name back to Shijiazhuang.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "civic"
+  },
+  {
+   "year": 1950,
+   "text": "The first new district of the city, Jingxing Mining District, was created.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Hengshui Prefecture to the east was merged into Shijiazhuang adding six counties.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "civic"
+  },
+  {
+   "year": 1968,
+   "text": "Shijiazhuang became the provincial capital under the direction of Mao Zedong.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "The Shijiazhuang High Tech Industrial Development Zone was established as a state level zone.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "The city and its prefecture merged for good in the month of June.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "civic"
+  },
+  {
+   "year": 2001,
+   "text": "Four apartment buildings were leveled after a series of explosions rocked the city.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "The World Bank reported that Shijiazhuang was spending less than RMB400 per capita.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "The new Shijiazhuang railway station opened with a rare dual railway distinction.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "Analysis found that the city was one of ten most air polluted cities.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "environment"
+  },
+  {
+   "year": 2013,
+   "text": "Shijiazhuang was blanketed in a dense wave of smog covering central China.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "environment"
+  },
+  {
+   "year": 2014,
+   "text": "The gross domestic product of Shijiazhuang reached CN¥510.02 billion.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "Air pollution in the city peaked with annual average PM2.5 reaching 94.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "environment"
+  },
+  {
+   "year": 2018,
+   "text": "The arthouse film An Elephant Sitting Still by Hu Bo was shot there.",
+   "url": "https://en.wikipedia.org/wiki/Shijiazhuang",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

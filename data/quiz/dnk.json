@@ -1,0 +1,130 @@
+{
+ "id": "dnk",
+ "town": "Dnipro",
+ "source": "https://en.wikipedia.org/wiki/Dnipro",
+ "pool": [
+  {
+   "year": 1635,
+   "text": "The Polish-Lithuanian Commonwealth built the Kodak Fortress above the Dnieper Rapids at Kodaky.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1711,
+   "text": "The Kodak fortress was demolished under the terms of the Russian withdrawal treaty.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1784,
+   "text": "Empress Catherine II ordered the foundation of the new city referred to as Katerynoslav.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1797,
+   "text": "The textile factory employed hundreds of permanent workers including women and children.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1832,
+   "text": "The small Zaslavsky iron-casting factory was established as the town's first metallurgical enterprise.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1884,
+   "text": "A railway crossing the Dnieper supplied pig iron foundries with Donbass coal.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1926,
+   "text": "The city was renamed Dnipropetrovsk after Ukrainian Communist Party leader Grigory Petrovsky.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "civic"
+  },
+  {
+   "year": 1926,
+   "text": "A provisional District Congress adopted a resolution on renaming Yekaterinoslav to Dnipropetrovsk.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "civic"
+  },
+  {
+   "year": 1932,
+   "text": "Metallurgical plants produced twenty percent of cast iron and twenty-five percent of steel.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1935,
+   "text": "The local NKVD arrested one hundred eighty-two Trotskyists in the city.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "The city fell under Nazi German occupation during the Second World War.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "State Committee of Defence decided to build a large military machine-building factory.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1954,
+   "text": "The administration of the automobile factory opened a secret design office for missiles.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1959,
+   "text": "The municipality of Dnipropetrovsk was officially closed to foreign visitors.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "Workers downed tools demanding higher wages, better food, and living conditions.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1976,
+   "text": "A large monumental statue of Grigoriy Petrovsky was placed in front of the station.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "culture"
+  },
+  {
+   "year": 1987,
+   "text": "Dnipropetrovsk was opened to international visitors and civil restrictions were lifted.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "Two thousand inmates rioted in the women's remand prison during growing unrest.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1991,
+   "text": "The city voters overwhelmingly approved Ukraine declaration of independence in December.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "The city rapidly developed as a logistical hub for humanitarian aid after the invasion.",
+   "url": "https://en.wikipedia.org/wiki/Dnipro",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

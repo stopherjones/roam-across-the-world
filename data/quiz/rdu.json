@@ -1,0 +1,130 @@
+{
+ "id": "rdu",
+ "town": "Raleigh",
+ "source": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+ "pool": [
+  {
+   "year": 1788,
+   "text": "The area was chosen as the site of the state capital due to central location.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 1792,
+   "text": "The settlement was officially established as both county seat and state capital.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 1808,
+   "text": "The United States' future seventeenth president was born at the local inn.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 1818,
+   "text": "The water supply network was completed but abandoned due to system failures.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "environment"
+  },
+  {
+   "year": 1819,
+   "text": "The first volunteer fire company was founded, followed by a full-time company.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 1831,
+   "text": "A destructive fire ruined the North Carolina State House building.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 1929,
+   "text": "The municipality opened its very first flying field airport.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1952,
+   "text": "The multi-purpose arena designed by Matthew Nowicki opened on fairgrounds.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "The establishment helped create thousands of jobs in the fields of science and technology.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1976,
+   "text": "The city and county school systems merged into a single large system.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 1991,
+   "text": "The Raleigh IceCaps of the ECHL played as a professional sports franchise.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "The Raleigh–Durham Skyhawks competed in the World League of American Football.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 1994,
+   "text": "The area began hosting the PGA Nationwide Tour Rex Hospital Open tournament.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "Triangle Transit established a rail corridor plan as its cornerstone.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "A powerful hurricane struck the local area, causing massive flooding and damage.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "environment"
+  },
+  {
+   "year": 1997,
+   "text": "The professional hockey franchise announced its move to become the city's first major team.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "The museum hosted major exhibitions featuring Auguste Rodin, attracting more visitors.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "The Carolina Courage won the Women's United Soccer Association championship Founders Cup.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "The Walk Your City initiative began in the city providing neighborhood tools.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "A tragic shooting incident took place in a residential neighborhood.",
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

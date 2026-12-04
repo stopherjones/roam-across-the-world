@@ -1,0 +1,130 @@
+{
+ "id": "tyn",
+ "town": "Taiyuan",
+ "source": "https://en.wikipedia.org/wiki/Taiyuan",
+ "pool": [
+  {
+   "year": 1027,
+   "text": "A private market for Tangut goods and salt operated in Taiyuan from this year.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1218,
+   "text": "Taiyuan was conquered by the Mongol army led by General Muqali.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1368,
+   "text": "The Ming dynasty was established and Taiyuan was obtained by General Xu Da.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1900,
+   "text": "The Taiyuan massacre occurred when angry Chinese killed European children and missionary parents.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1911,
+   "text": "Warlord Yan Xishan retained control of Shanxi from the Xinhai Revolution.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1923,
+   "text": "Yan facilitated the construction of the province's first airport named Taiyuan Chengbei Airport.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "civic"
+  },
+  {
+   "year": 1936,
+   "text": "Taiyuan became a gathering point for anti-Japanese intellectuals fleeing from Beijing and Tianjin.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "Taiyuan Qinxian Airport and an adjacent barracks was established in the Dayingpan area.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "civic"
+  },
+  {
+   "year": 1949,
+   "text": "The city was taken by Communist forces after they surrounded Taiyuan.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "Taiyuan's primary, secondary, and tertiary industries were worth specific billions in yuan.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The conventional-speed Taiyuan–Zhongwei–Yinchuan railway opened to provide direct connections westward.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "The China Taiyuan Coal Transaction Center began trading in the city.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "University of Chicago researchers initiated the Tianlongshan Caves Project for digital imaging.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Taiyuan imported and exported millions of USD worth of goods.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "The city began converting all its taxis to purely electric vehicles using BYD e6.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "civic"
+  },
+  {
+   "year": 2017,
+   "text": "The city created a coal-free zone to combat air pollution in Taiyuan.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "environment"
+  },
+  {
+   "year": 2019,
+   "text": "The Taiyuan City Government expanded the size of the coal-free zone slightly.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "environment"
+  },
+  {
+   "year": 2020,
+   "text": "The Taiyuan Metro officially opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "The city governed districts and counties with a permanent population of over five million.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "civic"
+  },
+  {
+   "year": 2022,
+   "text": "Taiyuan appeared among the top world cities for scientific research output in the Nature Index.",
+   "url": "https://en.wikipedia.org/wiki/Taiyuan",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

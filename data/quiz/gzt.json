@@ -1,0 +1,130 @@
+{
+ "id": "gzt",
+ "town": "Gaziantep",
+ "source": "https://en.wikipedia.org/wiki/Gaziantep",
+ "pool": [
+  {
+   "year": 1067,
+   "text": "Afshin Bey captured the fortress, leading to Seljuk rule in Aintab.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1098,
+   "text": "It became part of the County of Edessa, a Crusader state.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1150,
+   "text": "The city reverted to the Seljuk Sultanate of Rûm.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1211,
+   "text": "Boyacı Mosque was built by Kadı Kemalettin in the Şahinbey district.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1218,
+   "text": "The Seljuk Sultanate of Rûm retook the city.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1270,
+   "text": "Mongols besieged the city during military conflicts.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1282,
+   "text": "Pişirici Kastel, a historic fountain, is thought to have been built.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "civic"
+  },
+  {
+   "year": 1390,
+   "text": "Sevli Beg unsuccessfully besieged the city.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1400,
+   "text": "Timur besieged the city in the early fifteenth century.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1420,
+   "text": "The Aq Qoyunlu besieged the city.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1468,
+   "text": "Mamluk forces captured Aintab by driving out Şehsuvar's forces.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1481,
+   "text": "The city's fortress was renovated and completed.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1516,
+   "text": "The Dulkadirid-controlled city fell to the Ottoman Empire.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1557,
+   "text": "Tahtani Mosque, a wooden mosque located in Şahinbey, was built.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1563,
+   "text": "Şeyh Fethullah Mosque was built and located in Kepenek.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1638,
+   "text": "The Antep Mevlevi Lodge was established as a Mevlevi monastery.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1672,
+   "text": "Ahmet Çelebi Mosque in Ulucanlar was built by Hacı Osman.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1781,
+   "text": "Zincirli Bedesten was built by Hüseyin Pasha of Darende.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1786,
+   "text": "Nuri Mehmet Pasha Mosque was built in Çukur by Nuri Mehmet Pasha.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "culture"
+  },
+  {
+   "year": 1904,
+   "text": "A historical stone house was built and later turned into a museum.",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

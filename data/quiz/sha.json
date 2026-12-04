@@ -1,0 +1,130 @@
+{
+ "id": "sha",
+ "town": "Shanghai",
+ "source": "https://en.wikipedia.org/wiki/Shanghai",
+ "pool": [
+  {
+   "year": 1280,
+   "text": "The city was renamed Shanghai, meaning Above the Sea.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1554,
+   "text": "Shanghai built its first city wall to protect against Japanese pirates.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1842,
+   "text": "The Treaty of Nanking opened Shanghai as a treaty port.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1847,
+   "text": "Spanish missionary Joannes Ferrer introduced Western art to Shanghai.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "culture"
+  },
+  {
+   "year": 1854,
+   "text": "The Shanghai Municipal Council was created to manage foreign settlements.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "civic"
+  },
+  {
+   "year": 1863,
+   "text": "The British and American settlements formed the Shanghai International Settlement.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "civic"
+  },
+  {
+   "year": 1927,
+   "text": "The golden age began with elevation to a separate municipality.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1932,
+   "text": "Japanese military forces invaded Shanghai in late January.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1937,
+   "text": "The Battle of Shanghai resulted in the occupation of administered parts.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "The People's Liberation Army took control through the Shanghai Campaign.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "All tramcars and routes operated by companies were nationalized.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1975,
+   "text": "The last tram line was demolished in Shanghai.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "civic"
+  },
+  {
+   "year": 1978,
+   "text": "Shanghai Botanical Garden was established southwest of the city centre.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "environment"
+  },
+  {
+   "year": 1986,
+   "text": "The Shanghai Television Festival was founded as an international event.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "Deng Xiaoping permitted economic reforms and Pudong district development.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1993,
+   "text": "The Shanghai Metro first opened for public transit service.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "The Shanghai University–University of Technology Sydney Business School opened.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Shanghai Fashion Week began holding annual events each season.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The Shanghai maglev train opened as the fastest commercial maglev.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "Yangshan Port was built because the river was unsuitable for docking.",
+   "url": "https://en.wikipedia.org/wiki/Shanghai",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

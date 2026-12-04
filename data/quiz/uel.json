@@ -1,0 +1,88 @@
+{
+ "id": "uel",
+ "town": "Quelimane",
+ "source": "https://en.wikipedia.org/wiki/Quelimane",
+ "pool": [
+  {
+   "year": 1498,
+   "text": "Vasco da Gama inquired about the name of Quelimane from inhabitants labouring.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "culture"
+  },
+  {
+   "year": 1761,
+   "text": "The settlement of Quelimane officially became a town.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "civic"
+  },
+  {
+   "year": 1853,
+   "text": "Trade in Quelimane was forbidden to any other than Portuguese.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1856,
+   "text": "Quelimane was the end point of David Livingstone's crossing.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1970,
+   "text": "Quelimane had a total population of 71,786 inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "The Carnation Revolution took place at Lisbon.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1975,
+   "text": "Mozambique became independent from Portugal.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "Cyclone Filao made landfall near Quelimane causing many deaths.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "environment"
+  },
+  {
+   "year": 1994,
+   "text": "Cyclone Nadia struck the northern coast of Mozambique including Quelimane.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "environment"
+  },
+  {
+   "year": 2000,
+   "text": "Cyclone Hudah made landfall in Northern Mozambique after Madagascar.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "environment"
+  },
+  {
+   "year": 2006,
+   "text": "Quelimane hosted the Ninth Annual Frelimo Party Convention.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "Cyclone Idai affected Quelimane as a tropical depression.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "environment"
+  },
+  {
+   "year": 2020,
+   "text": "Severe Tropical Storm Chalane made landfall in northern Mozambique.",
+   "url": "https://en.wikipedia.org/wiki/Quelimane",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

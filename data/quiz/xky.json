@@ -1,0 +1,130 @@
+{
+ "id": "xky",
+ "town": "Kyoto",
+ "source": "https://en.wikipedia.org/wiki/Kyoto",
+ "pool": [
+  {
+   "year": 1465,
+   "text": "Honke Owariya, the oldest restaurant in Kyoto, was founded.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1467,
+   "text": "Kyoto suffered extensive destruction during the Ōnin War.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1864,
+   "text": "The Hamaguri rebellion burned down 28,000 houses in Kyoto.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1869,
+   "text": "Imperial court moved from Kyoto to Tokyo, ending its capital status.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1879,
+   "text": "Ryukoku University Main Hall, influenced by British collegiate architecture, was finished.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "culture"
+  },
+  {
+   "year": 1885,
+   "text": "Construction began on the Lake Biwa Canal linking the lake to Kyoto.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "environment"
+  },
+  {
+   "year": 1889,
+   "text": "The modern municipality of Kyoto was officially formed.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "civic"
+  },
+  {
+   "year": 1890,
+   "text": "Lake Biwa Canal was completed, providing water and hydroelectric power.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "environment"
+  },
+  {
+   "year": 1895,
+   "text": "Heian Jingū shrine was built to honor the imperial family.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "culture"
+  },
+  {
+   "year": 1895,
+   "text": "Kyoto launched Japan's first commercial electric railway powered by hydroelectricity.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1895,
+   "text": "Kyoto National Museum was completed in French Second Empire style.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "Second expansion incorporated Fushimi, Kii, Kadono and Otagi into Kyoto.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "civic"
+  },
+  {
+   "year": 1956,
+   "text": "Kyoto became a city designated by government ordinance.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "Seventeen historic monuments in Kyoto were inscribed as UNESCO World Heritage Sites.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Kyoto hosted the conference that produced the greenhouse gas protocol.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "environment"
+  },
+  {
+   "year": 2014,
+   "text": "Kyoto announced a record number of tourists visited the city.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2020,
+   "text": "Kyoto's population reached 1.46 million, ranking ninth in Japan.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "Mayor warned of possible bankruptcy and announced job cuts amid tourism decline.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2023,
+   "text": "Japan's Agency for Cultural Affairs relocated its headquarters to Kyoto.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "Independent Koji Matsui was elected mayor with broad party support.",
+   "url": "https://en.wikipedia.org/wiki/Kyoto",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

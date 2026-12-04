@@ -1,0 +1,94 @@
+{
+ "id": "xop",
+ "town": "Ouro Preto",
+ "source": "https://en.wikipedia.org/wiki/Ouro_Preto",
+ "pool": [
+  {
+   "year": 1695,
+   "text": "Manuel Borba Gato discovered gold at Rio das Velhas, starting the Brazilian Gold Rush.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1697,
+   "text": "The crown established the Estrada Real to promote the development of the interior.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1698,
+   "text": "Vila Rica was established, later serving as the capital of Minas Gerais.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1711,
+   "text": "Several small settlements were united as a municipality called Villa Rica.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "civic"
+  },
+  {
+   "year": 1720,
+   "text": "Ouro Preto became the capital of Minas Gerais until the foundation of Belo Horizonte.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1730,
+   "text": "The municipality counted on about 40,000 people, becoming a populous city.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "civic"
+  },
+  {
+   "year": 1750,
+   "text": "The population of the municipality reached 80,000 people in Latin America.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "civic"
+  },
+  {
+   "year": 1789,
+   "text": "Ouro Preto became the birthplace of the failed Inconfidência Mineira independence attempt.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1823,
+   "text": "The former Vila Rica was elevated from village to city as Ouro Preto.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "civic"
+  },
+  {
+   "year": 1867,
+   "text": "The block Zé Pereira dos Lacaios was founded as the oldest active block.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "culture"
+  },
+  {
+   "year": 1876,
+   "text": "The Escola de Minas or Mines School was created and opened its doors.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "culture"
+  },
+  {
+   "year": 1897,
+   "text": "Government needs outgrew the town, leading to the foundation of Belo Horizonte.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "Ouro Preto was a setting in the comedy movie Moon over Parador.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "The Serra do Gandarela National Park containing about 10 percent of the municipality was created.",
+   "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

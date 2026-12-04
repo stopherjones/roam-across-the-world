@@ -1,0 +1,106 @@
+{
+ "id": "basseterre",
+ "town": "basseterre",
+ "source": "https://en.wikipedia.org/wiki/Basseterre",
+ "pool": [
+  {
+   "year": 1627,
+   "text": "Basseterre was founded by the French under Sieur Pierre Belain d'Esnambuc.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1660,
+   "text": "Basseterre remained capital of the entire French West Indies colony until this year.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1867,
+   "text": "Most of the city structures were built after the great fire.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "civic"
+  },
+  {
+   "year": 1883,
+   "text": "The fountain in the centre of The Circus was built and dedicated.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1946,
+   "text": "Physician George Astaphan, accused of doping, was born.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1950,
+   "text": "Famous singer Joan Armatrading was born in Basseterre.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1951,
+   "text": "Bertil Fox, known as a bodybuilder, was born in the city.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1952,
+   "text": "Ces Podd, a footballer and record appearance holder, was born.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "Olympic bronze medalist Desai Williams was born in the city.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "Kayamba Gumbs, recognized as a footballer, was born here.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1976,
+   "text": "Kim Collins, known as a sprinter, was born in Basseterre.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "Erasmus James, former NFL player for the Minnesota Vikings, was born.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 2000,
+   "text": "Basseterre played host to Carifesta VII outbidding rivals many times its size.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "The once dominating sugar industry closed operations in the city.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "The city hosted matches for the World Cricket Cup after outbidding America.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "The capital and largest city reached an estimated population of fourteen thousand.",
+   "url": "https://en.wikipedia.org/wiki/Basseterre",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

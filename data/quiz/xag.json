@@ -1,0 +1,130 @@
+{
+ "id": "xag",
+ "town": "Antigua Guatemala",
+ "source": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+ "pool": [
+  {
+   "year": 1543,
+   "text": "Spanish conquistadors founded present-day Antigua, naming it Santiago de los Caballeros.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1545,
+   "text": "Construction of first cathedral began using debris from Almolonga settlement.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1566,
+   "text": "King Felipe II granted Antigua title \"Muy Noble y Muy Leal\".",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1608,
+   "text": "Jesuits founded San Lucas school, renowned for literature and grammar.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1653,
+   "text": "San Lucas School staffed by only thirteen priests.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1655,
+   "text": "Society of Jesus purchased entire lot, expanding San Lucas School.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1676,
+   "text": "Royal decree allowed establishment of university in Guatemala.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1681,
+   "text": "University of San Carlos began classes with over sixty students.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1687,
+   "text": "Royal University of San Carlos Borromeo became pontifical by papal bull.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1751,
+   "text": "San Casimiro earthquake destroyed Santiago de Guatemala city.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "environment"
+  },
+  {
+   "year": 1753,
+   "text": "Jesuit plaza construction completed in front of the church.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1775,
+   "text": "Royal decree authorized city move to the Virgin valley.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1776,
+   "text": "Spanish Crown ordered capital relocation to present-day Guatemala City.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1850,
+   "text": "Antigua's estimated population reached nine thousand residents.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1865,
+   "text": "Former Jesuit building operated as vapor activated thread mill.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1935,
+   "text": "The New Adventures of Tarzan filmed in Guatemala with United Fruit support.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1944,
+   "text": "President Jorge Ubico declared Antigua a National Monument.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "San Francisco El Grande rebuilt, protecting it from later quake damage.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  },
+  {
+   "year": 1976,
+   "text": "Major earthquake damaged many historic structures in Antigua.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "environment"
+  },
+  {
+   "year": 1979,
+   "text": "Antigua designated UNESCO World Heritage Site for its Spanish Baroque architecture.",
+   "url": "https://en.wikipedia.org/wiki/Antigua_Guatemala",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

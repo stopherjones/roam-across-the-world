@@ -1,0 +1,130 @@
+{
+ "id": "ros",
+ "town": "Rosario",
+ "source": "https://en.wikipedia.org/wiki/Rosario",
+ "pool": [
+  {
+   "year": 1689,
+   "text": "Captain Luís Romero de Piñeda received part of the lands of the Pago de los Arroyos.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1719,
+   "text": "The Jesuits bought another part of the land and established Estancia San Miguel.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 1793,
+   "text": "Commentators state that Rosario was founded with a local population of 457 inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 1812,
+   "text": "General Manuel Belgrano raised the newly created Argentine flag on the shores of the Paraná.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "culture"
+  },
+  {
+   "year": 1823,
+   "text": "The settlement was elevated to the category of village known as Ilustre y Fiel Villa del Rosario.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 1832,
+   "text": "Charles Darwin travelled through the area and described Rosario as a large town.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "culture"
+  },
+  {
+   "year": 1926,
+   "text": "Rosario had 407,000 inhabitants with 47 percent of them foreign nationals.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 1963,
+   "text": "The large tramway network with 192 km of track was abandoned after competition.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 1969,
+   "text": "Workers and students organized strikes dubbed the Rosariazo against the dictatorship.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1976,
+   "text": "The military dictatorship made hundreds of dissident citizens disappear during the Dirty War.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1983,
+   "text": "Argentina returned to democratic rule after years under military dictatorship.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "Fundación Italia was created as a cultural bond with Italy.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "Hyperinflation caused an economic collapse throughout the entire country.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1995,
+   "text": "Unemployment in the area reached 21.1% and the population fell into poverty.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2003,
+   "text": "The Rosario-Victoria Bridge opened, spanning the Paraná River and connecting with Victoria.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2004,
+   "text": "The city pioneered the creation of a special patrol force called Guardia Urbana Municipal.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "The municipal bank was capitalized by the City and transformed into a joint stock company.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2007,
+   "text": "Hermes Binner was elected Governor of Santa Fe after serving as mayor.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "A 4-metre-tall bronze statue of Che Guevara was unveiled to commemorate his birth anniversary.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Mónica Fein became the first Socialist woman elected mayor in Argentine history.",
+   "url": "https://en.wikipedia.org/wiki/Rosario",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

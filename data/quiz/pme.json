@@ -1,0 +1,130 @@
+{
+ "id": "pme",
+ "town": "Portland, Maine",
+ "source": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+ "pool": [
+  {
+   "year": 1623,
+   "text": "Christopher Levett granted 6,000 acres to found a settlement in Casco Bay",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 1632,
+   "text": "Peninsula settled as fishing and trading village named Casco",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 1658,
+   "text": "Massachusetts Bay Colony took over Casco Bay, renaming town Falmouth",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 1676,
+   "text": "Village destroyed by Abenaki during King Philip's War",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1690,
+   "text": "Battle of Fort Loyal destroyed settlement during King William's War",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1768,
+   "text": "Portland Fire Department was established with over 230 professional firefighters.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "City began razing Franklin Street to build limited‑access highway",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 1971,
+   "text": "The Maine Mall opened in South Portland, depressing downtown commerce",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1979,
+   "text": "East End Treatment Plant began operations near Tukey's Bridge.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "environment"
+  },
+  {
+   "year": 1988,
+   "text": "Gritty McDuff's brewpub founded, first Maine brewpub since Prohibition",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Chef Toni Fiore filmed PBS show Totally Vegetarian in Portland",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Bay Ferries operated high‑speed ferry The Cat to Yarmouth, Nova Scotia.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2008,
+   "text": "Fire Department completed first phase of new campus along the Fore River.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "Craig served as chief of the Portland Police Department.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Voters approved a measure to elect the mayor directly.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Maine Medical Center opened the Hannaford Center for Safety, Innovation, and Simulation.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "First citizen‑elected mayor was sworn into office.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "Portland legalized adult possession and private use of cannabis.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Provincial government rejected proposal to replace defunct Nova Scotia ferry service.",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2018,
+   "text": "Bon Appetit named Portland Restaurant City of the Year",
+   "url": "https://en.wikipedia.org/wiki/Portland%2C_Maine",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

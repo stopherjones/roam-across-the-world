@@ -1,0 +1,130 @@
+{
+ "id": "bjx",
+ "town": "Guanajuato",
+ "source": "https://en.wikipedia.org/wiki/Guanajuato",
+ "pool": [
+  {
+   "year": 1522,
+   "text": "Cristóbal de Olid led the first Spanish expedition to visit the Guanajuato area.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1526,
+   "text": "Abraham de Silva Cuín began to make breads in unique forms and flavors.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1542,
+   "text": "Spanish land-grants were issued for the Apaseo and Chamácuaro areas.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "civic"
+  },
+  {
+   "year": 1555,
+   "text": "San Miguel el Grande was founded to protect roads linking mining camps.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "civic"
+  },
+  {
+   "year": 1576,
+   "text": "The Villa de León was founded to counter attacks by Indigenous peoples.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1590,
+   "text": "The Villa de San Luis de la Paz was founded and named.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "civic"
+  },
+  {
+   "year": 1766,
+   "text": "A group attacked the Caja Real in Guanajuato city to protest taxes.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1786,
+   "text": "The area became an intendancy when authorities divided New Spain.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "civic"
+  },
+  {
+   "year": 1810,
+   "text": "Hidalgo decided to put their discovered plot into action in September.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1821,
+   "text": "Military commanders took the city of Guanajuato and declared independence.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1824,
+   "text": "Guanajuato was officially proclaimed a state of Mexico by Congress.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "civic"
+  },
+  {
+   "year": 1946,
+   "text": "An uprising against the government by Sinarquistas occurred in Leon.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1972,
+   "text": "The first Festival Internacional Cervantino occurred in the state.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "The town was declared a Historic Monument Zone by authorities.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "The Festival Internacional de Cine Expresión en Corto began operating.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "Volkswagen announced a new motor plant to be built in Silao.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The Centro de Innovación of Microsoft was inaugurated in León.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The theft of the gold crown of the Black Christ occurred.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The state sponsored the Expo Bicentenario outside the capital city.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "culture"
+  },
+  {
+   "year": 2024,
+   "text": "Guanajuato became the most violent state with numerous murders.",
+   "url": "https://en.wikipedia.org/wiki/Guanajuato",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

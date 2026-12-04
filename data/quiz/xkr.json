@@ -1,0 +1,70 @@
+{
+ "id": "xkr",
+ "town": "Kairouan",
+ "source": "https://en.wikipedia.org/wiki/Kairouan",
+ "pool": [
+  {
+   "year": 1057,
+   "text": "Invaders captured Kairouan from the Zirids and utterly destroyed the city.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1057,
+   "text": "The conquest by Banu Hilal led to the decline of the medieval community.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1881,
+   "text": "Kairouan was taken by the French, permitting non-Muslims access to the city.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1881,
+   "text": "Non-Muslims were forbidden from living in Kairouan before French arrival.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1882,
+   "text": "The Sousse–Kairouan Decauville railway began operation until it was later regauged.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1981,
+   "text": "Kairouan served as a filming location representing Cairo in a movie.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "The old city of Kairouan became a designated UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "The city of Kairouan contained a total of eighty-nine mosques.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "Kairouan became the leading national producer of chili peppers and apricots.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2023,
+   "text": "A section of wall near the Gate of the Leather Workers collapsed.",
+   "url": "https://en.wikipedia.org/wiki/Kairouan",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

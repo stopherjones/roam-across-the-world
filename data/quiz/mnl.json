@@ -1,0 +1,130 @@
+{
+ "id": "mnl",
+ "town": "Manila",
+ "source": "https://en.wikipedia.org/wiki/Manila",
+ "pool": [
+  {
+   "year": 1258,
+   "text": "Tagalog-fortified polity Maynila existed on modern Manila site.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "culture"
+  },
+  {
+   "year": 1365,
+   "text": "Manila conquered by Hindu Majapahit Empire and named Selurong.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1521,
+   "text": "Binondo founded as world’s oldest Chinatown, hub of Chinese commerce",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1571,
+   "text": "Miguel López de Legazpi began building Intramuros after Battle of Bangkusay.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1571,
+   "text": "Legazpi arrived and declared Manila a New Spain territory.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1574,
+   "text": "Manila besieged by Chinese pirate Lim Hong, thwarted by locals.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Intensive U.S. bombing destroyed most pre‑war Spanish colonial architecture.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "Government created People's Homesite and Housing Corporation for public housing",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "civic"
+  },
+  {
+   "year": 1948,
+   "text": "President Quirino moved national seat of government to Quezon City.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "Arsenio Lacson became Manila's first elected mayor, starting a Golden Age.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "Former Manila Royal Hotel building became SM Clearance Center with revolving restaurant",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "Marcos declared martial law, shutting down Manila media outlets.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1972,
+   "text": "Martial law declaration dissolved Congress; Batasang Pambansa established",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1975,
+   "text": "Metropolitan Manila region formally created, incorporating Manila and surrounding cities.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "La Tondeña Distillery strike marked early open resistance to Marcos regime.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1984,
+   "text": "September Welcome Rotonda protest dispersed after Aquino assassination.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1986,
+   "text": "Corazon Aquino held People’s Victory rally at Luneta Park.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "civic"
+  },
+  {
+   "year": 1992,
+   "text": "Alfredo Lim elected first Chinese‑Filipino mayor of Manila.",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "civic"
+  },
+  {
+   "year": 1993,
+   "text": "Planning of the 'last lung of Manila' park with diverse native trees",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "environment"
+  },
+  {
+   "year": 1997,
+   "text": "MWSS privatized, splitting water concession into east and west zones",
+   "url": "https://en.wikipedia.org/wiki/Manila",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

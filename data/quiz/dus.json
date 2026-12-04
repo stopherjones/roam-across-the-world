@@ -1,0 +1,130 @@
+{
+ "id": "dus",
+ "town": "Dusseldorf",
+ "source": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+ "pool": [
+  {
+   "year": 1288,
+   "text": "Town privileges were granted to the village on the banks of the Düssel.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1573,
+   "text": "Düsseldorf City Hall was completed in the city.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "civic"
+  },
+  {
+   "year": 1585,
+   "text": "The earliest theatrical events are dated in the city.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1706,
+   "text": "The Grupello-Haus was probably designed for Duke Johann Wilhelm.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1815,
+   "text": "The Rhineland including Düsseldorf was incorporated into the Kingdom of Prussia.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1838,
+   "text": "Schumacher opened as the first brewery to use the name Alt.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "Peter Kurten committed a series of sexual homicides in Dusseldorf.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1929,
+   "text": "Kaiserswerth eventually became a suburb of Düsseldorf.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "civic"
+  },
+  {
+   "year": 1933,
+   "text": "Hilarius Gilges became an Afro-German actor and victim of Nazism.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "Düsseldorf was made capital of the newly established state.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "Igedo organised fashion shows staged in the city.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1956,
+   "text": "A cultural institution was founded and located in Palais Wittgenstein.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "The New Synagogue was inaugurated on Zietenstraße in Golzheim.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1964,
+   "text": "The growing expatriate population led to founding the Japanese Club.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "civic"
+  },
+  {
+   "year": 1970,
+   "text": "The Düsseldorfer Schauspielhaus was completed with modern curved architecture.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "The Heinrich Heine Prize has been awarded every three years.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1972,
+   "text": "The city of Dusseldorf has awarded seven annual grant prizes.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1975,
+   "text": "A Japanese garden was created in Nordpark in the city.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1982,
+   "text": "Power metal band Warlock was formed in the city.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "culture"
+  },
+  {
+   "year": 1996,
+   "text": "The airport buildings were partly destroyed by a devastating fire.",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

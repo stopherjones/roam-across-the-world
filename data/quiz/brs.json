@@ -1,0 +1,130 @@
+{
+ "id": "brs",
+ "town": "Bristol",
+ "source": "https://en.wikipedia.org/wiki/Bristol",
+ "pool": [
+  {
+   "year": 1129,
+   "text": "St James Priory was established as a Benedictine monastery.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "civic"
+  },
+  {
+   "year": 1155,
+   "text": "The city received an official royal charter.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "civic"
+  },
+  {
+   "year": 1373,
+   "text": "King Edward III granted a charter making Bristol a county.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1497,
+   "text": "Venetian John Cabot made landfall in North America.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1542,
+   "text": "The former Augustinian monastery church became the seat of the bishop.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "civic"
+  },
+  {
+   "year": 1739,
+   "text": "John Wesley founded the first local Methodist chapel named the New Room.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "culture"
+  },
+  {
+   "year": 1926,
+   "text": "The Portway connecting the M5 and city centre opened as Britain's most expensive road.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1933,
+   "text": "Physicist Paul Dirac received the Nobel Prize for contributions to quantum mechanics.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "St James' Presbyterian Church was bombed and never used as a church again.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "Cecil Frank Powell received the Nobel Prize for his photographic method studying nuclear processes.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "culture"
+  },
+  {
+   "year": 1960,
+   "text": "The Bristol Cars company was successfully spun off from manufacturing.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1963,
+   "text": "The Bristol Bus Boycott drove the passage of important legislation.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1969,
+   "text": "The British Concorde prototype made its maiden flight from Filton.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1974,
+   "text": "The IRA carried out a bombing attack in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1977,
+   "text": "Sustrans, creators of the National Cycle Network, was founded as Cyclebag.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "environment"
+  },
+  {
+   "year": 1980,
+   "text": "The St Pauls riot protested against racism and police harassment.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1983,
+   "text": "Hewlett Packard opened its national research laboratory in the city.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1988,
+   "text": "Resourcesaver, a non-profit business, was established by Avon Friends of the Earth.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "environment"
+  },
+  {
+   "year": 1995,
+   "text": "The Ministry of Defence Procurement Executive moved headquarters to Abbey Wood.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "The inaugural International Festival of the Sea was held in docks.",
+   "url": "https://en.wikipedia.org/wiki/Bristol",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

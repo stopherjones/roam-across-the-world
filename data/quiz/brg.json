@@ -1,0 +1,130 @@
+{
+ "id": "brg",
+ "town": "Bruges",
+ "source": "https://en.wikipedia.org/wiki/Bruges",
+ "pool": [
+  {
+   "year": 1036,
+   "text": "Emma of Normandy received in Bruges by Baldwin V of Flanders.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "civic"
+  },
+  {
+   "year": 1089,
+   "text": "Bruges becomes the capital of the County of Flanders.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1128,
+   "text": "Bruges receives its city charter on 27 July.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "civic"
+  },
+  {
+   "year": 1134,
+   "text": "Storm creates natural channel at the Zwin, restoring sea access.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "environment"
+  },
+  {
+   "year": 1277,
+   "text": "First Genoese merchant fleet arrives, linking Bruges to Mediterranean trade.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1297,
+   "text": "Franco‑Flemish War begins; Bruges sides with France and surrenders.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1302,
+   "text": "Bruges Matins: local militia massacre French garrison on 18 May.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1309,
+   "text": "The Bourse opens, likely the world’s first stock exchange.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1314,
+   "text": "Venetian galleys first appear in Bruges’ port, joining trade network.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1940,
+   "text": "German forces occupy Bruges during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "Canadian 12th Manitoba Dragoons liberate Bruges on 12 September.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2000,
+   "text": "Historic Centre of Bruges designated a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "Bruges named European Capital of Culture, boosting international tourism.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Two‑way cycle traffic allowed on more streets; car traffic unchanged.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "environment"
+  },
+  {
+   "year": 2007,
+   "text": "Cultural and artistic cooperation inaugurated between Bruges and Mons.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Mayors of Burgos and Bruges sign cooperation declaration.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Thread Routes film series episode shot partly in Bruges.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Bollywood film PK includes opening scenes set in Bruges.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "The Monuments Men depicts Madonna of Bruges rescued from Nazis.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "Hallmark movie Love, Romance & Chocolate set in Bruges.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

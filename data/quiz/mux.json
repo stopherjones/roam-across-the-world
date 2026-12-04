@@ -1,0 +1,106 @@
+{
+ "id": "mux",
+ "town": "Multan",
+ "source": "https://en.wikipedia.org/wiki/Multan",
+ "pool": [
+  {
+   "year": 1005,
+   "text": "Mahmud of Ghazni led an expedition against Multan ruler Fateh Daud.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1175,
+   "text": "Muhammad Ghori conquered Isma'ili-ruled Multan after invading via the Gomal Pass.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1398,
+   "text": "Pir Muhammad forces captured the city of Multan following a long siege.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1445,
+   "text": "Multan became the capital of the Langah Sultanate in the region.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1580,
+   "text": "Multan Province was formed after reforms of emperor Akbar in the Mughal Empire.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "civic"
+  },
+  {
+   "year": 1627,
+   "text": "Multan was encircled by walls built on the order of Murad Baksh.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "civic"
+  },
+  {
+   "year": 1756,
+   "text": "The city walls were rebuilt by Ali Mohammad Khakwani in Multan.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "civic"
+  },
+  {
+   "year": 1757,
+   "text": "Ali Mohammad Khakwani built the Ali Muhammad Khan Mosque in Multan.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "culture"
+  },
+  {
+   "year": 1818,
+   "text": "The Sikh Empire ruled over Multan until it was captured by the British.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1827,
+   "text": "The population of Multan rose from approximately forty thousand residents.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "culture"
+  },
+  {
+   "year": 1848,
+   "text": "The siege of Multan began when local Sikhs murdered two British emissaries.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1849,
+   "text": "British forces breached the walls of the Multan Fort during conflict.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "Minority Hindus and Sikhs migrated to India from Multan en masse.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Multan was reorganised as a City District composed of six autonomous towns.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "civic"
+  },
+  {
+   "year": 2015,
+   "text": "A new terminal building was formally inaugurated by the Prime Minister.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2017,
+   "text": "The Multan Metrobus commenced service as a bus rapid transit line.",
+   "url": "https://en.wikipedia.org/wiki/Multan",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

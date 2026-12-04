@@ -1,0 +1,70 @@
+{
+ "id": "ool",
+ "town": "Gold Coast",
+ "source": "https://en.wikipedia.org/wiki/Gold_Coast",
+ "pool": [
+  {
+   "year": 1482,
+   "text": "Portuguese Gold Coast established in West Africa under Portuguese control.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1598,
+   "text": "Dutch Gold Coast established in West Africa under Dutch control.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1650,
+   "text": "Swedish Gold Coast established in West Africa under Swedish control.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1658,
+   "text": "Danish Gold Coast established in West Africa under Denmark Norway control.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1682,
+   "text": "Brandenburger Gold Coast and Prussian Gold Coast established by Germans.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1821,
+   "text": "Gold Coast British colony established in West Africa under British control.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1977,
+   "text": "Gold Coast album released by John Coltrane and Wilbur Harden.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "culture"
+  },
+  {
+   "year": 1980,
+   "text": "Gold Coast novel published by author Elmore Leonard.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "The Gold Coast novel published by author Kim Stanley Robinson.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "The Gold Coast novel published by author Nelson DeMille.",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

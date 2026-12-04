@@ -1,0 +1,130 @@
+{
+ "id": "pvd",
+ "town": "Providence",
+ "source": "https://en.wikipedia.org/wiki/Providence",
+ "pool": [
+  {
+   "year": 1974,
+   "text": "King Crimson released a track titled Providence from the album Red.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 1977,
+   "text": "Alain Resnais directed a French and Swiss film titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "Sonic Youth released a track named Providence from Daydream Nation.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "Godspeed You Black Emperor released a track named Providence from their album.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "An American television series titled Providence aired on NBC until two thousand two.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "The X-Files featured an episode titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Radio-Canada broadcast a television series titled Providence until twenty eleven.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2007,
+   "text": "Deerhunter released a track titled Providence from the album Cryptograms.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Callisto released a musical work titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2009,
+   "text": "Withered Hand released a track titled Providence from Good News.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Ulver released a track titled Providence from Wars of the Roses.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2011,
+   "text": "Pirates of the Caribbean On Stranger Tides featured a fictional Royal Navy warship.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "Foals released a track titled Providence from Holy Fire.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Poor Man's Poison released a musical work titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2014,
+   "text": "Agents of S H I E L D aired an episode titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Tremonti released a track titled Providence from Cauterize.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Alan Moore and Jacen Burrows created a graphic novel titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2017,
+   "text": "Nathan Fake released an album titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "Caroline Kepnes authored a novel titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "Max Barry authored a novel titled Providence.",
+   "url": "https://en.wikipedia.org/wiki/Providence",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

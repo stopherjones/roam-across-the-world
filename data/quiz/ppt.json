@@ -1,0 +1,94 @@
+{
+ "id": "ppt",
+ "town": "Pontianak",
+ "source": "https://en.wikipedia.org/wiki/Pontianak",
+ "pool": [
+  {
+   "year": 1771,
+   "text": "The city of Pontianak was founded around an old trading station on Borneo.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1773,
+   "text": "The Dutch started to go to Pontianak from Batavia.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1777,
+   "text": "The Chinese declared the formation of the Lanfang Republic led by Luo Fangbo.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1778,
+   "text": "Dutch colonialists from Batavia entered Pontianak, led by Willem Ardinpola.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1884,
+   "text": "Lanfang finally surrendered to the Dutch and was dissolved due to being outnumbered.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1912,
+   "text": "The Dutch proclaimed their occupation when the Qing Dynasty collapsed.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1942,
+   "text": "The Japanese occupied Pontianak and expelled the Dutch.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "A Dutch military court in Pontianak convicted Japanese Admiral Michiaki Kamada.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "Independence was granted to a Republic of the United States of Indonesia.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "The federal United States of Indonesia was dissolved, turning Indonesia into a unitary state.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1988,
+   "text": "The city of Pontianak celebrated the New Year twice on January 1.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "civic"
+  },
+  {
+   "year": 2005,
+   "text": "Large and medium industrial enterprises in the city numbered thirty-four companies.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "Cassava, rice, and yams were noted as the most prominent crops.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2009,
+   "text": "The government website of Pontianak City posted specific ethnicity data.",
+   "url": "https://en.wikipedia.org/wiki/Pontianak",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

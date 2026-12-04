@@ -1,0 +1,130 @@
+{
+ "id": "ixm",
+ "town": "Madurai",
+ "source": "https://en.wikipedia.org/wiki/Madurai",
+ "pool": [
+  {
+   "year": 1378,
+   "text": "The Madurai Sultanate was annexed by the Vijayanagara Empire",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1559,
+   "text": "Madurai became independent from Vijayanagar under the rule of Nayaks",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1636,
+   "text": "Thirumalai Nayakar constructed the palace complex of Thirumalai Nayak Palace",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "culture"
+  },
+  {
+   "year": 1736,
+   "text": "The rule of the Nayaks ended in Madurai",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1801,
+   "text": "Madurai came under the direct control of the British East India Company",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1837,
+   "text": "The fortifications around the temple were demolished by the British",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 1866,
+   "text": "The Madurai Municipal Corporation was established on November 1st",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 1921,
+   "text": "Mahatma Gandhi first adopted the loin cloth as his mode of dress",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "Rajagopalachari removed restrictions prohibiting Shanars and Dalits from entering Hindu temples",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "The sewer system was further expanded by a corporation plan",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 1971,
+   "text": "The municipality of Madurai was upgraded to a Municipal Corporation",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 1975,
+   "text": "Television broadcasting from Chennai for whole of Tamil Nadu was started",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "The sewer system was expanded by a corporation plan",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "A regional passport office was opened to cater to the needs of nine districts",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The corporation received several awards for implementing development works",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Millions of tourists visited Madurai including a large number of foreigners",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "The Corporation of Madurai expanded the area of its jurisdiction",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Madurai district is represented in the Lok Sabha by three members",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 2025,
+   "text": "Madurai was ranked as the dirtiest city in India in a report",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  },
+  {
+   "year": 2026,
+   "text": "A branch of All India Institutes of Medical Sciences in Thoppur is set to be completed",
+   "url": "https://en.wikipedia.org/wiki/Madurai",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

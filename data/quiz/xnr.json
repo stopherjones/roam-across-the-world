@@ -1,0 +1,130 @@
+{
+ "id": "xnr",
+ "town": "Nara",
+ "source": "https://en.wikipedia.org/wiki/Nara",
+ "pool": [
+  {
+   "year": 1420,
+   "text": "Birth of crown Prince Rao Nara of Nadol, India",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1487,
+   "text": "Death of crown Prince Rao Nara of Nadol, India",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1697,
+   "text": "Birth of Gorkha king Nara Bhupal Shah",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1743,
+   "text": "Death of Gorkha king Nara Bhupal Shah",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1868,
+   "text": "Birth of Imperial Japanese Army general Takeji Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1906,
+   "text": "Birth of Nepalese poet Nara Nath Acharya",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1936,
+   "text": "Birth of Japanese basketball player Setsuo Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1941,
+   "text": "Birth of German‑Brazilian jungle guide Tatunca Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1959,
+   "text": "Birth of Japanese artist Yoshitomo Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1960,
+   "text": "Birth of Nepalese long‑distance runner Nara Bahadur Dahal",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1962,
+   "text": "Death of Imperial Japanese Army general Takeji Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1981,
+   "text": "Birth of Mexican synchronized swimmer Nara Falcón",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1981,
+   "text": "Birth of South Korean singer Jang Na‑ra",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "Birth of Indian politician Nara Lokesh",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "Birth of Argentine media personality Wanda Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1988,
+   "text": "Birth of Argentine model Zaira Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "Death of Brazilian singer Nara Leão",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Birth of Japanese tennis player Kurumi Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 1993,
+   "text": "Birth of Japanese footballer Tatsuki Nara",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  },
+  {
+   "year": 2001,
+   "text": "Birth of fashion model and internet personality Nara Smith",
+   "url": "https://en.wikipedia.org/wiki/Nara",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

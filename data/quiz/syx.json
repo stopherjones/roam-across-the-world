@@ -1,0 +1,130 @@
+{
+ "id": "syx",
+ "town": "Shenyang",
+ "source": "https://en.wikipedia.org/wiki/Shenyang",
+ "pool": [
+  {
+   "year": 1044,
+   "text": "Wugoujingguang Sarira Pagoda was erected during the Liao dynasty",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1368,
+   "text": "The Ming dynasty established a regional military command and made Shenyang a guard town.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1388,
+   "text": "City commissioner Min Zhong wrote to the Hongwu Emperor to request wall upgrades.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1621,
+   "text": "The Battle of Shen-Liao resulted in Shenyang serving as the Later Jin capital.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1626,
+   "text": "The Imperial Palace was constructed under Nurhaci's orders to symbolize political status.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1636,
+   "text": "Shisheng Temple was built for the Qing royal family",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1927,
+   "text": "The Fengtian City Station was built on the orders of warlord Zhang Zuolin.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1927,
+   "text": "Fengyong University was established with private funding",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1928,
+   "text": "Warlord Zhang Zuolin was assassinated when his train was blown up.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1931,
+   "text": "The Mukden incident led to the Japanese invasion and occupation of Manchuria.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1932,
+   "text": "Fengtian City Plan was proposed by the government",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1945,
+   "text": "Emperor Puyi was captured in Shenyang Airport by the Soviets while fleeing.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "Shenyang was captured by the People's Liberation Army following the Liaoshen Campaign.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "The tram network was closed after replacement",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1994,
+   "text": "Pengying Palace was built in Northeast China",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The 3rd Ring Road was completed",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "civic"
+  },
+  {
+   "year": 1998,
+   "text": "Shenyang Transformation International School was founded",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "The entire network was demolished after an accident",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "A large 1930s smelter in the central city was closed.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2005,
+   "text": "Shenyang was awarded the national forest city title.",
+   "url": "https://en.wikipedia.org/wiki/Shenyang",
+   "theme": "environment"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

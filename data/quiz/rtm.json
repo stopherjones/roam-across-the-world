@@ -1,0 +1,130 @@
+{
+ "id": "rtm",
+ "town": "The Hague",
+ "source": "https://en.wikipedia.org/wiki/The_Hague",
+ "pool": [
+  {
+   "year": 1229,
+   "text": "Floris IV presumably purchased a third court situated by the present-day Hofvijver.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "civic"
+  },
+  {
+   "year": 1234,
+   "text": "Floris IV died in a tournament before anything was built.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1242,
+   "text": "The village that originated around the Binnenhof first appeared in historical records.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "civic"
+  },
+  {
+   "year": 1248,
+   "text": "William II was elected King of the Romans and turned the court into a royal palace.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1256,
+   "text": "William II died before the royal palace at the Binnenhof was completed.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1347,
+   "text": "The fuller form 's-Gravenhage, meaning the count's enclosure, first appeared in official usage.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "civic"
+  },
+  {
+   "year": 1358,
+   "text": "The settlement became the primary residence of the Counts of Holland.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "The Royal Air Force mistakenly bombed the Bezuidenhout quarter.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1949,
+   "text": "Indo people began referring to the city as the Widow of the Indies.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1965,
+   "text": "The population of the city peaked at approximately 600,000 inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "civic"
+  },
+  {
+   "year": 1988,
+   "text": "Buildings designed by Rem Koolhaas were constructed to later make space for Amare.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "culture"
+  },
+  {
+   "year": 1990,
+   "text": "The municipal government adopted the shorter name in deference to common usage.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "Four Roman milestones were discovered at the location known as Wateringse Veld.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "A large percentage of jobs were offered by the Dutch government or international institutions.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "Leiden University College The Hague was established to make the city student-friendly.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "The Hague welcomed 1.2 million tourists, with half coming from abroad.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "The city hosted the major international conference known as the Nuclear Security Summit.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2019,
+   "text": "The National Department of Criminal Investigation performed a raid on homes and offices.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2023,
+   "text": "De Mos and Guernaoui were acquitted of all charges.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2025,
+   "text": "The city hosted the international political meeting known as the NATO Summit.",
+   "url": "https://en.wikipedia.org/wiki/The_Hague",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

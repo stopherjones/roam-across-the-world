@@ -1,0 +1,130 @@
+{
+ "id": "sdf",
+ "town": "Louisville",
+ "source": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+ "pool": [
+  {
+   "year": 1778,
+   "text": "Named after King Louis XVI of France, Louisville was founded by George Rogers Clark.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "civic"
+  },
+  {
+   "year": 1780,
+   "text": "The Virginia General Assembly approved the town charter of Louisville two years later.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "civic"
+  },
+  {
+   "year": 1828,
+   "text": "The population grew to 7,000 and Louisville became an incorporated city.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1855,
+   "text": "Protestant mobs attacked German and Irish Catholic neighborhoods on election day.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1875,
+   "text": "The first Kentucky Derby was held at the Louisville Jockey Club track.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  },
+  {
+   "year": 1890,
+   "text": "An F4 tornado tore through the city and nearly destroyed downtown Louisville.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "environment"
+  },
+  {
+   "year": 1929,
+   "text": "Louisville completed the lock and dam in the Falls of the Ohio.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1937,
+   "text": "The Louisville Orchestra was founded by conductor Robert Whitney.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  },
+  {
+   "year": 1946,
+   "text": "The factory was sold to International Harvester for large-scale production of tractors.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1950,
+   "text": "The Census Bureau reported Louisville's population as 84.3% white and 15.6% black.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "A major F4 tornado hit Louisville as part of the Super Outbreak.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "environment"
+  },
+  {
+   "year": 1983,
+   "text": "The Kentucky Center was dedicated in the downtown hotel and entertainment district.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  },
+  {
+   "year": 1999,
+   "text": "Medical advances in Louisville include the first human hand transplant in the US.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "The City of Louisville and Jefferson County merged their governments, forming coterminous borders.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "The Frazier History Museum opened as an armaments museum but since has expanded its focus.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "The Muhammad Ali Center opened in Museum Row and features boxing memorabilia.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "Code Louisville received recognition from then-President Barack Obama.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "civic"
+  },
+  {
+   "year": 2020,
+   "text": "Police officers executed a search warrant which led to the killing of Breonna Taylor.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2023,
+   "text": "A mass shooting occurred at the Old National Bank, killing five people.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2024,
+   "text": "The Louisville Orchestra won the Grammy Award for Best Classical Instrumental Solo.",
+   "url": "https://en.wikipedia.org/wiki/Louisville%2C_Kentucky",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

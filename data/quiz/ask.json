@@ -1,0 +1,118 @@
+{
+ "id": "ask",
+ "town": "Yamoussoukro",
+ "source": "https://en.wikipedia.org/wiki/Yamoussoukro",
+ "pool": [
+  {
+   "year": 1893,
+   "text": "Grand-Bassam served as the previous capital city of Ivory Coast.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1900,
+   "text": "Bingerville served as a previous capital city of Ivory Coast.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1909,
+   "text": "The Akoué revolted against the administration on the orders of the Chief of Djamlabo.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1910,
+   "text": "Kouassi N'Go, Chief of the Akoué, was assassinated by Akoué rebels.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1919,
+   "text": "The civil station of Yamoussoukro was removed.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1929,
+   "text": "Queen Yamoussou ran the city of N'Gokro at the time of French colonization.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1933,
+   "text": "Abidjan served as a previous capital city of Ivory Coast.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1939,
+   "text": "Félix Houphouët-Boigny became the leader of the village.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1950,
+   "text": "The village comprised five hundred inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1965,
+   "text": "President Félix Houphouët-Boigny visited plantations and invited leaders to transpose agricultural achievements.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "culture"
+  },
+  {
+   "year": 1977,
+   "text": "Houphouët offered his plantations to the State on July twenty first.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1983,
+   "text": "Yamoussoukro became the legal capital of Ivory Coast.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "Pope John Paul II consecrated the Basilica of Our Lady of Peace.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "culture"
+  },
+  {
+   "year": 1995,
+   "text": "The Yamoussoukro International Airport had an average of six hundred passengers and 36 flights.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2001,
+   "text": "The city was governed as part of the Yamoussoukro Department and incorporated into Lacs Region.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "civic"
+  },
+  {
+   "year": 2011,
+   "text": "The department was abolished and the autonomous district of Yamoussoukro was created.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "civic"
+  },
+  {
+   "year": 2012,
+   "text": "The city of Yamoussoukro became the sole commune in the autonomous district.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "Yamoussoukro became the third most populous city in the Ivory Coast.",
+   "url": "https://en.wikipedia.org/wiki/Yamoussoukro",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

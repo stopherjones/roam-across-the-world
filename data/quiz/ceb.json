@@ -1,0 +1,130 @@
+{
+ "id": "ceb",
+ "town": "Cebu",
+ "source": "https://en.wikipedia.org/wiki/Cebu",
+ "pool": [
+  {
+   "year": 1521,
+   "text": "Ferdinand Magellan's crew arrived, beginning Spanish exploration of Cebu.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1565,
+   "text": "Miguel López de Legazpi landed on Cebu, prepared for war after Magellan’s death.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1824,
+   "text": "Pope Leo XII signed the Bantayan Indult granting special permission.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "culture"
+  },
+  {
+   "year": 1898,
+   "text": "Cebu ceded to the United States after Spanish–American and Philippine–American wars.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1901,
+   "text": "Cebu governed briefly by the United States before becoming a chartered city.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 1906,
+   "text": "Topographic and geologic survey conducted in Compostela, Danao, and Carmen.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1937,
+   "text": "Cebu officially became a chartered city on February 24.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 1942,
+   "text": "Japanese forces occupied Cebu, using it as a major base during World War II.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "Allied forces landed and liberated Cebu during the Philippines’ liberation.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1946,
+   "text": "Cebu achieved independence from colonial rule following World War II.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "Marcos regime arrested columnist Resil Mojares and lawyer Democrito Barcenas.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 1981,
+   "text": "Pope John Paul II called Cebu the birthplace of Christianity in the Philippines.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "culture"
+  },
+  {
+   "year": 1983,
+   "text": "Opposition leader Ribomapil Holganza arrested with his son on Christmas Day.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 1985,
+   "text": "Marcos critic Rudy Romano disappeared after being accosted in Cebu City.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 1986,
+   "text": "Cebu became a focal point for civil disobedience before the People Power Revolution.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Bogo, Carcar, and Naga attained component‑city status.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Ramon Aboitiz Foundation launched the heritage‑night program Gabii sa Kabilin.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "culture"
+  },
+  {
+   "year": 2012,
+   "text": "Cebu hosted ASEAN Telecommunications and IT Ministers Meeting and Senior Officials Meeting.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Cebu listed among Condé Nast Traveler’s World’s Best Islands for the first time.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "environment"
+  },
+  {
+   "year": 2019,
+   "text": "Cebu welcomed 1.4 million foreign tourists, becoming a top destination.",
+   "url": "https://en.wikipedia.org/wiki/Cebu",
+   "theme": "food_daily"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

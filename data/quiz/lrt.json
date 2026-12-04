@@ -1,0 +1,130 @@
+{
+ "id": "lrt",
+ "town": "Lorient",
+ "source": "https://en.wikipedia.org/wiki/Lorient",
+ "pool": [
+  {
+   "year": 1664,
+   "text": "Jean-Baptiste Colbert founded the French East Indies Company",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1666,
+   "text": "Louis XIV granted lands of Port‑Louis to the French East Indies Company",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "civic"
+  },
+  {
+   "year": 1669,
+   "text": "First ship Le Soleil d'Orient constructed, giving Lorient its name",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "culture"
+  },
+  {
+   "year": 1690,
+   "text": "French Royal Navy opened a base in Lorient under Colbert de Seignelay",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1700,
+   "text": "Law forced people to leave the domain and settle on the Faouédic heath",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "civic"
+  },
+  {
+   "year": 1732,
+   "text": "Company moved sales headquarters from Nantes to Lorient",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1734,
+   "text": "Sales began in Lorient, later peaking at 25 million livres",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1735,
+   "text": "New streets were laid out in Lorentz",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "civic"
+  },
+  {
+   "year": 1738,
+   "text": "Lorient granted city status",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "civic"
+  },
+  {
+   "year": 1889,
+   "text": "Municipal fish market created, expanding local fishing trade",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "food_daily"
+  },
+  {
+   "year": 1941,
+   "text": "German occupiers established a U‑boat base at Lorient",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "Allied bombing dropped 4,000 tons of bombs on Lorient",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "Lorient surrounded by Allied troops after Normandy breakout",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1960,
+   "text": "New Hôtel de Ville (city hall) completed",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "civic"
+  },
+  {
+   "year": 1967,
+   "text": "Dam built, stopping the river Ter from flowing into the estuary",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "environment"
+  },
+  {
+   "year": 1970,
+   "text": "Festival interceltique began, held each August",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "culture"
+  },
+  {
+   "year": 1991,
+   "text": "Last temporary wooden shack in Soye settlement demolished",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "civic"
+  },
+  {
+   "year": 1995,
+   "text": "Former U‑boat base decommissioned and transferred to civilian use",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2007,
+   "text": "Lorient launched a linguistic plan through Ya d'ar brezhoneg",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "culture"
+  },
+  {
+   "year": 2025,
+   "text": "FC Lorient won Ligue 2, promoting to Ligue 1",
+   "url": "https://en.wikipedia.org/wiki/Lorient",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "openai/gpt-oss-120b"
+}

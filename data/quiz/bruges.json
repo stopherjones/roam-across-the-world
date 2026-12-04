@@ -1,0 +1,112 @@
+{
+ "id": "bruges",
+ "town": "bruges",
+ "source": "https://en.wikipedia.org/wiki/Bruges",
+ "pool": [
+  {
+   "year": 1089,
+   "text": "Bruges became the capital of the County of Flanders during that historical period.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "civic"
+  },
+  {
+   "year": 1128,
+   "text": "Bruges received its city charter on July 27 and built new walls.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "civic"
+  },
+  {
+   "year": 1134,
+   "text": "A storm re-established direct access to the sea through a natural channel.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "environment"
+  },
+  {
+   "year": 1277,
+   "text": "The first merchant fleet from the Republic of Genoa appeared in the port.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1302,
+   "text": "The local militia massacred the French garrison during the uprising known as Bruges Matins.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1309,
+   "text": "The Bourse opened and developed into the most sophisticated money market.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1544,
+   "text": "The exported goods from Bruges were estimated at a total of 17000 guilders.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1578,
+   "text": "The city briefly came under Protestant rule during the late sixteenth century.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "civic"
+  },
+  {
+   "year": 1907,
+   "text": "The port of Zeebrugge was built to expand maritime and trade capacity.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1909,
+   "text": "The Bruges Forward association came into operation to improve tourism.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 1918,
+   "text": "Allied forces liberated the city from German occupation during the autumn.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1944,
+   "text": "Canadian troops of the 12th Manitoba Dragoons liberated the occupied city.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1987,
+   "text": "The British ferry Herald of Free Enterprise capsized near the port.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2000,
+   "text": "The Historic Centre of Bruges was designated as a UNESCO World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2002,
+   "text": "International tourism boomed as the city became European Capital of Culture.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "Signs were changed to allow two-way cycle traffic on more streets.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "food_daily"
+  },
+  {
+   "year": 2007,
+   "text": "Cultural and artistic cooperation between Mons and Bruges was officially inaugurated.",
+   "url": "https://en.wikipedia.org/wiki/Bruges",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-04",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}
