@@ -352,7 +352,7 @@ function foodSpecialtiesLoad(){
    if(!r.ok)throw new Error("Food specialties request failed ("+r.status+")");
    return r.json();
   }).then(function(data){
-   if(!data||!Array.isArray(data.cities))throw new Error("Food specialties data has an unexpected format");
+   if(!Array.isArray(data))throw new Error("Food specialties data has an unexpected format");
    FOOD_SPECIALTIES=data;
    return data;
   }).catch(function(error){
@@ -364,13 +364,11 @@ function foodSpecialtiesLoad(){
 }
 function foodSpecialtiesFor(pid,data){
  var place=N[pid]||placeOf(pid),country=PLACE_COUNTRY[pid];
- if(!place||!country||!data||!Array.isArray(data.cities))return[];
+ if(!place||!country||!Array.isArray(data))return[];
  var city=String(place.n).trim().toLowerCase(),countryName=String(country).trim().toLowerCase();
- for(var i=0;i<data.cities.length;i++){
-  var entry=data.cities[i];
-  if(entry&&String(entry.city||"").trim().toLowerCase()===city&&String(entry.country||"").trim().toLowerCase()===countryName&&Array.isArray(entry.specialties)&&entry.specialties.length)return entry.specialties;
- }
- return[];
+ return data.filter(function(entry){
+  return entry&&String(entry.city||"").trim().toLowerCase()===city&&String(entry.country||"").trim().toLowerCase()===countryName;
+ });
 }
 function cityStayAction(fn,args){
  return esc(fn+"("+args.map(function(value){return typeof value==="string"?JSON.stringify(value):String(value)}).join(",")+")")
@@ -544,7 +542,7 @@ function cityStayContentHtml(stay,data,error){
  var dishes=foodSpecialtiesFor(stay.cityId,data),meal=stay.eatenDish,localBody="";
  if(meal){
   var mealUrl=typeof meal.url==="string"&&meal.url.indexOf("https://")===0?meal.url:"";
-  var mealImage=meal.thumbnail&&typeof meal.thumbnail.url==="string"&&meal.thumbnail.url.indexOf("https://")===0?meal.thumbnail.url:"";
+  var mealImage=typeof meal["thumbnail-url"]=== "string"&&meal["thumbnail-url"].indexOf("https://")===0?meal["thumbnail-url"]:(meal.thumbnail&&typeof meal.thumbnail.url==="string"&&meal.thumbnail.url.indexOf("https://")===0?meal.thumbnail.url:"");
   localBody="<div class='sighting-card stay-eaten-card'>"+(mealImage?"<span class='sighting-thumb'><img src='"+esc(mealImage)+"' alt=''></span>":"<span class='sighting-thumb stay-dish-placeholder' aria-hidden='true'></span>")+"<div class='sighting-info'><b>"+esc(meal.name)+"</b>"+(meal.description?"<small>"+esc(meal.description)+"</small>":"")+(mealUrl?"<a href='"+esc(mealUrl)+"' target='_blank' rel='noopener'>Read about this dish</a>":"")+"</div></div><p class='mute'>One dish can be recorded per stay.</p>";
  }else if(error){
   localBody="<p class='mute'>Local dishes could not be loaded: "+esc(error.message||error)+".</p>";
@@ -553,7 +551,7 @@ function cityStayContentHtml(stay,data,error){
  }else{
   localBody="<p class='mute'>Choose one dish you ate during this stay. This choice can only be saved once.</p><fieldset class='stay-dish-options sighting-grid'><legend class='sr-only'>Local dishes</legend>"+dishes.map(function(d,index){
    if(!d||!d.name)return"";
-   var img=d.thumbnail&&typeof d.thumbnail.url==="string"&&d.thumbnail.url.indexOf("https://")===0?"<img src='"+esc(d.thumbnail.url)+"' alt='' loading='lazy'>":"";
+   var img=typeof d["thumbnail-url"]==="string"&&d["thumbnail-url"].indexOf("https://")===0?"<img src='"+esc(d["thumbnail-url"])+"' alt='' loading='lazy'>":"";
    return"<label class='stay-dish-option sighting-card'><input type='radio' name='stay-dish' value='"+index+"'><span class='sighting-thumb'>"+(img||"<span class='stay-dish-placeholder' aria-hidden='true'></span>")+"</span><span class='sighting-info'><b>"+esc(d.name)+"</b>"+(d.description?"<small>"+esc(d.description)+"</small>":"")+"</span></label>";
   }).join("")+"</fieldset><button type='button' class='btn' onclick='"+cityStayAction("saveStayDish",[stay.id])+"'>Save as eaten</button><p class='stay-dish-feedback' id='stay-dish-feedback' role='status'></p>";
  }
@@ -594,8 +592,8 @@ function saveStayDish(stayId){
  if(!stay||stay.eatenDish)return;
  var dishes=foodSpecialtiesFor(stay.cityId,FOOD_SPECIALTIES),dish=dishes[Number(selected.value)];
  if(!dish||!dish.name){if(feedback)feedback.textContent="That dish is no longer available.";return}
- var thumbnail=dish.thumbnail||{};
- stay.eatenDish={name:String(dish.name),description:String(dish.description||""),url:typeof dish.url==="string"?dish.url:"",thumbnail:{url:typeof thumbnail.url==="string"?thumbnail.url:""}};
+ var thumbnailUrl=typeof dish["thumbnail-url"]==="string"?dish["thumbnail-url"]:"";
+ stay.eatenDish={name:String(dish.name),description:String(dish.description||""),url:typeof dish.url==="string"?dish.url:"","thumbnail-url":thumbnailUrl};
  save();
  openCityStay(stay.id,modal.getAttribute("data-back-action"));
 }

@@ -501,7 +501,7 @@ function dishesEatenHtml(){
  var cards=stays.map(function(stay){
   var dish=stay&&stay.eatenDish;
   if(!dish||typeof dish.name!=="string"||!dish.name.trim())return"";
-  var image=dish.thumbnail&&typeof dish.thumbnail.url==="string"&&dish.thumbnail.url.indexOf("https://")===0?dish.thumbnail.url:"";
+  var image=typeof dish["thumbnail-url"]==="string"&&dish["thumbnail-url"].indexOf("https://")===0?dish["thumbnail-url"]:(dish.thumbnail&&typeof dish.thumbnail.url==="string"&&dish.thumbnail.url.indexOf("https://")===0?dish.thumbnail.url:"");
   var url=typeof dish.url==="string"&&dish.url.indexOf("https://")===0?dish.url:"";
   var context=[journeyName(stay.cityId),stay.at].filter(Boolean).join(" · ");
   var imageHtml=image?"<img src='"+esc(image)+"' alt='' loading='lazy'>":"";
