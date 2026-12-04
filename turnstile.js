@@ -1,6 +1,5 @@
-// Cloudflare Turnstile for the Groq proxy.
-// Every proxy request needs a fresh single-use token, sent as the X-Turnstile-Token header.
-// The widget is rendered invisibly (or in managed mode) into a hidden container.
+// Cloudflare Turnstile for protected requests.
+// Every request needs a fresh single-use token, sent as the X-Turnstile-Token header.
 var TURNSTILE_SITEKEY = "0x4AAAAAAGclzHrR5VtJ673f";
 var TURNSTILE_CONTAINER_ID = "ts-groq";
 
@@ -21,14 +20,38 @@ function tsEnsureContainer() {
 // Resolves with a fresh token. Rejects if the challenge fails or times out.
 function getTurnstileToken() {
   return new Promise(function (resolve, reject) {
+    var widgetId;
+    var settled = false;
+    var timeout;
+
+    function finish(error, token) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeout);
+      if (widgetId !== undefined) window.turnstile.remove(widgetId);
+      if (error) {
+        error.name = "TurnstileError";
+        reject(error);
+      } else {
+        resolve(token);
+      }
+    }
+
     function go() {
-      tsEnsureContainer();
-      var id = window.turnstile.render("#" + TURNSTILE_CONTAINER_ID, {
-        sitekey: TURNSTILE_SITEKEY,
-        callback: function (token) { window.turnstile.remove(id); resolve(token); },
-        "error-callback": function () { window.turnstile.remove(id); reject(new Error("Turnstile challenge failed")); },
-        "expired-callback": function () { window.turnstile.remove(id); reject(new Error("Turnstile token expired")); }
-      });
+      try {
+        tsEnsureContainer();
+        widgetId = window.turnstile.render("#" + TURNSTILE_CONTAINER_ID, {
+          sitekey: TURNSTILE_SITEKEY,
+          size: "invisible",
+          callback: function (token) { finish(null, token); },
+          "error-callback": function () { finish(new Error("Turnstile challenge failed")); },
+          "expired-callback": function () { finish(new Error("Turnstile token expired")); }
+        });
+        timeout = setTimeout(function () { finish(new Error("Turnstile challenge timed out")); }, 120000);
+        window.turnstile.execute(widgetId);
+      } catch (e) {
+        finish(e instanceof Error ? e : new Error("Turnstile challenge failed"));
+      }
     }
     if (window.turnstile) return go();
     // api.js is loaded async; wait for it.
@@ -41,10 +64,15 @@ function getTurnstileToken() {
   });
 }
 
-// Drop-in replacement for fetch() to the Groq proxy. Adds a fresh token to each call.
-function groqFetch(url, init) {
+// Adds a fresh token to every protected request.
+function turnstileFetch(url, init) {
   return getTurnstileToken().then(function (token) {
     var headers = Object.assign({}, (init && init.headers) || {}, { "X-Turnstile-Token": token });
     return fetch(url, Object.assign({}, init, { headers: headers }));
   });
+}
+
+// Drop-in replacement for fetch() to the Groq proxy.
+function groqFetch(url, init) {
+  return turnstileFetch(url, init);
 }

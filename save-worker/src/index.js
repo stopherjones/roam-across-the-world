@@ -7,11 +7,13 @@ const ALLOWED_ORIGINS = new Set([
 ]);
 const MAX_BYTES = 512 * 1024;
 const TTL = 60 * 60 * 24 * 60; // 60 days
+const ALLOWED_HOSTNAMES = new Set(Array.from(ALLOWED_ORIGINS, (origin) => new URL(origin).hostname));
 
 const corsHeaders = (origin) => ({
   ...(ALLOWED_ORIGINS.has(origin) ? { "Access-Control-Allow-Origin": origin } : {}),
   "Access-Control-Allow-Methods": "GET, PUT, DELETE, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Headers": "Content-Type, X-Turnstile-Token",
+  "Access-Control-Expose-Headers": "X-Turnstile-Codes",
   "Access-Control-Max-Age": "86400",
   "Vary": "Origin"
 });
@@ -22,6 +24,46 @@ export default {
     const cors = corsHeaders(origin);
     const reply = (body, status = 200, extra = {}) =>
       new Response(body, { status, headers: { ...cors, ...extra } });
+
+    const verifyTurnstile = async () => {
+      if (!env.TURNSTILE_SECRET) {
+        return { ok: false, status: 503, codes: ["missing-input-secret"] };
+      }
+
+      const token = request.headers.get("X-Turnstile-Token");
+      if (!token) return { ok: false, status: 403, codes: ["missing-input-response"] };
+
+      let verificationResponse;
+      try {
+        verificationResponse = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token })
+        });
+      } catch {
+        return { ok: false, status: 502, codes: ["verification-service-error"] };
+      }
+      if (!verificationResponse.ok) {
+        return { ok: false, status: 502, codes: ["verification-service-error"] };
+      }
+
+      let verification;
+      try {
+        verification = await verificationResponse.json();
+      } catch {
+        return { ok: false, status: 502, codes: ["verification-service-error"] };
+      }
+      if (!verification.success) {
+        const codes = Array.isArray(verification["error-codes"])
+          ? verification["error-codes"].filter((code) => typeof code === "string" && /^[a-z0-9-]+$/.test(code))
+          : [];
+        return { ok: false, status: 403, codes: codes.length ? codes : ["verification-failed"] };
+      }
+      if (!ALLOWED_HOSTNAMES.has(verification.hostname)) {
+        return { ok: false, status: 403, codes: ["hostname-mismatch"] };
+      }
+      return { ok: true };
+    };
 
     if (request.method === "OPTIONS") {
       return new Response(null, { status: ALLOWED_ORIGINS.has(origin) ? 204 : 403, headers: cors });
@@ -39,6 +81,13 @@ export default {
     }
 
     if (request.method === "PUT") {
+      const verification = await verifyTurnstile();
+      if (!verification.ok) {
+        return reply("Turnstile verification failed", verification.status, {
+          "X-Turnstile-Codes": verification.codes.join(",")
+        });
+      }
+
       if (Number(request.headers.get("content-length") ?? 0) > MAX_BYTES)
         return reply("Too large", 413);
 
@@ -54,6 +103,13 @@ export default {
     }
 
     if (request.method === "DELETE") {
+      const verification = await verifyTurnstile();
+      if (!verification.ok) {
+        return reply("Turnstile verification failed", verification.status, {
+          "X-Turnstile-Codes": verification.codes.join(",")
+        });
+      }
+
       await env.SAVES.delete(key);
       return reply("Deleted");
     }

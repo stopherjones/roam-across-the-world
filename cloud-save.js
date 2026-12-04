@@ -81,11 +81,17 @@
     if (new TextEncoder().encode(body).length > MAX_BYTES) { setStatus("toolarge", "The save is too large for the cloud. Your local copy is kept."); return Promise.resolve(); }
     setStatus("saving");
     var request = keyFor(code).then(function (key) {
-      return fetch(ENDPOINT + key, { method: "PUT", headers: { "Content-Type": "application/json" }, body: body });
+      return turnstileFetch(ENDPOINT + key, { method: "PUT", headers: { "Content-Type": "application/json" }, body: body });
     }).then(function (r) {
       if (r.ok) { pendingSend = false; setStatus("saved"); return; }
-      setStatus("failed", "Cloud save failed (" + r.status + "). Your local copy is kept.");
-    }).catch(function () {
+      var codes = r.headers.get("X-Turnstile-Codes");
+      setStatus("failed", "Cloud save failed (" + r.status + ")" + (codes ? ": " + codes : "") + ". Your local copy is kept.");
+    }).catch(function (err) {
+      if (err && err.name === "TurnstileError") {
+        pendingSend = true;
+        setStatus("failed", err.message + ". Your local copy is kept.");
+        return;
+      }
       pendingSend = true;
       setStatus("offline", "No connection. Your local copy is kept, and the cloud copy will update later.");
     });
@@ -190,15 +196,22 @@
   function deleteCloudSave(code, msgEl) {
     if (!confirm("Delete the cloud save for this code? This device will keep its game, but the cloud copy will be removed and this code will stop working.")) return;
     keyFor(code).then(function (key) {
-      return fetch(ENDPOINT + key, { method: "DELETE" });
+      return turnstileFetch(ENDPOINT + key, { method: "DELETE" });
     }).then(function (r) {
       if (r.ok || r.status === 404) {
         try { localStorage.removeItem(CODE_KEY); } catch (e) {}
         status = { state: "deleted", at: new Date(), detail: "A new code will be made the next time you save." };
         msgEl.textContent = "Deleted.";
         refreshSettings();
-      } else { msgEl.textContent = "Could not delete (" + r.status + "). Try again."; }
-    }).catch(function () { msgEl.textContent = "No connection. The cloud save was not deleted."; });
+      } else {
+        var codes = r.headers.get("X-Turnstile-Codes");
+        msgEl.textContent = "Could not delete (" + r.status + ")" + (codes ? ": " + codes : "") + ". Try again.";
+      }
+    }).catch(function (err) {
+      msgEl.textContent = err && err.name === "TurnstileError"
+        ? err.message + ". The cloud save was not deleted."
+        : "No connection. The cloud save was not deleted.";
+    });
   }
 
   var CSS = ".rtw-cog{position:fixed;top:6px;right:6px;z-index:900;background:transparent;border:0;font-size:20px;cursor:pointer;padding:4px 6px;color:inherit}" +
@@ -268,7 +281,7 @@
     Promise.resolve(activeSend).then(function () {
       if (!code) return { ok: true, status: 204 };
       return keyFor(code).then(function (key) {
-        return fetch(ENDPOINT + key, { method: "DELETE" });
+        return turnstileFetch(ENDPOINT + key, { method: "DELETE" });
       });
     }).then(function (r) {
       if (!r.ok && r.status !== 404) throw new Error("Cloud delete failed (" + r.status + ")");

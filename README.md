@@ -27,15 +27,16 @@ Browsers block `fetch` from `file://`, so use a tiny server:
 ## Cloud saves
 Saves remain in browser storage and are also copied to the Cloudflare Worker after a short delay. A four-word save code identifies each save; the code is kept in this browser, and only its SHA-256 hash is used as the Cloudflare KV key. Anyone who has the code can restore or overwrite that save.
 
-The client uses `https://save-worker.chrisjones59.workers.dev/save/`. The Worker in `save-worker/src/index.js` is configured by `save-worker/wrangler.jsonc` to use the `SAVES` KV namespace. To deploy Worker changes, sign in to the Cloudflare account that owns that namespace, then run:
+The client uses `https://save-worker.chrisjones59.workers.dev/save/`. Save and delete requests use a fresh invisible Turnstile token; the Worker verifies it with the `TURNSTILE_SECRET` secret, while the public site key is configured in `turnstile.js`. Add the secret in the Cloudflare account that owns the Worker before deployment:
 
 ```powershell
 cd save-worker
 npx wrangler login
+npx wrangler secret put TURNSTILE_SECRET
 npx wrangler deploy
 ```
 
-The Worker permits the GitHub Pages origin and the local development origins on ports 8768 and 8000. After deploying, reload the game; an existing local campaign will be queued for cloud backup automatically. Settings shows the cloud-save status and lets you copy the code/link or delete the cloud copy.
+The Worker permits the GitHub Pages origin and the local development origins on ports 8768 and 8000. Turnstile must also allow those hostnames. After deploying, reload the game; an existing local campaign will be queued for cloud backup automatically. Settings shows the cloud-save status and lets you copy the code/link or delete the cloud copy. A failed verification returns `X-Turnstile-Codes` to help diagnose the problem.
 
 ## Data files (in `data/`)
 These are built ahead of time by the scripts in `tools/`, so the game never calls an AI service for them.
