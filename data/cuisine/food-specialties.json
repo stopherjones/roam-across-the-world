@@ -70,23 +70,23 @@
     "connection-detail": "Originated in the city"
   },
   {
-"city": "Brussels",
-"country": "Belgium",
-"name": "Gaufre (Brussels Waffle)",
-"description": "A light, rectangular waffle made with yeast batter and whipped egg whites, crisp outside and soft inside; a celebrated Brussels speciality.",
-"url": "https://en.wikipedia.org/wiki/Waffle",
-"thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Brussels_waffle.jpg/250px-Brussels_waffle.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-"connection": "City",
-"connection-detail": "Distinctive local speciality, although the earliest version is attributed to a Brussels pastry chef working in Ghent."
+    "city": "Brussels",
+    "country": "Belgium",
+    "name": "Gaufre (Brussels Waffle)",
+    "description": "A light, rectangular waffle made with yeast batter and whipped egg whites, crisp outside and soft inside; a celebrated Brussels speciality.",
+    "url": "https://en.wikipedia.org/wiki/Waffle",
+    "thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Brussels_waffle.jpg/250px-Brussels_waffle.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "connection": "City",
+    "connection-detail": "Distinctive local speciality, although the earliest version is attributed to a Brussels pastry chef working in Ghent."
 },
 { 
-"city": "Brussels",
-"country": "Belgium",
-"name": "Filet Américain",
-"description": "Similar to beef tartare, but with finely minced raw beef mixed with egg yolk, mustard, capers and seasonings, served as a spread or with chips; a Brussels-born brasserie classic.",
-"url": "https://en.wikipedia.org/wiki/Filet_américain",
-"thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Filet_americain_on_bread.jpg/250px-Filet_americain_on_bread.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-"connection": "City",
-"connection-detail": "Originated in Brussels as a distinctive Belgian preparation of seasoned raw beef."
+    "city": "Brussels",
+    "country": "Belgium",
+    "name": "Filet Américain",
+    "description": "Similar to beef tartare, but with finely minced raw beef mixed with egg yolk, mustard, capers and seasonings, served as a spread or with chips; a Brussels-born brasserie classic.",
+    "url": "https://en.wikipedia.org/wiki/Filet_américain",
+    "thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Filet_americain_on_bread.jpg/250px-Filet_americain_on_bread.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "connection": "City",
+    "connection-detail": "Originated in Brussels as a distinctive Belgian preparation of seasoned raw beef."
 }
 ]
