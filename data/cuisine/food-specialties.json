@@ -68,5 +68,25 @@
     "thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sushi_Saito_IMG_1737_%2823776728486%29.jpg/500px-Sushi_Saito_IMG_1737_%2823776728486%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "connection": "City",
     "connection-detail": "Originated in the city"
-  }
+  },
+  {
+"city": "Brussels",
+"country": "Belgium",
+"name": "Gaufre (Brussels Waffle)",
+"description": "A light, rectangular waffle made with yeast batter and whipped egg whites, crisp outside and soft inside; a celebrated Brussels speciality.",
+"url": "https://en.wikipedia.org/wiki/Waffle",
+"thumbnail-url": "",
+"connection": "City",
+"connection-detail": "Distinctive local speciality, although the earliest version is attributed to a Brussels pastry chef working in Ghent."
+},
+{ 
+"city": "Brussels",
+"country": "Belgium",
+"name": "Filet Américain",
+"description": "Similar to beef tartare, but with finely minced raw beef mixed with egg yolk, mustard, capers and seasonings, served as a spread or with chips; a Brussels-born brasserie classic.",
+"url": "https://en.wikipedia.org/wiki/Steak_tartare",
+"thumbnail-url": "",
+"connection": "City",
+"connection-detail": "Originated in Brussels as a distinctive Belgian preparation of seasoned raw beef."
+}
 ]
