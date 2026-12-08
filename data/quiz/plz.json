@@ -1,0 +1,130 @@
+{
+ "id": "plz",
+ "town": "Gqeberha",
+ "source": "https://en.wikipedia.org/wiki/Gqeberha",
+ "pool": [
+  {
+   "year": 1488,
+   "text": "Portuguese explorer Bartholomeu Dias landed on St Croix Island in Algoa Bay.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "environment"
+  },
+  {
+   "year": 1799,
+   "text": "British troops built a stone fort named Fort Frederick after the Duke of York.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1820,
+   "text": "Sir Rufane Donkin founded the city as Port Elizabeth.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "civic"
+  },
+  {
+   "year": 1820,
+   "text": "A party of 4,000 British settlers arrived by sea to form a settlement.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "civic"
+  },
+  {
+   "year": 1832,
+   "text": "The city became designated as a free port.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1861,
+   "text": "The city was granted the status of an autonomous municipality.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "civic"
+  },
+  {
+   "year": 1952,
+   "text": "The African National Congress and South African Indian Congress launched anti-apartheid campaigns.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1958,
+   "text": "The council made slight changes to the municipal arms granted by the College of Arms.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "civic"
+  },
+  {
+   "year": 1962,
+   "text": "Forced relocation of the non-white population began under the Group Areas Act.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1977,
+   "text": "Anti-apartheid activist Steve Biko was interrogated and tortured by security police.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1983,
+   "text": "Political consciousness grew after the formation of the United Democratic Front.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1985,
+   "text": "An economic consumer boycott began and received massive support in local townships.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1992,
+   "text": "Water from the Sundays River Valley began to be supplied to the city.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "environment"
+  },
+  {
+   "year": 2001,
+   "text": "The Nelson Mandela Bay Metropolitan Municipality was formed as an administrative area.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "civic"
+  },
+  {
+   "year": 2004,
+   "text": "Terminal building upgrades created facilities to handle international flights.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2010,
+   "text": "The city served as a host city for the FIFA World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "culture"
+  },
+  {
+   "year": 2013,
+   "text": "The city hosted matches for the Africa Cup of Nations.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "A devastating drought began affecting the Eastern Cape region.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "environment"
+  },
+  {
+   "year": 2015,
+   "text": "Baywest Mall opened as the largest shopping centre in the Eastern Cape.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2016,
+   "text": "Automotive manufacturer BAIC and Industrial Development Corporation announced a joint venture.",
+   "url": "https://en.wikipedia.org/wiki/Gqeberha",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

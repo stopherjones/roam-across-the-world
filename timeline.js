@@ -2,8 +2,6 @@
 // timelineActivity(container, city, onClose) draws the whole activity inside container.
 // Used by the game (rest and wait screens) and by the standalone prototype page.
 
-var TL_PROXY = "https://groq-proxy.chrisjones59.workers.dev/chat/completions";
-var TL_MODEL = "openai/gpt-oss-120b";
 // Scoring per card. A card is worth TL_STEPS[n], where n is the number of wrong guesses
 // made on that card before it was placed. The last value is the floor: 4 or more wrong
 // guesses still score this much, so no card scores less than 1.
@@ -11,22 +9,36 @@ var TL_MODEL = "openai/gpt-oss-120b";
 // Points are paid out as pounds, one point per pound (see awardTimeline in town.js).
 var TL_STEPS = [20, 10, 5, 2, 1];
 var TL_POINTS = TL_STEPS[0];   // the most a card can be worth
-var TL_CACHE = {};
 var TL_POOLS = {};   // town id -> pool from data/quiz/<id>.json (null if there is no usable file)
+var TL_PENDING = {};
 // The town id for a city name, as the game knows it.
 function tlTownId(city){
  var ids=Object.keys(N||{});
  for(var i=0;i<ids.length;i++)if(N[ids[i]].n===city)return ids[i];
  return null;
 }
-// Loads the cached pool for a town once. A missing or broken file gives null, so the live call is used instead.
+// Loads the quiz pool for a town once. Missing files and unusable pools are cached as null.
 function tlLoadPool(id){
  if(!id)return Promise.resolve(null);
  if(TL_POOLS[id]!==undefined)return Promise.resolve(TL_POOLS[id]);
- return fetch("data/quiz/"+id+".json").then(function(r){if(!r.ok)throw new Error("quiz "+r.status);return r.json()}).then(function(j){
+ if(TL_PENDING[id])return TL_PENDING[id];
+ TL_PENDING[id]=fetch("data/quiz/"+id+".json").then(function(r){
+  if(r.status===404)return null;
+  if(!r.ok)throw new Error("quiz "+r.status);
+  return r.json();
+ }).then(function(j){
+  if(j===null)return null;
   var pool=(j&&j.pool||[]).filter(function(e){return Number.isInteger(e.year)&&typeof e.text==="string"&&e.text.trim()});
-  TL_POOLS[id]=pool.length>=10?pool:null;return TL_POOLS[id];
- }).catch(function(){TL_POOLS[id]=null;return null});
+  return pool.length>=10?pool:null;
+ }).then(function(pool){
+  TL_POOLS[id]=pool;
+  delete TL_PENDING[id];
+  return pool;
+ },function(err){
+  delete TL_PENDING[id];
+  throw err;
+ });
+ return TL_PENDING[id];
 }
 // Draws the ten cards for a visit from the pool. The same town on the same day gives the same ten.
 // One card per theme first, then the rest, keeping at least five years between cards where the pool allows.
@@ -46,53 +58,6 @@ function tlDraw(pool,city){
   chosen.push(pick(spaced.length?spaced:rest,k++));
  }
  return chosen.slice(0,10).sort(function(a,b){return a.year-b.year}).map(function(e){return{year:e.year,text:e.text,url:e.url||""}});
-}    // events by city, kept for the session so reopening does not call the model again
-
-function tlPrompt(city) {
-  return "I'm putting together a historical timeline quiz for the city of " + city + ". Give me 10 events and years covering a varied and interesting range of subjects including power and conflict, civic development, commerce and industry, popular culture. Do not invent events or years to complete the response. Provide your response as a JSON array of 10 objects, with the keys \"year\" (a whole number), \"event_text\" (a short description of around 10 to 15 words) and \"source_url\". Do not include any years, dates, centuries or BC/AD references in event_text: the year goes only in the \"year\" key. Return only the JSON array.";
-}
-
-async function tlAskModel(city) {
-  var r = await groqFetch(TL_PROXY, {
-    method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ model: TL_MODEL, messages: [{ role: "user", content: tlPrompt(city) }], max_tokens: 4000 })
-  });
-  if (!r.ok) throw new Error("The request failed (" + r.status + ").");
-  var j = await r.json();
-  var choice = j.choices && j.choices[0];
-  var text = choice && choice.message && choice.message.content;
-  if (!text || !text.trim()) throw new Error("No text came back (" + (choice && choice.finish_reason) + ").");
-  return text;
-}
-
-// Removes any year that slips into the description. The year is shown separately on the card.
-function tlClean(text) {
-  return text
-    .replace(/\b\d{1,4}\s*(?:BC|BCE|AD|CE)\b\.?/gi, "")
-    .replace(/\b\d{1,2}(?:st|nd|rd|th)[\s-]+centur(?:y|ies)\b/gi, "")
-    .replace(/\b(?:1\d{3}|20\d{2})s?\b/g, "")
-    .replace(/\b(?:early|mid|late)[\s-]+(?=\d)/gi, "")
-    // prepositions left dangling once their date is gone
-    .replace(/\b(?:in|during|since|from|by|around|circa|until|of)\s+(?:the\s+)?(?=(?:after|before|when|following|since|until|and|from|,|\.|;|:|$))/gi, "")
-    .replace(/\b(?:in|during|since|from|by|around|until)\s*(?=[.,;:]|$)/gi, "")
-    .replace(/\s+([,.;:])/g, "$1")
-    .replace(/([,;:])\s*([,;:.])/g, "$2")
-    .replace(/\s{2,}/g, " ")
-    .replace(/^[\s,;:]+|[\s,;:]+$/g, "")
-    .trim();
-}
-
-// Pulls the array out of the reply, even if it is in a code fence or has a sentence around it.
-function tlParse(text) {
-  var fenced = text.match(/```(?:json)?\s*([\s\S]*?)```/);
-  var body = fenced ? fenced[1] : text.slice(text.indexOf("["), text.lastIndexOf("]") + 1);
-  var arr = JSON.parse(body.trim());
-  if (!Array.isArray(arr)) throw new Error("The reply was not a list.");
-  var ok = arr.filter(function (e) { return Number.isInteger(e.year) && typeof e.event_text === "string" && e.event_text.trim(); });
-  if (ok.length < 10) throw new Error("Only " + ok.length + " usable events came back.");
-  return ok.slice(0, 10).map(function (e) {
-    return { year: e.year, text: tlClean(e.event_text.trim()), url: typeof e.source_url === "string" ? e.source_url : "" };
-  });
 }
 
 function timelineActivity(container, city, onClose, onFinish) {
@@ -255,14 +220,8 @@ function timelineActivity(container, city, onClose, onFinish) {
   var id=tlTownId(city);
   setStatus("Finding events for " + city + "…", true);
   tlLoadPool(id).then(function (pool) {
-    if (pool) { begin(tlDraw(pool, city)); return; }     // the cached pool, no live call
-    if (TL_CACHE[city]) { begin(TL_CACHE[city]); return; }
-    // No cached file for this town yet: fall back to the live call (to be removed once every town is covered).
-    return tlAskModel(city).then(function (text) {
-      var list = tlParse(text);
-      TL_CACHE[city] = list;
-      begin(list);
-    });
+    if (pool) { begin(tlDraw(pool, city)); return; }
+    setStatus("No City Timeline quiz is available for this town.");
   }).catch(function (err) {
     setStatus("Could not load events: " + err.message);
   });

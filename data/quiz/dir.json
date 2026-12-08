@@ -1,0 +1,130 @@
+{
+ "id": "dir",
+ "town": "Harar",
+ "source": "https://en.wikipedia.org/wiki/Harar",
+ "pool": [
+  {
+   "year": 1216,
+   "text": "Saint Abadir Umar ar-Rida and other saints founded the city of Harar.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1332,
+   "text": "Get sent three governors to support Salih against an invasion of Adal.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1520,
+   "text": "The city became the capital of the Adal Sultanate under Sultan Abu Bakr.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1525,
+   "text": "The Imam defeated and killed the Sultan in Harar.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1559,
+   "text": "Ethiopians breached the city and killed the last Walashma Sultan Barakat.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1568,
+   "text": "A plague killed Nur three months after his campaign against the Oromo.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1662,
+   "text": "Emir Ali faced a violent Illamo Oromo raid near Asmadin gate.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1761,
+   "text": "Ahmad I ibn Abi Bakr constructed the minaret of the grand mosque.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "culture"
+  },
+  {
+   "year": 1789,
+   "text": "The first coins were definitely issued by the Emirate of Harar.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1825,
+   "text": "The Oromo imprisoned Abd ar-Rahman in Fedis during a political conflict.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1855,
+   "text": "Richard Francis Burton described the ancient metropolis during his visit.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "culture"
+  },
+  {
+   "year": 1884,
+   "text": "Charles George Gordon intervened to remove Governor Rauf Pasha from his position.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1887,
+   "text": "Menelik II conquered the walled city after defeating Emir Abdullahi at Chelenqo.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1902,
+   "text": "Dire Dawa was founded as New Harar following the conquest.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1936,
+   "text": "Harar was captured by the 29th Infantry Division Piemonte during the war.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1941,
+   "text": "Harar was captured by the 1st battalion of the Nigeria Regiment.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1984,
+   "text": "The Harar Brewery was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1994,
+   "text": "Two political parties were vying over power in Harar.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2006,
+   "text": "Harar Jugol, the old walled city, was listed as a World Heritage Site.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "culture"
+  },
+  {
+   "year": 2018,
+   "text": "Qeerroo Oromo nationalists took control of the city demanding millions of birr.",
+   "url": "https://en.wikipedia.org/wiki/Harar",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

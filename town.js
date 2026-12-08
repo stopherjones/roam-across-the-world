@@ -267,11 +267,16 @@ function packSellHtml(){
  }).join("")+"</div>";
 }
 
-// Ways to make money on a rest day or while waiting: the market and the City Timeline, grouped
+// Ways to make money on a rest day or while waiting: the market and, when available, the City Timeline.
 function earnHtml(){
+ var city=mkCity(),id=tlTownId(city),pool=id&&TL_POOLS[id];
+ if(!pool&&S.timelineOpen)S.timelineOpen=false;
+ if(id&&pool===undefined){
+  tlLoadPool(id).then(function(loaded){if(loaded&&S&&mkCity()===city)render()},function(err){console.error("Could not load City Timeline quiz for "+city+": "+err.message)});
+ }
  var market=S.camp.marketOpen?marketHtml():"<p class='mute mb10'>Sell what you carry and buy local goods to take on the next leg.</p><button class='btn"+(doneHere("m")?" done":"")+"' onclick='restVisit()'>Visit the market</button>";
- var tl=S.timelineOpen?"<div id='tl-inline'></div>":"<p class='mute mb10'>Ten events about this town. Place each one on the timeline to earn income for this town. It costs no time.</p><button class='btn"+(doneHere("t")?" done":"")+"' onclick='openTimeline()'>City Timeline</button>";
- return "<div class='panel earn'><h2>Ways to make money</h2>"+market+"<div class='earn-sep'></div>"+tl+"</div>";
+ var tl=pool?(S.timelineOpen?"<div id='tl-inline'></div>":"<p class='mute mb10'>Ten events about this town. Place each one on the timeline to earn income for this town. It costs no time.</p><button class='btn"+(doneHere("t")?" done":"")+"' onclick='openTimeline()'>City Timeline</button>"):"";
+ return "<div class='panel earn'><h2>Ways to make money</h2>"+market+(tl?"<div class='earn-sep'></div>"+tl:"")+"</div>";
 }
 
 // Things to do on a rest day: search links for the town
@@ -677,7 +682,7 @@ var MARKET_READY=fetch("data/market.json").then(function(r){if(!r.ok)throw new E
 
 // Opens the timeline activity over the page, for the town you are in. Closing returns to where you were.
 // The timeline opens in place of the things-to-do list, the way the market does. Back returns to the list.
-function openTimeline(){ S.timelineOpen=true; render() }
+function openTimeline(){ var id=tlTownId(mkCity());if(!id||!TL_POOLS[id])return;S.timelineOpen=true;render() }
 function closeTimeline(){ markSeen("t");S.timelineOpen=false; render() }
 // Called after each render: starts the activity in its place on the page
 function mountTimeline(){

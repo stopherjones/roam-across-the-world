@@ -1,0 +1,130 @@
+{
+ "id": "gdn",
+ "town": "Gdansk",
+ "source": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+ "pool": [
+  {
+   "year": 1260,
+   "text": "Dominic's Fair was established, operating as a massive trade and cultural event in Europe.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1300,
+   "text": "The town reached an estimated population level of two thousand inhabitants.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 1358,
+   "text": "Danzig joined the Hanseatic League to expand its trade and commercial network.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1444,
+   "text": "The Crane Gate landmark was constructed following a fire in the city.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 1540,
+   "text": "Narratio Prima, the first printed abstract of the heliocentric theory, was published.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "culture"
+  },
+  {
+   "year": 1627,
+   "text": "The naval Battle of Oliwa was fought near the city during the war.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1632,
+   "text": "The Gdańsk Bible was first published as a translation of holy scriptures.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "culture"
+  },
+  {
+   "year": 1793,
+   "text": "The city was annexed by the Kingdom of Prussia during the partition.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1871,
+   "text": "The city established a sewer system with wastewater treatment to improve health.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 1939,
+   "text": "The location served as the site of a military clash at Westerplatte.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1945,
+   "text": "The city was captured by combined Polish and Soviet military troops.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1970,
+   "text": "Anti-regime demonstrations took place, leading to the downfall of a leader.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1980,
+   "text": "The shipyard functioned as the birthplace for the Solidarity trade union movement.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "Solidarity leader Lech Wałęsa assumed office as the President of Poland.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 2014,
+   "text": "The European Solidarity Centre opened as a museum and library.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "culture"
+  },
+  {
+   "year": 2019,
+   "text": "The city ranked highest among Polish cities in a quality of life poll.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 2021,
+   "text": "The registered unemployment rate within the city boundaries was estimated at 3.6 percent.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2022,
+   "text": "The council passed a unanimous resolution to terminate cooperation with Russian cities.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "The destination received millions of tourists, particularly from Scandinavian countries and Germany.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2025,
+   "text": "The urban center officially became designated as a UNESCO City of Literature.",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "tlm",
+ "town": "Tlemcen",
+ "source": "https://en.wikipedia.org/wiki/Tlemcen",
+ "pool": [
+  {
+   "year": 1081,
+   "text": "Yusuf ibn Tashfin founded the city of Tagrart just west of Agadir.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1126,
+   "text": "Ibn Tashfin's son expanded the congregational mosque known as the Great Mosque.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "culture"
+  },
+  {
+   "year": 1136,
+   "text": "The Great Mosque of Tlemcen was completed as an Almoravid architecture example.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "culture"
+  },
+  {
+   "year": 1145,
+   "text": "The Almohad ruler surrounded the city with a wall and built a citadel.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1209,
+   "text": "Retreating Almoravid forces devastated the region around Tlemcen before their final defeat.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1236,
+   "text": "Tlemcen became the capital of the newly established Zayyanid Kingdom of Tlemcen.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1337,
+   "text": "The city fell under the rule of the Marinid sultan Abu al-Hasan Ali.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1543,
+   "text": "Spanish forces captured Tlemcen and installed a vassal king on the throne.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1551,
+   "text": "Tlemcen came under Ottoman rule following the Campaign of Tlemcen.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1671,
+   "text": "Tlemcen and Algerian provinces regained effective independence in their own internal affairs.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "civic"
+  },
+  {
+   "year": 1792,
+   "text": "The Spanish forces were finally evicted from the city of Oran.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1830,
+   "text": "A French fleet bombarded Algiers and the dey capitulated to French colonial rule.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1833,
+   "text": "The Emir entered Tlemcen and had his authority recognized across the city.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1836,
+   "text": "Marshal Clausel entered Tlemcen to relieve the Kouloughlis garrison of the mechouar.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1934,
+   "text": "A local Jewish school funded by French Jews closed perhaps due to Fascism.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "culture"
+  },
+  {
+   "year": 1942,
+   "text": "The US Army Medical Corps established fixed hospitals at Tlemcen before Italy.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "civic"
+  },
+  {
+   "year": 1943,
+   "text": "A British and American train patrol engaged in a skirmish with retreating troops.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1943,
+   "text": "Tlemcen functioned as little more than a railway halt during the period.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1962,
+   "text": "Most of the small Jewish population evacuated to metropolitan France after independence.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "civic"
+  },
+  {
+   "year": 2009,
+   "text": "Jordanian sources reported the Algerian government intended to restore damaged Jewish tombs.",
+   "url": "https://en.wikipedia.org/wiki/Tlemcen",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

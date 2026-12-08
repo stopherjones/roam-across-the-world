@@ -1,0 +1,130 @@
+{
+ "id": "wro",
+ "town": "Wroclaw",
+ "source": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+ "pool": [
+  {
+   "year": 1000,
+   "text": "The religious diocese was founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "civic"
+  },
+  {
+   "year": 1109,
+   "text": "Prince Bolesław III Wrymouth defeated the King of Germany Henry V at Hundsfeld.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1242,
+   "text": "The Salt Square, now a flower market, opened.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1523,
+   "text": "Mary Magdalene Church was converted into a Protestant temple.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  },
+  {
+   "year": 1840,
+   "text": "The White Stork Synagogue was completed.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  },
+  {
+   "year": 1854,
+   "text": "The Jewish Theological Seminary opened in the city.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The city had 620,976 inhabitants with diverse religious groups.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "civic"
+  },
+  {
+   "year": 1945,
+   "text": "The first mayor of Wrocław after the war was appointed.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1948,
+   "text": "Wrocław organised the Recovered Territories Exhibition and Congress.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  },
+  {
+   "year": 1954,
+   "text": "Wrocław Philharmonic was established by Wojciech Dzieduszycki.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  },
+  {
+   "year": 1963,
+   "text": "Wrocław was declared a closed city because of smallpox.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "civic"
+  },
+  {
+   "year": 1982,
+   "text": "Anti-communist underground organisations were founded in the city.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1990,
+   "text": "PTV Echo began to broadcast in the city.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  },
+  {
+   "year": 1997,
+   "text": "The city was heavily affected by the Millennium Flood.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "environment"
+  },
+  {
+   "year": 1999,
+   "text": "Lower Silesian Voivodeship was created as a new province.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "civic"
+  },
+  {
+   "year": 2007,
+   "text": "Arkady Wrocławskie shopping and office complex opened.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2011,
+   "text": "Ten Square Games was founded by Maciej Popowicz and Arkadiusz Pernal.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "Qatar Airways launched its Wrocław European Customer Service in February.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2013,
+   "text": "A gondola lift over the Oder called Polinka began operation.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2014,
+   "text": "The city celebrated its first ordination of rabbis and cantors.",
+   "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "pry",
+ "town": "Pretoria",
+ "source": "https://en.wikipedia.org/wiki/Pretoria",
+ "pool": [
+  {
+   "year": 1855,
+   "text": "Marthinus Pretorius founded Pretoria as the new capital of the South African Republic.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1860,
+   "text": "Pretoria officially became the capital city of the South African Republic.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1881,
+   "text": "The official peace treaty ending the First Boer War was signed in Pretoria.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1898,
+   "text": "The daily newspaper known as Pretoria News was established in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1900,
+   "text": "British forces under Frederick Roberts captured Pretoria, leading to later peace talks.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1905,
+   "text": "The Miriam Marks School was founded as an early Jewish educational institution in Pretoria.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 1907,
+   "text": "The College of Arms officially granted the municipal civic arms designed by Frans Engelenburg.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "civic"
+  },
+  {
+   "year": 1922,
+   "text": "The Great Synagogue opened its doors as a new religious facility in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 1931,
+   "text": "Pretoria officially attained the status of a city on October 14.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "civic"
+  },
+  {
+   "year": 1932,
+   "text": "Lady Michaelis bequeathed Dutch artworks to expand the Pretoria City Council collection.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 1939,
+   "text": "The Jacaranda Carnival began as an old traditional event held in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 1958,
+   "text": "Local authorities ordered Indian residents of Pretoria to relocate to Laudium.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "civic"
+  },
+  {
+   "year": 1959,
+   "text": "The Carmel School opened as another Jewish educational option in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 1961,
+   "text": "Pretoria maintained its status as administrative capital when South Africa became a republic.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1974,
+   "text": "The Afrikaans-language daily newspaper Beeld was launched in the region.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1985,
+   "text": "The Jacaranda Carnival resumed in the city after a long hiatus.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 2005,
+   "text": "The South African Geographical Names Council approved changing the name of Pretoria to Tshwane.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "civic"
+  },
+  {
+   "year": 2010,
+   "text": "Pretoria served as one of the designated host cities for the FIFA World Cup.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "civic"
+  },
+  {
+   "year": 2013,
+   "text": "A large statue of former president Nelson Mandela was unveiled at the Union Buildings.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "culture"
+  },
+  {
+   "year": 2015,
+   "text": "SA Airlink initiated scheduled commercial flights linking Wonderboom Airport with Cape Town.",
+   "url": "https://en.wikipedia.org/wiki/Pretoria",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

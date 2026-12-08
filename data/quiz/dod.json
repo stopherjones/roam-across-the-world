@@ -1,0 +1,82 @@
+{
+ "id": "dod",
+ "town": "Dodoma",
+ "source": "https://en.wikipedia.org/wiki/Dodoma",
+ "pool": [
+  {
+   "year": 1907,
+   "text": "Modern Dodoma was founded by German colonists during construction of the central railway.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1967,
+   "text": "The government invited a Canadian firm to draw up a master plan.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 1972,
+   "text": "The master plan was cancelled due to its failure to address historical problems.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 1974,
+   "text": "The Tanzanian government announced that the national capital would move to Dodoma.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 1996,
+   "text": "Dodoma officially became the capital city of Tanzania.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 2006,
+   "text": "The Chinese government delivered a finished parliament building in Dodoma.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "Tanzania Railways commissioned a study of a Dodoma commuter rail network.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2019,
+   "text": "Government offices completed their move to the city area of Mtumba.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 2019,
+   "text": "Plans were announced to construct the Msalato International Airport north of Dodoma.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2023,
+   "text": "The national government unveiled the new State House in Dodoma.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  },
+  {
+   "year": 2024,
+   "text": "Commercial passenger rail services between Dar es Salaam and Dodoma began.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2024,
+   "text": "Dodoma officially surpassed Arusha to become Tanzania's third-largest city.",
+   "url": "https://en.wikipedia.org/wiki/Dodoma",
+   "theme": "civic"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

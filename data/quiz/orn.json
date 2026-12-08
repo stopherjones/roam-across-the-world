@@ -1,0 +1,130 @@
+{
+ "id": "orn",
+ "town": "Oran",
+ "source": "https://en.wikipedia.org/wiki/Oran",
+ "pool": [
+  {
+   "year": 1391,
+   "text": "Jewish refugees first immigrated to Oran to flee persecution and conversion to Christianity.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "environment"
+  },
+  {
+   "year": 1509,
+   "text": "Count Pedro Navarro captured the city on the direct orders of Cardinal Francisco Jiménez de Cisneros.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1563,
+   "text": "Álvaro de Bazán built the fort of Santa-Cruz at the top of a mountain.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1568,
+   "text": "John of Austria led a flotilla of galleys against the Algerians from the city.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1669,
+   "text": "The Spanish governor expelled all the Jews who lived in Oran and Mers El Kébir.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1708,
+   "text": "The Bey of Mascara drove the Spanish out by taking advantage of the succession war.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1732,
+   "text": "Spanish forces returned under José Carrillo de Albornoz to capture the city.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1739,
+   "text": "Trade with the surrounding areas was forbidden for years because of the plague.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1744,
+   "text": "King Philip V asked the governor for dromedaries to replenish stock at the palace.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1790,
+   "text": "A violent earthquake claimed more than three thousand victims in under seven minutes.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "environment"
+  },
+  {
+   "year": 1792,
+   "text": "The bey Mohamed el-Kebir reconquered the city and the Bey settled a community there.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "civic"
+  },
+  {
+   "year": 1939,
+   "text": "Albert Camus published an essay describing life within the urban setting.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "culture"
+  },
+  {
+   "year": 1940,
+   "text": "The British navy shelled French warships stationed in the port after a refused ultimatum.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1942,
+   "text": "The Allied forces captured the city during Operation Torch in the autumn.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1947,
+   "text": "Albert Camus published a fictional novel presenting observations during a bubonic plague.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "culture"
+  },
+  {
+   "year": 1949,
+   "text": "Paul Bowles wrote a novel that primarily takes place inside the city.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "culture"
+  },
+  {
+   "year": 1962,
+   "text": "The FLN entered after a ceasefire, leading to a violent incident and subsequent massacre.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1984,
+   "text": "A former cathedral was converted into a public library due to the exodus.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "culture"
+  },
+  {
+   "year": 2006,
+   "text": "Arturo Pérez-Reverte set an adventure novel depicting the early seventeenth-century city.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "culture"
+  },
+  {
+   "year": 2010,
+   "text": "The sixteenth International Conference & Exhibition on Liquefied Natural Gas was held.",
+   "url": "https://en.wikipedia.org/wiki/Oran",
+   "theme": "commerce_industry"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

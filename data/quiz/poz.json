@@ -1,0 +1,130 @@
+{
+ "id": "poz",
+ "town": "Poznan",
+ "source": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+ "pool": [
+  {
+   "year": 1874,
+   "text": "The Old Zoo was established just west of the city centre.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "environment"
+  },
+  {
+   "year": 1875,
+   "text": "The Polish Theatre opened its doors in Poznan.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "culture"
+  },
+  {
+   "year": 1903,
+   "text": "Architect Josef Stübben presented a plan for a new district.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "civic"
+  },
+  {
+   "year": 1911,
+   "text": "Adolf Landsberg's Villa was constructed in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "culture"
+  },
+  {
+   "year": 1919,
+   "text": "The university in Poznan was founded during this year.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "culture"
+  },
+  {
+   "year": 1924,
+   "text": "The Poznan International Fair began operations.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1929,
+   "text": "The fair site hosted a major National Exhibition.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1943,
+   "text": "Rusałka, an artificial lake, was formed further down the Bogdanka river.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "environment"
+  },
+  {
+   "year": 1945,
+   "text": "Poznan was captured by the Red Army during the battle.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1952,
+   "text": "Malta, an artificial lake, was formed on the lower Cybina river.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "environment"
+  },
+  {
+   "year": 1956,
+   "text": "A protest by workers at the Cegielski locomotive factory developed.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1968,
+   "text": "An infrastructural change was completed involving the rerouting of the river Warta.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "environment"
+  },
+  {
+   "year": 1974,
+   "text": "The large New Zoo was opened to the public in Poznan.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "environment"
+  },
+  {
+   "year": 1981,
+   "text": "A monument to the victims was erected at Plac Mickiewicza.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "City investments into transportation prioritized public transport after the end of the communist era.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "civic"
+  },
+  {
+   "year": 1990,
+   "text": "The first free local elections took place in the city.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "civic"
+  },
+  {
+   "year": 1997,
+   "text": "The Pestka Fast Tram route was opened in Poznan.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "civic"
+  },
+  {
+   "year": 2000,
+   "text": "Poznan has hosted Betlejem Poznańskie, a cultural and entertainment event.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "culture"
+  },
+  {
+   "year": 2003,
+   "text": "Stary Browar, the centre of commerce and art opened in Poznan.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 2006,
+   "text": "The country's first F-16 Fighting Falcons came to be stationed.",
+   "url": "https://en.wikipedia.org/wiki/Pozna%C5%84",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

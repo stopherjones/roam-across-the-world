@@ -1,0 +1,82 @@
+{
+ "id": "xkl",
+ "town": "Kilwa",
+ "source": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+ "pool": [
+  {
+   "year": 1331,
+   "text": "Moroccan traveller Ibn Battuta visited Kilwa and described it as a beautiful city.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "culture"
+  },
+  {
+   "year": 1505,
+   "text": "The Portuguese Empire sacked and burnt Kilwa to the ground in July.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1776,
+   "text": "The ruler of Kilwa signed a treaty with a French merchant for slaves.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "commerce_industry"
+  },
+  {
+   "year": 1784,
+   "text": "The city of Kilwa was conquered by the Omani rulers of Zanzibar.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1886,
+   "text": "Kilwa became part of the colony of German East Africa.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1957,
+   "text": "Neville Chittick became Tanganyika's first conservator of antiquities and conducted research.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1962,
+   "text": "Neville Chittick was appointed director of the British Institute in Eastern Africa.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "culture"
+  },
+  {
+   "year": 2004,
+   "text": "Kilwa Kisiwani was inscribed in UNESCO's List of World Heritage in Danger.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "civic"
+  },
+  {
+   "year": 2016,
+   "text": "The return of ancestral remains from Kilwa to Tanzania began with a transfer.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "culture"
+  },
+  {
+   "year": 2022,
+   "text": "Renewed efforts for repatriation began during the Congress of Pan African Archaeological Association.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "Researchers completed ancient DNA analysis of several samples from the ruins of Kilwa.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "culture"
+  },
+  {
+   "year": 2023,
+   "text": "The remaining human remains from Kilwa were transported to Dar es Salaam, Tanzania.",
+   "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+   "theme": "culture"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}

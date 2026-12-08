@@ -1,0 +1,118 @@
+{
+ "id": "axu",
+ "town": "Axum",
+ "source": "https://en.wikipedia.org/wiki/Axum",
+ "pool": [
+  {
+   "year": 1406,
+   "text": "Dawit I restored the Aksum Seyon church building.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "culture"
+  },
+  {
+   "year": 1436,
+   "text": "Zara Yaqob underwent his coronation in Aksum and stayed there.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1535,
+   "text": "Ahmad ibn Ibrahim al-Ghazi sacked and burned Aksum and its church.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1580,
+   "text": "Emperor Sarsa Dengel rebuilt the city, restored the church, and held his coronation.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "civic"
+  },
+  {
+   "year": 1608,
+   "text": "Mass was conducted during the coronation of Susenyos I in Aksum.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "culture"
+  },
+  {
+   "year": 1611,
+   "text": "Oromo sacked Aksum and set fire to the local church.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1655,
+   "text": "Fasilides had the church in Aksum successfully restored.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "civic"
+  },
+  {
+   "year": 1678,
+   "text": "Rebels under Ras 'Faris burned Aksum, but the church survived.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1872,
+   "text": "Yohannes IV was crowned Emperor of Ethiopia in the city of Aksum.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1906,
+   "text": "Enno Littmann led a German archaeological mission investigating Aksumite remains.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "culture"
+  },
+  {
+   "year": 1935,
+   "text": "Italian troops seized Aksum early in the Second Italo-Ethiopian War.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1937,
+   "text": "The Obelisk of Axum was broken and shipped to Rome by Italians.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 1955,
+   "text": "Work began on the new cathedral built in a neo-Byzantine style.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "civic"
+  },
+  {
+   "year": 1980,
+   "text": "UNESCO added Axum archaeological sites to its World Heritage Sites list.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "culture"
+  },
+  {
+   "year": 1989,
+   "text": "The Ethiopian Air Force bombed Axum from the air, killing three people.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  },
+  {
+   "year": 2005,
+   "text": "Italy returned the obelisk pieces to Axum amidst public rejoicing.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "civic"
+  },
+  {
+   "year": 2008,
+   "text": "The returned obelisk was reinstalled in Axum and publicly unveiled.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "culture"
+  },
+  {
+   "year": 2020,
+   "text": "The Tigray War began, prior to which Axum was a tourist destination.",
+   "url": "https://en.wikipedia.org/wiki/Axum",
+   "theme": "power_conflict"
+  }
+ ],
+ "generated": "2026-12-08",
+ "prompt": "quiz-v4",
+ "model": "gemini-3.5-flash-lite"
+}
