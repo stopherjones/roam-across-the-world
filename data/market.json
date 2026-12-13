@@ -7753,30 +7753,6 @@
     "rarity": "common",
     "tier": "routine",
     "search": "Belgian comic strip books Brussels"
-   },
-   {
-    "name": "Trappist Cheese",
-    "kind": "food",
-    "what_and_why": "A semi-hard artisanal cheese crafted according to monastic traditions in the region surrounding Brussels, offering a rich flavor profile tied to local dairy farming.",
-    "rarity": "uncommon",
-    "tier": "routine",
-    "search": "Trappist cheese Belgium"
-   },
-   {
-    "name": "Handmade Leather Goods",
-    "kind": "useful",
-    "what_and_why": "Bespoke leather accessories produced by independent artisanal workshops in the historic neighborhoods of Brussels, carrying on a long tradition of Belgian leathercraft.",
-    "rarity": "uncommon",
-    "tier": "luxury",
-    "search": "handmade leather goods Brussels"
-   },
-   {
-    "name": "Jenever",
-    "kind": "food",
-    "what_and_why": "A traditional juniper-flavored spirit historically distilled in and around Brussels and the Low Countries, serving as the cultural precursor to modern gin.",
-    "rarity": "uncommon",
-    "tier": "routine",
-    "search": "Belgian jenever Brussels"
    }
   ],
   "prompt": "v1",
