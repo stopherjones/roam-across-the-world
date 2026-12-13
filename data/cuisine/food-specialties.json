@@ -88,5 +88,19 @@
     "thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Filet_americain_on_bread.jpg/250px-Filet_americain_on_bread.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "connection": "City",
     "connection-detail": "Originated in Brussels as a distinctive Belgian preparation of seasoned raw beef."
+},
+{
+"city": "Tallinn",
+"country": "Estonia",
+"dishes": [
+{
+"name": "Kiluvõileib",
+"description": "A traditional open sandwich of buttered rye bread topped with spiced, salted Baltic sprats, often garnished with boiled egg; a distinctive Tallinn seafood speciality.",
+"url": "",
+"thumbnail-url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ansjovissmörgåsar.jpg/330px-Ansjovissmörgåsar.jpg?utm_source=et.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+"connection": "City",
+"connection-detail": "Traditional local speciality; spiced sprat production developed around Tallinn, with historical exports documented in 1826."
+}
+]
 }
 ]
