@@ -46379,14 +46379,6 @@
     "search": "Kalev marzipan Tartu"
    },
    {
-    "name": "Estonian Black Bread (Rukkilibon)",
-    "kind": "food",
-    "what_and_why": "Dense, dark sourdough rye bread vacuum-sealed for travel, representing the foundational agricultural staple of the South Estonian region.",
-    "rarity": "common",
-    "tier": "routine",
-    "search": "Estonian dark rye bread Tartu"
-   },
-   {
     "name": "Vana Tallinn Liqueur",
     "kind": "food",
     "what_and_why": "A historic dark rum-based herbal liqueur flavored with citrus oils, cinnamon, and vanilla, popular across all of Estonia including student hubs like Tartu.",
@@ -47746,14 +47738,7 @@
    }
   },
   "items": [
-   {
-    "name": "Estonian Juniper Wood Kitchenware",
-    "kind": "useful",
-    "what_and_why": "Hand-carved spatulas, butter knives, and bowls made from aromatic juniper wood, celebrated locally for its durability and pleasant natural scent.",
-    "rarity": "common",
-    "tier": "routine",
-    "search": "Estonian juniper wood kitchenware Tallinn"
-   },
+   
    {
     "name": "Kalev Marzipan Figurine",
     "kind": "food",
@@ -47786,14 +47771,7 @@
     "tier": "routine",
     "search": "Estonian linen tablecloth Tallinn"
    },
-   {
-    "name": "Blackcurrant and Black Garlic Chocolate",
-    "kind": "food",
-    "what_and_why": "Artisanal dark chocolate infused with local Nordic berries and fermented black garlic, showcasing modern Estonian artisanal food innovation.",
-    "rarity": "uncommon",
-    "tier": "routine",
-    "search": "Estonian artisanal chocolate Tallinn"
-   },
+   
    {
     "name": "Estonian Kihnu Kihnu Woolen Mittens",
     "kind": "useful",
@@ -47801,14 +47779,6 @@
     "rarity": "uncommon",
     "tier": "routine",
     "search": "Estonian traditional wool mittens Tallinn"
-   },
-   {
-    "name": "Sea Buckthorn Berry Leather",
-    "kind": "food",
-    "what_and_why": "Dehydrated organic sea buckthorn fruit snack rich in vitamins, harvested from the wild northern coastline where the shrub thrives.",
-    "rarity": "uncommon",
-    "tier": "routine",
-    "search": "Estonian sea buckthorn products Tallinn"
    }
   ],
   "prompt": "v1",
