@@ -22,7 +22,7 @@ function tlLoadPool(id){
  if(!id)return Promise.resolve(null);
  if(TL_POOLS[id]!==undefined)return Promise.resolve(TL_POOLS[id]);
  if(TL_PENDING[id])return TL_PENDING[id];
- TL_PENDING[id]=fetch("data/quiz/"+id+".json").then(function(r){
+ TL_PENDING[id]=fetch("data/quiz/"+id+".json",{cache:"no-store"}).then(function(r){
   if(r.status===404)return null;
   if(!r.ok)throw new Error("quiz "+r.status);
   return r.json();

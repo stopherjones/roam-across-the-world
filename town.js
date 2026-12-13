@@ -333,7 +333,7 @@ var UNESCO_MAP={};
 var NATURE_CACHE={};
 var FOOD_SPECIALTIES=null,FOOD_SPECIALTIES_PROMISE=null;
 var NATURE_RADII=[5,10,25],NATURE_LIMIT=4;
-var UNESCO_READY=fetch("data/unesco.json").then(function(r){if(!r.ok)throw new Error("unesco "+r.status);return r.json()}).catch(function(){return {}}).then(function(m){
+var UNESCO_READY=fetch("data/unesco.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("unesco "+r.status);return r.json()}).catch(function(){return {}}).then(function(m){
  UNESCO_MAP=m||{};
  // The Things panel may already be on screen: redraw once if this town has sites and no Heritage tile yet.
  if(S&&S.loc&&UNESCO_MAP[S.loc]&&UNESCO_MAP[S.loc].length&&document.querySelector(".tiles")&&!document.querySelector(".tile-heritage")&&!document.getElementById("paint-modal"))render();
@@ -353,7 +353,7 @@ function unescoOpen(pid){
 function foodSpecialtiesLoad(){
  if(FOOD_SPECIALTIES)return Promise.resolve(FOOD_SPECIALTIES);
  if(!FOOD_SPECIALTIES_PROMISE){
-  FOOD_SPECIALTIES_PROMISE=fetch("data/cuisine/food-specialties.json").then(function(r){
+  FOOD_SPECIALTIES_PROMISE=fetch("data/cuisine/food-specialties.json",{cache:"no-store"}).then(function(r){
    if(!r.ok)throw new Error("Food specialties request failed ("+r.status+")");
    return r.json();
   }).then(function(data){
@@ -670,7 +670,7 @@ function cancelWait(){S.timelineOpen=false;S.phase="move";S.pend=null;S.pendOpt=
 // The town market catalogue (data/market.json, built by tools/gen-market.mjs). Loaded once.
 // If the file is missing, towns fall back to the built-in demo stock; no live lookup is made.
 var MARKET_CAT={};
-var MARKET_READY=fetch("data/market.json").then(function(r){if(!r.ok)throw new Error("market "+r.status);return r.json()}).catch(function(){return {}}).then(function(c){
+var MARKET_READY=fetch("data/market.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("market "+r.status);return r.json()}).catch(function(){return {}}).then(function(c){
  MARKET_CAT=c||{};return MARKET_CAT;
 });
 
