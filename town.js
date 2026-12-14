@@ -333,17 +333,14 @@ var UNESCO_MAP={};
 var NATURE_CACHE={};
 var FOOD_SPECIALTIES=null,FOOD_SPECIALTIES_PROMISE=null;
 var NATURE_RADII=[5,10,25],NATURE_LIMIT=4;
-var UNESCO_READY=fetch("data/unesco.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("unesco "+r.status);return r.json()}).catch(function(){return {}}).then(function(m){
- UNESCO_MAP=m||{};
- // The Things panel may already be on screen: redraw once if this town has sites and no Heritage tile yet.
- if(S&&S.loc&&UNESCO_MAP[S.loc]&&UNESCO_MAP[S.loc].length&&document.querySelector(".tiles")&&!document.querySelector(".tile-heritage")&&!document.getElementById("paint-modal"))render();
- return UNESCO_MAP;
-});
+// UNESCO data is disconnected: data/unesco.json is kept but no longer loaded, so no UNESCO tiles appear.
+var UNESCO_READY=Promise.resolve(UNESCO_MAP);
 function paintCss(){
  if(!document.getElementById('paint-css')){
   var st=document.createElement('style');st.id='paint-css';
   st.textContent=".paint-back{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:999;display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box}.paint-box{background:#1b2630;color:#e8eef2;border-radius:10px;max-width:520px;width:100%;max-height:90vh;overflow:auto;padding:16px;box-sizing:border-box}.paint-box img{max-width:100%;height:auto;border-radius:6px;display:block;margin:8px 0}.paint-item{border-top:1px solid #2c3a45;padding:12px 0}.paint-close{float:right;background:#7bbfae;color:#0d1419;border:0;border-radius:6px;padding:6px 12px;font-size:1em;cursor:pointer}.paint-credit{font-size:.8em;opacity:.7}.paint-icon{background:none;border:0;font-size:1.2em;cursor:pointer;padding:0 0 0 .4em;margin-left:auto}";
   st.textContent+=".paint-box a:link,.paint-box a:visited{color:#5cc2b0;text-decoration-thickness:.08em;text-underline-offset:2px}.paint-box a:hover,.paint-box a:active{color:#a5e8dc}.search-modal-term{width:100%;box-sizing:border-box;min-height:9em;margin:8px 0 12px;font:inherit;resize:vertical}.city-notes-input{display:block;width:100%;min-height:12em;box-sizing:border-box;margin:8px 0 12px;font:inherit;resize:vertical}.search-modal-provider{display:block;width:100%;box-sizing:border-box;margin:6px 0 12px;padding:8px;font:inherit}";
+  st.textContent+=".finding-form input,.finding-form textarea{display:block;width:100%;box-sizing:border-box;margin:4px 0 10px;font:inherit}.finding-form textarea{min-height:6em;resize:vertical}.finding-list{margin:0;padding:0;list-style:none}.finding-list li{border-top:1px solid #2c3a45;padding:8px 0}";
   document.head.appendChild(st);
  }
 }
@@ -353,7 +350,7 @@ function unescoOpen(pid){
 function foodSpecialtiesLoad(){
  if(FOOD_SPECIALTIES)return Promise.resolve(FOOD_SPECIALTIES);
  if(!FOOD_SPECIALTIES_PROMISE){
-  FOOD_SPECIALTIES_PROMISE=fetch("data/cuisine/food-specialties.json",{cache:"no-store"}).then(function(r){
+  FOOD_SPECIALTIES_PROMISE=fetch("data/cuisine/food-specialties.json").then(function(r){
    if(!r.ok)throw new Error("Food specialties request failed ("+r.status+")");
    return r.json();
   }).then(function(data){
@@ -463,8 +460,75 @@ function cityJournalModal(title,body,backAction,stayId){
  document.body.appendChild(back);
  var close=back.querySelector(".paint-close");if(close)close.focus();
 }
+// ---- Journal finds. Player-written entries saved on the current stay. Music only for now.
+var FIND_LIMITS={name:120,description:500,url:2000};
+var FIND_CATEGORIES=["music","sport","food","heritage"];
+var FIND_TILE_CATEGORY={Music:"music",Sport:"sport",Food:"food",Heritage:"heritage"};
+function findingCheckUrl(value){
+ if(!value)return{ok:true,value:""};
+ if(value.length>FIND_LIMITS.url)return{ok:false,error:"Links must be under "+FIND_LIMITS.url+" characters."};
+ if(!/^https:\/\/\S+$/i.test(value))return{ok:false,error:"Links must start with https://."};
+ try{new URL(value)}catch(e){return{ok:false,error:"That link does not look valid."}}
+ return{ok:true,value:value};
+}
+function findingValidate(raw){
+ var name=String(raw.name||"").trim(),description=String(raw.description||"").trim();
+ if(!name)return{ok:false,error:"Enter a name for this find."};
+ if(name.length>FIND_LIMITS.name)return{ok:false,error:"Keep the name under "+FIND_LIMITS.name+" characters."};
+ if(description.length>FIND_LIMITS.description)return{ok:false,error:"Keep the description under "+FIND_LIMITS.description+" characters."};
+ var image=findingCheckUrl(String(raw.imageUrl||"").trim());
+ if(!image.ok)return{ok:false,error:"Image link: "+image.error};
+ var info=findingCheckUrl(String(raw.infoUrl||"").trim());
+ if(!info.ok)return{ok:false,error:"Info link: "+info.error};
+ return{ok:true,value:{name:name,description:description,imageUrl:image.value,infoUrl:info.value}};
+}
+function findingSave(stay,category,raw){
+ if(!stay)return{ok:false,error:"Could not find this stay."};
+ if(FIND_CATEGORIES.indexOf(category)<0)return{ok:false,error:"Unknown category."};
+ var checked=findingValidate(raw);
+ if(!checked.ok)return checked;
+ stay.findings=Array.isArray(stay.findings)?stay.findings:[];
+ stay.nextFindId=(Number(stay.nextFindId)||0)+1;
+ var entry=checked.value;
+ entry.id="find-"+stay.nextFindId;entry.category=category;entry.townId=stay.cityId;entry.created=Date.now();
+ stay.findings.push(entry);
+ return{ok:true,value:entry};
+}
+function findingsFor(stay,category){
+ return (stay&&Array.isArray(stay.findings)?stay.findings:[]).filter(function(f){return f&&f.category===category});
+}
+function findingFormHtml(category){
+ return "<section class='finding-form'><h3>Save a find</h3><p class='mute fine'>Found something you want to keep? Add it to your journal for this stay.</p>"+
+  "<label for='find-name'>Name</label><input id='find-name' type='text' maxlength='"+FIND_LIMITS.name+"'>"+
+  "<label for='find-description'>Description</label><textarea id='find-description' maxlength='"+FIND_LIMITS.description+"'></textarea>"+
+  "<label for='find-image'>Image link (optional)</label><input id='find-image' type='url' placeholder='https://'>"+
+  "<label for='find-info'>Info link (optional)</label><input id='find-info' type='url' placeholder='https://'>"+
+  "<button type='button' class='btn' onclick=\"findingSaveFromForm('"+category+"')\">Save to journal</button>"+
+  "<p id='find-feedback' class='mute' role='status'></p><div id='find-saved'></div></section>";
+}
+function findingSavedListHtml(stay,category){
+ var list=findingsFor(stay,category);
+ if(!list.length)return "<p class='mute'>No "+esc(category)+" finds saved on this stay yet.</p>";
+ return "<h3>Saved on this stay ("+list.length+")</h3><ul class='finding-list'>"+list.map(function(f){
+  var link=f.infoUrl?" <a href='"+esc(f.infoUrl)+"' target='_blank' rel='noopener noreferrer'>Info</a>":"";
+  return "<li><b>"+esc(f.name)+"</b>"+(f.description?"<br><span class='mute'>"+esc(f.description)+"</span>":"")+link+"</li>";
+ }).join("")+"</ul>";
+}
+function findingSaveFromForm(category){
+ var modal=document.getElementById("paint-modal");if(!modal)return;
+ var field=function(id){var el=modal.querySelector("#"+id);return el?el.value:""};
+ var feedback=modal.querySelector("#find-feedback"),saved=modal.querySelector("#find-saved");
+ var stay=recordCityStay(S.loc);
+ var result=findingSave(stay,category,{name:field("find-name"),description:field("find-description"),imageUrl:field("find-image"),infoUrl:field("find-info")});
+ if(!result.ok){if(feedback)feedback.textContent=result.error;return}
+ save();
+ ["find-name","find-description","find-image","find-info"].forEach(function(id){var el=modal.querySelector("#"+id);if(el)el.value=""});
+ if(feedback)feedback.textContent="Saved to your journal.";
+ if(saved)saved.innerHTML=findingSavedListHtml(stay,category);
+}
 function searchModalOpen(title,term){
  var body="<label for='search-modal-provider'>Search with</label><select id='search-modal-provider' class='search-modal-provider'><option value='google'>Google</option><option value='ecosia'>Ecosia</option><option value='duckduckgo'>DuckDuckGo</option></select><label for='search-modal-term'>Search term</label><textarea id='search-modal-term' class='search-modal-term'>"+esc(term)+"</textarea><button type='button' class='btn' onclick='launchSearch()'>Search</button><p id='search-modal-feedback' class='mute' role='status'></p>";
+ if(FIND_TILE_CATEGORY[title])body+=findingFormHtml(FIND_TILE_CATEGORY[title]);
  cityJournalModal(title+" search",body,null);
  var input=document.getElementById("search-modal-term");if(input)input.focus();
 }
@@ -488,7 +552,7 @@ function cityNotesHtml(stay){
   last=match.index+url.length;
  }
  html+=esc(text.slice(last));
- return text.trim()?"<p class='stay-notes-text'>"+html+"</p>":"<p class='mute'>No notes for this stay yet.</p>";
+ return text.trim()?"<p class='stay-notes-text'>"+html+"</p>":"";
 }
 function openStayNotes(stayId,returnToJournal){
  var c=campAch();if(!c)return;
@@ -543,6 +607,26 @@ function openCityStays(cityId,country,hasCityList){
  }).join("")+"</div>";
  cityJournalModal(journeyName(cityId),body,backAction);
 }
+function findsLabel(category){
+ var text=String(category||"find");
+ return text.charAt(0).toUpperCase()+text.slice(1);
+}
+function findsCardHtml(f){
+ var img=f.imageUrl&&f.imageUrl.indexOf("https://")===0?"<span class='sighting-thumb'><img src='"+esc(f.imageUrl)+"' alt='' loading='lazy' referrerpolicy='no-referrer' onerror='this.parentNode.remove()'></span>":"";
+ var info=f.infoUrl&&f.infoUrl.indexOf("https://")===0?"<a href='"+esc(f.infoUrl)+"' target='_blank' rel='noopener noreferrer'>More info</a>":"";
+ return "<article class='sighting-card' role='listitem'>"+img+"<div class='sighting-info'><b>"+esc(f.name)+"</b>"+(f.description?"<span class='mute'>"+esc(f.description)+"</span>":"")+info+"</div></article>";
+}
+// One card per category the player has saved finds in, headed by that category (e.g. Music).
+function findsSectionsHtml(stay){
+ var finds=Array.isArray(stay.findings)?stay.findings.filter(function(f){return f&&f.name}):[];
+ if(!finds.length)return "";
+ var order=[];
+ finds.forEach(function(f){var key=f.category||"find";if(order.indexOf(key)<0)order.push(key)});
+ return order.map(function(key){
+  var group=finds.filter(function(f){return (f.category||"find")===key});
+  return "<section class='stay-interaction-card'><h3>"+esc(findsLabel(key))+"</h3><div class='sighting-grid' role='list'>"+group.map(findsCardHtml).join("")+"</div></section>";
+ }).join("")+"";
+}
 function cityStayContentHtml(stay,data,error){
  var dishes=foodSpecialtiesFor(stay.cityId,data),meal=stay.eatenDish,localBody="";
  if(meal){
@@ -552,7 +636,7 @@ function cityStayContentHtml(stay,data,error){
  }else if(error){
   localBody="<p class='mute'>Local dishes could not be loaded: "+esc(error.message||error)+".</p>";
  }else if(!dishes.length){
-  localBody="<p class='mute'>No local dish choices are available for this city.</p>";
+  localBody="";
  }else{
   localBody="<p class='mute'>Choose one dish you ate during this stay. This choice can only be saved once.</p><fieldset class='stay-dish-options sighting-grid'><legend class='sr-only'>Local dishes</legend>"+dishes.map(function(d,index){
    if(!d||!d.name)return"";
@@ -562,17 +646,20 @@ function cityStayContentHtml(stay,data,error){
  }
  var c=campAch(),sightings=uniqueSightings((c&&Array.isArray(c.sightings)?c.sightings:[]).filter(function(s){return s&&s.locationId===stay.cityId&&s.id&&s.name&&typeof s.imageUrl==="string"&&s.imageUrl.indexOf("https://")===0}));
  var paintings=Array.isArray(stay.favoritePaintings)?stay.favoritePaintings:[],heritage=Array.isArray(stay.visitedHeritage)?stay.visitedHeritage:[];
- var natureBody="<p class='stay-saved-note' role='status'>Nature sightings are saved here automatically; you do not need to select or save them.</p>"+
+ var natureBody=(sightings.length?"<p class='stay-saved-note' role='status'>Nature sightings are saved here automatically; you do not need to select or save them.</p>":"")+
   (sightings.length?"<div class='sighting-grid stay-nature-list' role='list'>"+sightings.map(function(s){
    var url="https://www.inaturalist.org/observations/"+encodeURIComponent(s.id);
    return"<article class='sighting-card' role='listitem'><a class='sighting-thumb' href='"+url+"' target='_blank' rel='noopener' aria-label='View "+esc(s.name)+" on iNaturalist'><img src='"+esc(s.imageUrl)+"' alt='Photo of "+esc(s.name)+"' loading='lazy'></a><div class='sighting-info'><b>"+esc(s.name)+"</b><small>"+esc(s.locationName||s.locationId||"")+"</small><a href='"+url+"' target='_blank' rel='noopener'>View on iNaturalist</a><small class='sighting-credit'>"+esc(naturePhotoCredit(s.credit||s.attribution,s.representative))+"</small></div></article>";
-  }).join("")+"</div>":"<p class='mute'>No sightings recorded in this city yet. Use Nature while exploring to add them.</p>");
- return"<p class='mute stay-date'>"+esc(stay.at||"Recorded stay")+"</p><div class='stay-interactions'>"+
-  "<section class='stay-interaction-card'><h3>Notes</h3>"+cityNotesHtml(stay)+"<button type='button' class='btn alt' onclick='"+cityStayAction("openStayNotes",[stay.id,true])+"'>Edit notes</button></section>"+
-  "<section class='stay-interaction-card'><h3>Local dishes</h3>"+localBody+"</section>"+
-  "<section class='stay-interaction-card'><h3>Nature</h3>"+natureBody+"</section>"+
-  "<section class='stay-interaction-card'><h3>Favourite paintings</h3>"+citySavedCollectionHtml(paintings,"paintings")+"</section>"+
-  "<section class='stay-interaction-card'><h3>UNESCO sites visited</h3>"+citySavedCollectionHtml(heritage,"heritage")+"</section></div>";
+  }).join("")+"</div>":"");
+var sections=[
+  "<section class='stay-interaction-card'><h3>Notes</h3>"+cityNotesHtml(stay)+"<button type='button' class='btn alt' onclick='"+cityStayAction("openStayNotes",[stay.id,true])+"'>"+(String(stay.notes||"").trim()?"Edit notes":"Add notes")+"</button></section>"
+ ];
+ if(localBody)sections.push("<section class='stay-interaction-card'><h3>Local dishes</h3>"+localBody+"</section>");
+ if(natureBody)sections.push("<section class='stay-interaction-card'><h3>Nature</h3>"+natureBody+"</section>");
+ sections.push(findsSectionsHtml(stay));
+ if(paintings.length)sections.push("<section class='stay-interaction-card'><h3>Favourite paintings</h3>"+citySavedCollectionHtml(paintings,"paintings")+"</section>");
+ if(heritage.length)sections.push("<section class='stay-interaction-card'><h3>UNESCO sites visited</h3>"+citySavedCollectionHtml(heritage,"heritage")+"</section>");
+ return"<p class='mute stay-date'>"+esc(stay.at||"Recorded stay")+"</p><div class='stay-interactions'>"+sections.join("")+"</div>";
 }
 function openCityStay(stayId,backAction){
  var c=campAch();if(!c)return;
@@ -621,25 +708,23 @@ function thingsHtml(){
  var core=[
   {full:"Discover the local music scene",emoji:"🎵",title:"Music",ext:true,searchTerm:"tell me about the music scene in "+N[S.loc].n+". Give me examples of artists covering traditional, mainstream and more locally unique music where applicable"},
   {full:"Discover the local sports scene",emoji:"⚽",title:"Sport",ext:true,searchTerm:"tell me about the sports scene in "+N[S.loc].n+". Give me examples covering traditional, mainstream and more locally unique sports where applicable"},
-  {full:"Explore local folklore and legends",emoji:"📜",title:"Folklore",ext:true,searchTerm:N[S.loc].n+": tell me about local folklore, myths and unusual histories"}
+  {full:"Explore local folklore and legends",emoji:"📜",title:"Folklore",ext:true,searchTerm:N[S.loc].n+": tell me about local folklore, myths and unusual histories"},
+  {full:"Discover the local food scene",emoji:"🍽️",title:"Food",ext:true,searchTerm:"tell me about the food scene in "+N[S.loc].n+". Give me examples of traditional local dishes and specialities, and top rated eateries"},
+  {full:"Explore architectural heritage",emoji:"🏛️",title:"Heritage",ext:true,searchTerm:"tell me about the architectural heritage of "+N[S.loc].n+". Show me celebrated modern and historical buildings, heritage sites and more unusual or obscure finds"}
  ].filter(function(t){return thingOn(t.full)});
  // Themes with data for this town. Paintings always comes from the paintings data; other themes (e.g. UNESCO) go here too.
  var pics=(typeof PAINTINGS!=="undefined"&&PAINTINGS[S.loc])||[];
  var extra=[];
  if(pics.length)extra.push({emoji:"🖼️",title:"Paintings",onclick:"paintingsOpen('"+S.loc+"')"});
- // UNESCO World Heritage sites near this town (data/unesco.json, built by tools/gen-unesco.mjs).
- if(((UNESCO_MAP||{})[S.loc]||[]).length)extra.push({emoji:"🏛️",title:"Heritage",onclick:"unescoOpen('"+S.loc+"')",cls:"tile-heritage"});
  extra.push({emoji:"🌿",title:"Nature",onclick:"natureOpen('"+S.loc+"')"});
- if(FOOD_SPECIALTIES&&foodSpecialtiesFor(S.loc,FOOD_SPECIALTIES).length)extra.push({emoji:"🍽️",title:"Local dishes",onclick:"cuisineOpen('"+S.loc+"')",cls:"tile-local-dishes"});
  // Link-out search tiles. They open the site's own search for the town name; nothing is fetched or stored.
  // The search addresses are not checked against the live sites, so confirm them in a browser and edit here if they change.
  if(atlasTile())extra.push({emoji:"🧭",title:"Atlas Obscura",ext:true,href:atlasHref()});
- if(tasteTile())extra.push({emoji:"🍽️",title:"TasteAtlas",ext:true,href:"https://www.tasteatlas.com/"+tasteSlug(S.loc)});
  // YouTube search for "{town} Must See". A plain link out, like Atlas Obscura: no key, no data stored.
  extra.push({emoji:"🎬",title:"A day in... videos",ext:true,href:"https://www.youtube.com/results?search_query="+encodeURIComponent(N[S.loc].n+" Must See").replace(/%20/g,"+")});
  // Your own search links from Settings, as tiles too.
  customLinks(N[S.loc].n).forEach(function(l){extra.push({emoji:"🔗",title:l[0],href:l[2]})});
- var tiles=[{emoji:"📝",title:"Notes",onclick:"notesOpen('"+S.loc+"')"}].concat(core,extra);
+ var tiles=core.concat(extra);
  if(!tiles.length)return "<div class='panel'><h2>Things to do</h2><p class='mute'>All the things to do links are turned off. Turn them back on in Settings.</p></div>";
  return "<div class='panel'><h2>Things to do</h2><div class='tiles'>"+tiles.map(tileHtml).join("")+"</div></div>";
 }
@@ -670,7 +755,7 @@ function cancelWait(){S.timelineOpen=false;S.phase="move";S.pend=null;S.pendOpt=
 // The town market catalogue (data/market.json, built by tools/gen-market.mjs). Loaded once.
 // If the file is missing, towns fall back to the built-in demo stock; no live lookup is made.
 var MARKET_CAT={};
-var MARKET_READY=fetch("data/market.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("market "+r.status);return r.json()}).catch(function(){return {}}).then(function(c){
+var MARKET_READY=fetch("data/market.json").then(function(r){if(!r.ok)throw new Error("market "+r.status);return r.json()}).catch(function(){return {}}).then(function(c){
  MARKET_CAT=c||{};return MARKET_CAT;
 });
 
