@@ -414,7 +414,9 @@ function journeyName(id,name){var p=id&&placeOf(id);return name||(p&&p.n)||id||"
 function journeyId(name){var list=gazetteer();for(var i=0;i<list.length;i++)if(list[i].n===name)return list[i].id;return null}
 function journeyMainStop(id,name,day){
  var country=id&&PLACE_COUNTRY[id],flag=country?flagOf(country):"";
- return"<li class='journey-main'><span class='journey-day'>"+(day?"Day "+day:"")+"</span><span class='journey-place'><b>"+esc(journeyName(id,name))+"</b>"+(flag?" <span class='journey-flag' aria-label='"+esc(country)+"'>"+flag+"</span>":"")+"</span></li>"
+ var label="<b>"+esc(journeyName(id,name))+"</b>";
+ var place=id&&N[id]?"<button type='button' class='link journey-city-link' onclick='"+cityStayAction("openCityStays",[id,country||"",false])+"'>"+label+"</button>":label;
+ return"<li class='journey-main'><span class='journey-day'>"+(day?"Day "+day:"")+"</span><span class='journey-place'>"+place+(flag?" <span class='journey-flag' aria-label='"+esc(country)+"'>"+flag+"</span>":"")+"</span></li>"
 }
 function journeyStops(stops){
  if(!stops.length)return"";
@@ -533,7 +535,7 @@ function savedCityCollectionJournalHtml(kind){
  var title=kind==="paintings"?"Paintings":"Heritage",empty=kind==="paintings"?"No favourite paintings saved yet. Choose paintings from the Paintings tile during a city stay.":"No UNESCO sites saved yet. Mark sites visited from the Heritage tile during a city stay.";
  return"<details class='panel journal-section sighting-panel' data-journal-section='"+kind+"'"+journalSectionOpenAttr(kind)+"><summary>"+title+" ("+cards.length+")</summary>"+(cards.length?"<div class='sighting-grid' role='list'>"+cards.join("")+"</div>":"<p class='mute'>"+empty+"</p>")+"</details>"
 }
-function journalPanelHtml(){return journalHtml()+dishesEatenHtml()+savedCityCollectionJournalHtml("paintings")+savedCityCollectionJournalHtml("heritage")+sightingsHtml()+countriesPanelHtml()+achHtml()}
+function journalPanelHtml(){return journalHtml()+countriesPanelHtml()+achHtml()}
 function inventoryPanelHtml(){
  var h="<div class='panel'><h2>Money &amp; inventory</h2><div class='inventory-stats'><div><small>Available</small><b>\u00a3"+Math.round(S.cash)+"</b></div><div><small>Spent this leg</small><b>\u00a3"+Math.round(S.spent)+"</b></div><div><small>Leg budget</small><b>\u00a3"+Math.round(S.budget)+"</b></div></div><p class='mute'>Campaign leg "+S.camp.legs+". You receive \u00a3"+INCOME+" at the start of each leg.</p></div>";
   if(S.camp.pack&&S.camp.pack.length)h+="<div class='panel'><h2>Goods for trade ("+S.camp.pack.length+"/"+MK_CAP+")</h2><ul class='log'>"+S.camp.pack.map(function(x){return"<li>"+esc(x.name)+" (paid \u00a3"+Math.round(x.ask)+")</li>"}).join("")+"</ul></div>";

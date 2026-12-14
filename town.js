@@ -462,8 +462,8 @@ function cityJournalModal(title,body,backAction,stayId){
 }
 // ---- Journal finds. Player-written entries saved on the current stay. Music only for now.
 var FIND_LIMITS={name:120,description:500,url:2000};
-var FIND_CATEGORIES=["music","sport","food","heritage"];
-var FIND_TILE_CATEGORY={Music:"music",Sport:"sport",Food:"food",Heritage:"heritage"};
+var FIND_CATEGORIES=["music","sport","food","heritage","folklore"];
+var FIND_TILE_CATEGORY={Music:"music",Sport:"sport",Food:"food",Heritage:"heritage",Folklore:"folklore"};
 function findingCheckUrl(value){
  if(!value)return{ok:true,value:""};
  if(value.length>FIND_LIMITS.url)return{ok:false,error:"Links must be under "+FIND_LIMITS.url+" characters."};
