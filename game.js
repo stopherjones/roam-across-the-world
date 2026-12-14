@@ -682,8 +682,7 @@ function hopAnimate(from,to,o,r,x,done){
 }
 // Applies the leg's outcome once the player has seen the roll
 function settleHop(o,x){
- // Cruise stops along the way count as rest days; ordinary travel legs do not
- if(o.berth&&o.kind==="cruise")(o.via||[]).forEach(function(c){visitPlace(c,"cruise")});
+ // Ports a cruise calls at on the way are passing through, so they do not count. Only a stop where the player gets off and rests does (see the berth arrival in rest).
  S.h=Math.max(0,S.h+x.h);S.cash=Math.max(0,S.cash-x.c);S.spent+=x.c;
  if(x.kind!="none")S.legNotes.push(x.t);
  if(x.kind=="hazard")S.legHazards=(S.legHazards||0)+1;
@@ -754,7 +753,8 @@ function stay(k){
  S.legNotes.push((k<0?"Spent the night at the station in ":"Stayed a night in ")+N[S.loc].n+(poor?", slept badly":"")+".");
  S.slept=1;hop(i,sc.dep)
 }
-function look(){visitPlace(S.loc,"activity");S.h+=.3;S.rev[S.loc+S.term]=1;say(clk(S.h)+": You ask around and check timetables at "+N[S.loc].n+".");render()}
+// Route search at a connection costs time but is passing through, so it does not record a visit.
+function look(){S.h+=.3;S.rev[S.loc+S.term]=1;say(clk(S.h)+": You ask around and check timetables at "+N[S.loc].n+".");render()}
 // Campaign: each new leg gives a fixed income on top of any money carried over from the last leg. Tune here.
 var INCOME=50,BONUS=150,PLAN_ALLOW=1.5,LM_ALLOW=1.5,NEXT_CAMP=null;
 // Target: the median of the reasonable routes plus a planning allowance. Arriving by then earns BONUS on top of INCOME.

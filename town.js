@@ -640,7 +640,7 @@ function thingsHtml(){
   {full:"Discover the local music scene",emoji:"🎵",title:"Music",ext:true,searchTerm:"tell me about the music scene in "+N[S.loc].n+". Give me examples of artists covering traditional, mainstream and more locally unique music where applicable"},
   {full:"Discover the local sports scene",emoji:"⚽",title:"Sport",ext:true,searchTerm:"tell me about the sports scene in "+N[S.loc].n+". Give me examples covering traditional, mainstream and more locally unique sports where applicable"},
   {full:"Explore local folklore and legends",emoji:"📜",title:"Folklore",ext:true,searchTerm:N[S.loc].n+": tell me about local folklore, myths and unusual histories"},
-  {full:"Discover the local food scene",emoji:"🍽️",title:"Food",ext:true,searchTerm:"tell me about the food scene in "+N[S.loc].n+". Give me examples of traditional local dishes and specialities, and top rated eateries"},
+  {full:"Discover the local food scene",emoji:"🍽️",title:"Food",ext:true,searchTerm:"tell me about "+N[S.loc].n+" cuisine. Give me examples of traditional local dishes and specialities"},
   {full:"Explore architectural heritage",emoji:"🏛️",title:"Heritage",ext:true,searchTerm:"tell me about the architectural heritage of "+N[S.loc].n+". Show me celebrated modern and historical buildings, heritage sites and more unusual or obscure finds"}
  ].filter(function(t){return thingOn(t.full)});
  // Themes with data for this town. Paintings always comes from the paintings data; other themes (e.g. UNESCO) go here too.
