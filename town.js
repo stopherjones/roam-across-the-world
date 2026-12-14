@@ -331,7 +331,6 @@ function tileHtml(t){
 // UNESCO sites by town id. Loaded once; if the file is missing or empty, no Heritage tiles appear.
 var UNESCO_MAP={};
 var NATURE_CACHE={};
-var FOOD_SPECIALTIES=null,FOOD_SPECIALTIES_PROMISE=null;
 var NATURE_RADII=[5,10,25],NATURE_LIMIT=4;
 // UNESCO data is disconnected: data/unesco.json is kept but no longer loaded, so no UNESCO tiles appear.
 var UNESCO_READY=Promise.resolve(UNESCO_MAP);
@@ -346,31 +345,6 @@ function paintCss(){
 }
 function unescoOpen(pid){
  openCityCollection(pid,"heritage");
-}
-function foodSpecialtiesLoad(){
- if(FOOD_SPECIALTIES)return Promise.resolve(FOOD_SPECIALTIES);
- if(!FOOD_SPECIALTIES_PROMISE){
-  FOOD_SPECIALTIES_PROMISE=fetch("data/cuisine/food-specialties.json").then(function(r){
-   if(!r.ok)throw new Error("Food specialties request failed ("+r.status+")");
-   return r.json();
-  }).then(function(data){
-   if(!Array.isArray(data))throw new Error("Food specialties data has an unexpected format");
-   FOOD_SPECIALTIES=data;
-   return data;
-  }).catch(function(error){
-   FOOD_SPECIALTIES_PROMISE=null;
-   throw error;
-  });
- }
- return FOOD_SPECIALTIES_PROMISE;
-}
-function foodSpecialtiesFor(pid,data){
- var place=N[pid]||placeOf(pid),country=PLACE_COUNTRY[pid];
- if(!place||!country||!Array.isArray(data))return[];
- var city=String(place.n).trim().toLowerCase(),countryName=String(country).trim().toLowerCase();
- return data.filter(function(entry){
-  return entry&&String(entry.city||"").trim().toLowerCase()===city&&String(entry.country||"").trim().toLowerCase()===countryName;
- });
 }
 function cityStayAction(fn,args){
  return esc(fn+"("+args.map(function(value){return typeof value==="string"?JSON.stringify(value):String(value)}).join(",")+")")
@@ -540,42 +514,6 @@ function launchSearch(){
  window.open(base+encodeURIComponent(term),"_blank","noopener,noreferrer");
  paintingsClose();
 }
-function cityNotesHtml(stay){
- var text=String(stay.notes||""),html="",last=0,match,re=/https?:\/\/[^\s<>\"']+/g;
- while((match=re.exec(text))){
-  var url=match[0],link=url;
-  while(/[.,!?;:)\]}]$/.test(link))link=link.slice(0,-1);
-  html+=esc(text.slice(last,match.index));
-  if(link){
-   html+="<a href='"+esc(link)+"' target='_blank' rel='noopener noreferrer'>"+esc(link)+"</a>"+esc(url.slice(link.length));
-  }else html+=esc(url);
-  last=match.index+url.length;
- }
- html+=esc(text.slice(last));
- return text.trim()?"<p class='stay-notes-text'>"+html+"</p>":"";
-}
-function openStayNotes(stayId,returnToJournal){
- var c=campAch();if(!c)return;
- var stay=ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0];
- if(!stay)return;
- var backAction="";
- if(returnToJournal){
-  var current=document.getElementById("paint-modal"),previousAction=current?current.getAttribute("data-back-action"):"";
-  backAction="openCityStay("+JSON.stringify(stay.id)+","+JSON.stringify(previousAction||"")+")";
- }
- var body="<label class='city-notes-label' for='city-stay-notes'>Notes for "+esc(journeyName(stay.cityId))+"</label><textarea id='city-stay-notes' class='city-notes-input' rows='8'>"+esc(stay.notes||"")+"</textarea><button type='button' class='btn' onclick='"+cityStayAction("saveStayNotes",[stay.id])+"'>Save notes</button><p id='city-notes-feedback' class='mute' role='status'></p>";
- cityJournalModal("Notes · "+journeyName(stay.cityId),body,backAction,stay.id);
-}
-function saveStayNotes(stayId){
- var modal=document.getElementById("paint-modal"),input=modal&&modal.querySelector("#city-stay-notes");
- if(!input)return;
- var c=campAch();if(!c)return;
- var stay=ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0];
- if(!stay)return;
- stay.notes=input.value;
- save();
- var feedback=modal.querySelector("#city-notes-feedback");if(feedback)feedback.textContent="Notes saved.";
-}
 function countryCityStays(country){
  var c=campAch();if(!c)return[];
  return ensureCityStays(c).filter(function(stay){return stay&&PLACE_COUNTRY[stay.cityId]===country})
@@ -602,7 +540,7 @@ function openCityStays(cityId,country,hasCityList){
   cityJournalModal(journeyName(cityId),"<p class='mute'>No recorded stays for this city yet.</p>",backAction);
   return;
  }
- var body="<p class='mute'>Choose which stay to view. You can mark one local dish eaten on each stay.</p><div class='city-journal-list'>"+stays.map(function(stay,index){
+ var body="<p class='mute'>Choose which stay to view.</p><div class='city-journal-list'>"+stays.map(function(stay,index){
   return"<button type='button' class='city-journal-choice' onclick='"+cityStayAction("openCityStay",[stay.id,"openCityStays("+JSON.stringify(cityId)+","+JSON.stringify(country)+","+!!hasCityList+")"])+"'><b>Stay "+(index+1)+(stay.eatenDish?" · Dish eaten":"")+"</b><small>"+esc(stay.at||"Recorded visit")+"</small></button>";
  }).join("")+"</div>";
  cityJournalModal(journeyName(cityId),body,backAction);
@@ -611,10 +549,10 @@ function findsLabel(category){
  var text=String(category||"find");
  return text.charAt(0).toUpperCase()+text.slice(1);
 }
-function findsCardHtml(f){
+function findsCardHtml(f,stayId){
  var img=f.imageUrl&&f.imageUrl.indexOf("https://")===0?"<span class='sighting-thumb'><img src='"+esc(f.imageUrl)+"' alt='' loading='lazy' referrerpolicy='no-referrer' onerror='this.parentNode.remove()'></span>":"";
  var info=f.infoUrl&&f.infoUrl.indexOf("https://")===0?"<a href='"+esc(f.infoUrl)+"' target='_blank' rel='noopener noreferrer'>More info</a>":"";
- return "<article class='sighting-card' role='listitem'>"+img+"<div class='sighting-info'><b>"+esc(f.name)+"</b>"+(f.description?"<span class='mute'>"+esc(f.description)+"</span>":"")+info+"</div></article>";
+ return "<article class='sighting-card' role='listitem'>"+img+"<div class='sighting-info'><b>"+esc(f.name)+"</b>"+(f.description?"<span class='mute'>"+esc(f.description)+"</span>":"")+info+"<div class='find-actions'><button type='button' class='btn alt' onclick='"+cityStayAction("findingEdit",[stayId,f.id])+"'>Edit</button> <button type='button' class='btn alt' onclick='"+cityStayAction("findingDelete",[stayId,f.id])+"'>Delete</button></div></div></article>";
 }
 // One card per category the player has saved finds in, headed by that category (e.g. Music).
 function findsSectionsHtml(stay){
@@ -624,26 +562,57 @@ function findsSectionsHtml(stay){
  finds.forEach(function(f){var key=f.category||"find";if(order.indexOf(key)<0)order.push(key)});
  return order.map(function(key){
   var group=finds.filter(function(f){return (f.category||"find")===key});
-  return "<section class='stay-interaction-card'><h3>"+esc(findsLabel(key))+"</h3><div class='sighting-grid' role='list'>"+group.map(findsCardHtml).join("")+"</div></section>";
+  return "<section class='stay-interaction-card'><h3>"+esc(findsLabel(key))+"</h3><div class='sighting-grid' role='list'>"+group.map(function(f){return findsCardHtml(f,stay.id)}).join("")+"</div></section>";
  }).join("")+"";
 }
-function cityStayContentHtml(stay,data,error){
- var dishes=foodSpecialtiesFor(stay.cityId,data),meal=stay.eatenDish,localBody="";
- if(meal){
-  var mealUrl=typeof meal.url==="string"&&meal.url.indexOf("https://")===0?meal.url:"";
-  var mealImage=typeof meal["thumbnail-url"]=== "string"&&meal["thumbnail-url"].indexOf("https://")===0?meal["thumbnail-url"]:(meal.thumbnail&&typeof meal.thumbnail.url==="string"&&meal.thumbnail.url.indexOf("https://")===0?meal.thumbnail.url:"");
-  localBody="<div class='sighting-card stay-eaten-card'>"+(mealImage?"<span class='sighting-thumb'><img src='"+esc(mealImage)+"' alt=''></span>":"<span class='sighting-thumb stay-dish-placeholder' aria-hidden='true'></span>")+"<div class='sighting-info'><b>"+esc(meal.name)+"</b>"+(meal.description?"<small>"+esc(meal.description)+"</small>":"")+(mealUrl?"<a href='"+esc(mealUrl)+"' target='_blank' rel='noopener'>Read about this dish</a>":"")+"</div></div><p class='mute'>One dish can be recorded per stay.</p>";
- }else if(error){
-  localBody="<p class='mute'>Local dishes could not be loaded: "+esc(error.message||error)+".</p>";
- }else if(!dishes.length){
-  localBody="";
- }else{
-  localBody="<p class='mute'>Choose one dish you ate during this stay. This choice can only be saved once.</p><fieldset class='stay-dish-options sighting-grid'><legend class='sr-only'>Local dishes</legend>"+dishes.map(function(d,index){
-   if(!d||!d.name)return"";
-   var img=typeof d["thumbnail-url"]==="string"&&d["thumbnail-url"].indexOf("https://")===0?"<img src='"+esc(d["thumbnail-url"])+"' alt='' loading='lazy'>":"";
-   return"<label class='stay-dish-option sighting-card'><input type='radio' name='stay-dish' value='"+index+"'><span class='sighting-thumb'>"+(img||"<span class='stay-dish-placeholder' aria-hidden='true'></span>")+"</span><span class='sighting-info'><b>"+esc(d.name)+"</b>"+(d.description?"<small>"+esc(d.description)+"</small>":"")+"</span></label>";
-  }).join("")+"</fieldset><button type='button' class='btn' onclick='"+cityStayAction("saveStayDish",[stay.id])+"'>Save as eaten</button><p class='stay-dish-feedback' id='stay-dish-feedback' role='status'></p>";
- }
+function findingStay(stayId){
+ var c=campAch();if(!c)return null;
+ return ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0]||null;
+}
+function findingById(stay,findId){
+ var list=stay&&Array.isArray(stay.findings)?stay.findings:[];
+ return list.filter(function(f){return f&&f.id===findId})[0]||null;
+}
+function findingBackAction(stayId){return "openCityStay("+JSON.stringify(stayId)+")"}
+function findingEditFormHtml(stayId,f){
+ var field=function(v){return esc(v||"")};
+ return "<section class='finding-form'>"+
+  "<label for='find-name'>Name</label><input id='find-name' type='text' maxlength='"+FIND_LIMITS.name+"' value='"+field(f.name)+"'>"+
+  "<label for='find-description'>Description</label><textarea id='find-description' maxlength='"+FIND_LIMITS.description+"'>"+field(f.description)+"</textarea>"+
+  "<label for='find-image'>Image link (optional)</label><input id='find-image' type='url' placeholder='https://' value='"+field(f.imageUrl)+"'>"+
+  "<label for='find-info'>Info link (optional)</label><input id='find-info' type='url' placeholder='https://' value='"+field(f.infoUrl)+"'>"+
+  "<button type='button' class='btn' onclick='"+cityStayAction("findingUpdate",[stayId,f.id])+"'>Save changes</button>"+
+  "<p id='find-feedback' class='mute' role='status'></p></section>";
+}
+function findingEdit(stayId,findId){
+ var stay=findingStay(stayId),f=findingById(stay,findId);
+ if(!f)return;
+ cityJournalModal("Edit find",findingEditFormHtml(stayId,f),findingBackAction(stayId),stayId);
+}
+function findingUpdate(stayId,findId){
+ var modal=document.getElementById("paint-modal");if(!modal)return;
+ var field=function(id){var el=modal.querySelector("#"+id);return el?el.value:""};
+ var feedback=modal.querySelector("#find-feedback");
+ var stay=findingStay(stayId),f=findingById(stay,findId);
+ if(!f){if(feedback)feedback.textContent="This find no longer exists.";return}
+ var checked=findingValidate({name:field("find-name"),description:field("find-description"),imageUrl:field("find-image"),infoUrl:field("find-info")});
+ if(!checked.ok){if(feedback)feedback.textContent=checked.error;return}
+ f.name=checked.value.name;f.description=checked.value.description;f.imageUrl=checked.value.imageUrl;f.infoUrl=checked.value.infoUrl;
+ f.updated=Date.now();
+ save();
+ openCityStay(stayId,findingBackAction(stayId));
+}
+function findingDelete(stayId,findId){
+ var stay=findingStay(stayId),f=findingById(stay,findId);
+ if(!f)return;
+ if(!window.confirm("Delete \""+f.name+"\" from your journal?"))return;
+ stay.findings=stay.findings.filter(function(item){return item&&item.id!==findId});
+ save();
+ var modal=document.getElementById("paint-modal");
+ openCityStay(stayId,modal?modal.getAttribute("data-back-action"):"");
+}
+function cityStayContentHtml(stay){
+ var localBody="";
  var c=campAch(),sightings=uniqueSightings((c&&Array.isArray(c.sightings)?c.sightings:[]).filter(function(s){return s&&s.locationId===stay.cityId&&s.id&&s.name&&typeof s.imageUrl==="string"&&s.imageUrl.indexOf("https://")===0}));
  var paintings=Array.isArray(stay.favoritePaintings)?stay.favoritePaintings:[],heritage=Array.isArray(stay.visitedHeritage)?stay.visitedHeritage:[];
  var natureBody=(sightings.length?"<p class='stay-saved-note' role='status'>Nature sightings are saved here automatically; you do not need to select or save them.</p>":"")+
@@ -651,10 +620,7 @@ function cityStayContentHtml(stay,data,error){
    var url="https://www.inaturalist.org/observations/"+encodeURIComponent(s.id);
    return"<article class='sighting-card' role='listitem'><a class='sighting-thumb' href='"+url+"' target='_blank' rel='noopener' aria-label='View "+esc(s.name)+" on iNaturalist'><img src='"+esc(s.imageUrl)+"' alt='Photo of "+esc(s.name)+"' loading='lazy'></a><div class='sighting-info'><b>"+esc(s.name)+"</b><small>"+esc(s.locationName||s.locationId||"")+"</small><a href='"+url+"' target='_blank' rel='noopener'>View on iNaturalist</a><small class='sighting-credit'>"+esc(naturePhotoCredit(s.credit||s.attribution,s.representative))+"</small></div></article>";
   }).join("")+"</div>":"");
-var sections=[
-  "<section class='stay-interaction-card'><h3>Notes</h3>"+cityNotesHtml(stay)+"<button type='button' class='btn alt' onclick='"+cityStayAction("openStayNotes",[stay.id,true])+"'>"+(String(stay.notes||"").trim()?"Edit notes":"Add notes")+"</button></section>"
- ];
- if(localBody)sections.push("<section class='stay-interaction-card'><h3>Local dishes</h3>"+localBody+"</section>");
+var sections=[];
  if(natureBody)sections.push("<section class='stay-interaction-card'><h3>Nature</h3>"+natureBody+"</section>");
  sections.push(findsSectionsHtml(stay));
  if(paintings.length)sections.push("<section class='stay-interaction-card'><h3>Favourite paintings</h3>"+citySavedCollectionHtml(paintings,"paintings")+"</section>");
@@ -665,43 +631,8 @@ function openCityStay(stayId,backAction){
  var c=campAch();if(!c)return;
  var stay=ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0];
  if(!stay)return;
- var title=journeyName(stay.cityId);
- cityJournalModal(title,"<div id='city-stay-content'><p class='mute'>Loading stay journal\u2026</p></div>",backAction,stay.id);
- foodSpecialtiesLoad().then(function(data){
-  var modal=document.getElementById("paint-modal");
-  if(modal&&modal.getAttribute("data-city-stay")===String(stay.id))modal.querySelector("#city-stay-content").innerHTML=cityStayContentHtml(stay,data,null);
- },function(error){
-  var modal=document.getElementById("paint-modal");
-  if(modal&&modal.getAttribute("data-city-stay")===String(stay.id))modal.querySelector("#city-stay-content").innerHTML=cityStayContentHtml(stay,null,error);
- });
+ cityJournalModal(journeyName(stay.cityId),"<div id='city-stay-content'>"+cityStayContentHtml(stay)+"</div>",backAction,stay.id);
 }
-function saveStayDish(stayId){
- var feedback=document.getElementById("stay-dish-feedback"),modal=document.getElementById("paint-modal");
- var selected=modal&&modal.querySelector("input[name='stay-dish']:checked");
- if(!selected){if(feedback)feedback.textContent="Choose a dish before saving.";return}
- var c=campAch();if(!c)return;
- var stay=ensureCityStays(c).filter(function(item){return item&&item.id===stayId})[0];
- if(!stay||stay.eatenDish)return;
- var dishes=foodSpecialtiesFor(stay.cityId,FOOD_SPECIALTIES),dish=dishes[Number(selected.value)];
- if(!dish||!dish.name){if(feedback)feedback.textContent="That dish is no longer available.";return}
- var thumbnailUrl=typeof dish["thumbnail-url"]==="string"?dish["thumbnail-url"]:"";
- stay.eatenDish={name:String(dish.name),description:String(dish.description||""),url:typeof dish.url==="string"?dish.url:"","thumbnail-url":thumbnailUrl};
- save();
- openCityStay(stay.id,modal.getAttribute("data-back-action"));
-}
-function notesOpen(pid){
- visitPlace(pid,"activity");
- var stay=recordCityStay(pid);
- if(stay)openStayNotes(stay.id,false);
-}
-function cuisineOpen(pid){
- visitPlace(pid,"activity");
- var stay=recordCityStay(pid);
- if(stay)openCityStay(stay.id);
-}
-var FOOD_SPECIALTIES_READY=foodSpecialtiesLoad().then(function(data){
- if(S&&S.loc&&foodSpecialtiesFor(S.loc,data).length&&document.querySelector(".tiles")&&!document.querySelector(".tile-local-dishes")&&!document.getElementById("paint-modal"))render();
-},function(error){console.error("Could not load local food specialties",error)});
 function thingsHtml(){
  tileCss();
  var q=function(s){return encodeURIComponent(s).replace(/%20/g,"+")},c=q(N[S.loc].n);

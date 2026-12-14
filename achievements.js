@@ -35,7 +35,7 @@ var COUNTRY_LIST=["Afghanistan","Albania","Algeria","Andorra","Angola","Antigua 
 var VISIT_SOURCES={start:true,rest:true,cruise:true,merchant:true,stay:true,activity:true};
 function ensureCityStays(c){
  if(!Array.isArray(c.stays)){
-  c.stays=(c.visited||[]).map(function(id,i){return{id:"legacy-"+i,cityId:id,at:"",eatenDish:null}});
+  c.stays=(c.visited||[]).map(function(id,i){return{id:"legacy-"+i,cityId:id,at:""}});
   c.nextStayId=0;
  }
  return c.stays
@@ -46,7 +46,7 @@ function recordCityStay(id){
  stays.forEach(function(stay){if(stay&&stay.id===c.activeStayId)active=stay});
  if(active&&active.cityId===id)return active;
  c.nextStayId=(Number(c.nextStayId)||0)+1;
- var stay={id:"stay-"+c.nextStayId,cityId:id,at:clk(S.h),eatenDish:null};
+ var stay={id:"stay-"+c.nextStayId,cityId:id,at:clk(S.h)};
  stays.push(stay);c.activeStayId=stay.id;
  return stay
 }

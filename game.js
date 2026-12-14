@@ -498,20 +498,6 @@ function sightingsHtml(){
  }).filter(function(card){return!!card});
  return"<details class='panel journal-section sighting-panel' data-journal-section='sightings'"+journalSectionOpenAttr("sightings")+"><summary>Sightings ("+cards.length+")</summary>"+(cards.length?"<div class='sighting-grid' role='list'>"+cards.join("")+"</div>":"<p class='mute'>No sightings recorded yet. Use Nature while exploring a town to add local wildlife sightings.</p>")+"</details>"
 }
-function dishesEatenHtml(){
- var stays=S.camp&&Array.isArray(S.camp.stays)?S.camp.stays:[];
- var cards=stays.map(function(stay){
-  var dish=stay&&stay.eatenDish;
-  if(!dish||typeof dish.name!=="string"||!dish.name.trim())return"";
-  var image=typeof dish["thumbnail-url"]==="string"&&dish["thumbnail-url"].indexOf("https://")===0?dish["thumbnail-url"]:(dish.thumbnail&&typeof dish.thumbnail.url==="string"&&dish.thumbnail.url.indexOf("https://")===0?dish.thumbnail.url:"");
-  var url=typeof dish.url==="string"&&dish.url.indexOf("https://")===0?dish.url:"";
-  var context=[journeyName(stay.cityId),stay.at].filter(Boolean).join(" · ");
-  var imageHtml=image?"<img src='"+esc(image)+"' alt='' loading='lazy'>":"";
-  var thumb=image?(url?"<a class='sighting-thumb' href='"+esc(url)+"' target='_blank' rel='noopener' aria-label='Read about "+esc(dish.name)+"'>"+imageHtml+"</a>":"<span class='sighting-thumb'>"+imageHtml+"</span>"):"<span class='sighting-thumb dish-eaten-placeholder' aria-hidden='true'></span>";
-  return"<article class='sighting-card' role='listitem'>"+thumb+"<div class='sighting-info'><b>"+esc(dish.name)+"</b>"+(context?"<small>"+esc(context)+"</small>":"")+(typeof dish.description==="string"&&dish.description?"<small class='dish-eaten-description'>"+esc(dish.description)+"</small>":"")+(url?"<a href='"+esc(url)+"' target='_blank' rel='noopener'>Read about this dish</a>":"")+"</div></article>";
- }).filter(function(card){return!!card});
- return"<details class='panel journal-section sighting-panel' data-journal-section='dishes'"+journalSectionOpenAttr("dishes")+"><summary>Dishes eaten ("+cards.length+")</summary>"+(cards.length?"<div class='sighting-grid' role='list'>"+cards.join("")+"</div>":"<p class='mute'>No dishes eaten yet. Choose one from Local dishes during a city stay.</p>")+"</details>"
-}
 function savedCityCollectionJournalHtml(kind){
  var field=kind==="paintings"?"favoritePaintings":"visitedHeritage",stays=S.camp&&Array.isArray(S.camp.stays)?S.camp.stays:[],seen=Object.create(null),cards=[];
  stays.forEach(function(stay){
@@ -1213,7 +1199,7 @@ function welcomeHtml(msg){
   "<p class='kicker'>A solo travel RPG</p>"+
   "<h1 class='wordmark'><span class='wm-roam'>Roam</span><span class='wm-across'>Across the World</span></h1>"+
  "</header>"+
- "<p class='intro'>Roam Across the World is a relaxed, solo exploration and journalling game loosely based on the popular TV series, Race Across the World.</p><h3 class='intro-h'>What to expect</h3><p class='intro'>Draw a destination, try and place it on the map, and make your way there using overland transport options and a limited budget. Once at the target location, make your way to the checkpoint to complete the leg and a well-earned rest day.</p><p class='intro'>Make money along the way by finding work and trading at local markets.</p><p class='intro'>There is no racing here, however. Get to the checkpoint by the target time to get a boost to your budget and a choice of where to go next.</p><p class='intro'>Once at your destination, spend time learning about the local history  culture and customs, recording any interesting finds in your personal virtual journal. </p><p class='intro'>Roam Across the World invites you to fully explore the world by finding photos on a map, spending time researching your interests in the locality, and testing your knowledge about the city you are in.</p>"+
+ "<p class='intro'>Roam Across the World is a relaxed, solo travel game loosely based on the popular TV series, Race Across the World.</p><h3 class='intro-h'>What to expect</h3><p class='intro'>Draw a destination, find out where it is on the map, and make your way there using overland transport options and a limited budget. Once at the target location, make your way to the checkpoint to complete the leg and a well-earned rest day.</p><p class='intro'>Make money along the way by finding work and trading at local markets.</p><p class='intro'>There is no racing here, however. Get to the checkpoint by the target time to get a boost to your budget and a choice of where to go next.</p><p class='intro'>Roam Across the World invites you to fully explore the world by finding photos on a map, spending time researching your interests in the locality, and testing your knowledge about the city you are in.</p>"+
  "<p><button class='link' onclick='settingsToggle()'>Settings</button></p>"+
 "<section class='welcome-sec' aria-labelledby='sec-campaign'>"+
   "<h2 id='sec-campaign'>Campaign game</h2>"+
